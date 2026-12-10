@@ -16,6 +16,7 @@ MIN_EDGE = 0.03       # 3 points after fees
 MIN_ROI = 0.05        # 5 cents expected per dollar
 MAX_SPREAD = 0.04     # skip thin books
 MIN_LIQUIDITY = 1000  # dollars on the book
+MAX_GAP = 0.12        # model and market this far apart: the market almost always knows something we don't
 
 
 def k_factor(n):
@@ -107,6 +108,10 @@ def price_match(elo, m):
     thin = row["spread"] > MAX_SPREAD or m["liquidity"] < MIN_LIQUIDITY
     best = max(row["sides"], key=lambda s: s["edge"])
     if thin:
+        row["verdict"] = "thin market"
+    elif abs(p - (m["bid"] + m["ask"]) / 2) > MAX_GAP:
+        row["verdict"] = "too far from market"
+    elif False:
         row["verdict"] = "thin market"
     elif best["pick"]:
         row["verdict"] = "pick"

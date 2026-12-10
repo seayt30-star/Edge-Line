@@ -1,0 +1,79 @@
+[
+ {
+  "id": "7721922",
+  "date": "2026-12-10",
+  "t": "2026-12-11T02:00:00+00:00",
+  "event": "M25 Singapore: Kosuke Ogura vs M Rifqi Fitriadi",
+  "player": "M Rifqi Fitriadi",
+  "price": 0.67,
+  "fair": 0.764,
+  "fee": 0.0111,
+  "edge": 0.0455
+ },
+ {
+  "id": "7721920",
+  "date": "2026-12-10",
+  "t": "2026-12-11T02:00:00+00:00",
+  "event": "M25 Singapore: Chan-Yeong Oh vs Aaron Funk",
+  "player": "Chan-Yeong Oh",
+  "price": 0.4,
+  "fair": 0.472,
+  "fee": 0.012,
+  "edge": 0.0315
+ },
+ {
+  "id": "7703797",
+  "date": "2026-12-10",
+  "t": "2026-12-11T06:00:00+00:00",
+  "event": "M25 Islamabad: Alexey Aleshchev vs Ivan Iutkin",
+  "player": "Ivan Iutkin",
+  "price": 0.48,
+  "fair": 0.57,
+  "fee": 0.0125,
+  "edge": 0.0418
+ },
+ {
+  "id": "7726309",
+  "date": "2026-12-10",
+  "t": "2026-12-11T09:30:00+00:00",
+  "event": "M15 Monastir: Nicolas Tepmahc vs Remy Dugardin",
+  "player": "Remy Dugardin",
+  "price": 0.41,
+  "fair": 0.51,
+  "fee": 0.0121,
+  "edge": 0.0477
+ },
+ {
+  "id": "7703365",
+  "date": "2026-12-10",
+  "t": "2026-12-11T10:00:00+00:00",
+  "event": "Monastir 3: Felix Balshaw vs Tiago Pereira",
+  "player": "Tiago Pereira",
+  "price": 0.35,
+  "fair": 0.465,
+  "fee": 0.0114,
+  "edge": 0.0576
+ },
+ {
+  "id": "7703586",
+  "date": "2026-12-10",
+  "t": "2026-12-11T14:00:00+00:00",
+  "event": "Copenhagen: Buvaysar Gadamauri vs Daniel de Jonge",
+  "player": "Daniel de Jonge",
+  "price": 0.34,
+  "fair": 0.416,
+  "fee": 0.0112,
+  "edge": 0.0346
+ },
+ {
+  "id": "7704961",
+  "date": "2026-12-10",
+  "t": "2026-12-11T14:00:00+00:00",
+  "event": "Rio de Janeiro: Santiago Rodriguez Taverna vs Gonzalo Villanueva",
+  "player": "Santiago Rodriguez Taverna",
+  "price": 0.43,
+  "fair": 0.527,
+  "fee": 0.0123,
+  "edge": 0.0459
+ }
+]

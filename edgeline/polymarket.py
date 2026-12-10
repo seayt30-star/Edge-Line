@@ -78,7 +78,8 @@ def fetch_history(state):
             if m["id"] in seen or len(prices) != 2 or start is None or sorted(prices) != [0.0, 1.0]:
                 continue  # unresolved, voided or 50/50 refunds are skipped
             state["matches"].append({"id": m["id"], "t": start.isoformat(), "event": title,
-                                     "a": names[0], "b": names[1], "win": 0 if prices[0] == 1.0 else 1})
+                                     "a": names[0], "b": names[1], "win": 0 if prices[0] == 1.0 else 1,
+                                     "tok": (_names(m.get("clobTokenIds")) or [None])[0]})
             seen.add(m["id"])
             added += 1
         nxt = page.get("next_cursor")

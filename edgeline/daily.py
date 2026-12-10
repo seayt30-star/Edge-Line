@@ -153,7 +153,7 @@ def main(argv=None):
 
     board = {"date": now.date().isoformat(), "generated": now.strftime("%Y-%m-%d %H:%M"),
              "rules": {"blend": model.BLEND, "min_edge": model.MIN_EDGE, "min_roi": model.MIN_ROI,
-                       "max_spread": model.MAX_SPREAD, "min_liquidity": model.MIN_LIQUIDITY, "min_matches": model.MIN_MATCHES},
+                       "max_spread": model.MAX_SPREAD, "max_gap": model.MAX_GAP, "min_liquidity": model.MIN_LIQUIDITY, "min_matches": model.MIN_MATCHES},
              "board": rows, "record": record, "recent_picks": log[-30:][::-1],
              "model_check": model.evaluate(preds, since), "history_matches": len(state["matches"])}
     save(DOCS / "picks.json", board, indent=1)
