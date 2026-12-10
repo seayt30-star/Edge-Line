@@ -1,6 +1,6 @@
 # Edgeline board: 2026-12-10
 
-Updated 2026-12-10 22:03 UTC. Open the page: `docs/index.html` (or your GitHub Pages link).
+Updated 2026-12-10 22:05 UTC. Open the page: `docs/index.html` (or your GitHub Pages link).
 
 ## Picks
 
@@ -73,7 +73,7 @@ Updated 2026-12-10 22:03 UTC. Open the page: `docs/index.html` (or your GitHub P
 | 05:00 | M25 Islamabad: Essa Qabazard vs Kerem Yilmaz | too far from market | Essa Qabazard | 13¢ | 46¢ | +19.5 |
 | 05:00 | M25 Islamabad: Kristjan Tamm vs Abraham Asaba | unrated | | | | |
 | 05:00 | M25 Islamabad: Ergi Kirkin vs Muzammil Murtaza | pass | Muzammil Murtaza | 7¢ | 11¢ | +2.0 |
-| 05:30 | UTR: Abdoulaziz Bationo vs. Michael (2007) Smith | unrated | | | | |
+| 05:30 | UTR: Abdoulaziz Bationo vs. Michael \(2007\) Smith | unrated | | | | |
 | 05:30 | UTR: Mats Bredschneijder vs. Jules Melot | unrated | | | | |
 | 05:30 | UTR: Arina Gabriela Vasilescu vs. Francesca Franchi | thin market | Francesca Franchi | 94¢ | 58¢ | -21.7 |
 | 05:30 | Nonthaburi 3: Maximus Jones vs Yasutaka Uchiyama | pass | Yasutaka Uchiyama | 42¢ | 42¢ | -1.3 |

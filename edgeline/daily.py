@@ -10,7 +10,7 @@ Writes:
   docs/index.html     the page you open on your phone or desktop
   TODAY.md            the same board as text, readable in the GitHub app
 """
-import argparse, datetime as dt, json, os, pathlib, sys, urllib.parse, urllib.request
+import argparse, datetime as dt, json, os, pathlib, re, sys, urllib.parse, urllib.request
 
 from . import polymarket, model
 
@@ -59,6 +59,11 @@ def telegram(text):
     return True
 
 
+def mdx(s):
+    """Text from Polymarket, made inert for Markdown tables."""
+    return re.sub(r"([\\`*_{}\[\]()<>#+!|~])", r"\\\1", str(s))
+
+
 def cents(x):
     return f"{x * 100:.0f}¢"
 
@@ -99,15 +104,15 @@ def markdown(board):
         md += ["| Match | Pick | Price | Fair | Edge | Return | Starts (UTC) |", "|---|---|--:|--:|--:|--:|---|"]
         for r in picks:
             s = next(s for s in r["sides"] if s["player"] == r["pick"])
-            md.append(f"| {r['event']} | **{s['player']}** | {cents(s['price'])} | {cents(s['fair'])} | {pts(s['edge'])} | "
+            md.append(f"| {mdx(r['event'])} | **{mdx(s['player'])}** | {cents(s['price'])} | {cents(s['fair'])} | {pts(s['edge'])} | "
                       f"{s['roi'] * 100:+.1f}% | {r['t'][11:16]} |")
     md += ["", "## Full board", "", "| Starts (UTC) | Match | Verdict | Best side | Price | Fair | Edge |", "|---|---|---|---|--:|--:|--:|"]
     for r in board["board"]:
         if r.get("sides"):
             s = max(r["sides"], key=lambda s: s["edge"])
-            md.append(f"| {r['t'][11:16]} | {r['event']} | {r['verdict']} | {s['player']} | {cents(s['price'])} | {cents(s['fair'])} | {pts(s['edge'])} |")
+            md.append(f"| {r['t'][11:16]} | {mdx(r['event'])} | {r['verdict']} | {mdx(s['player'])} | {cents(s['price'])} | {cents(s['fair'])} | {pts(s['edge'])} |")
         else:
-            md.append(f"| {r['t'][11:16]} | {r['event']} | {r['verdict']} | | | | |")
+            md.append(f"| {r['t'][11:16]} | {mdx(r['event'])} | {r['verdict']} | | | | |")
     rec, chk = board["record"], board["model_check"]
     md += ["", "## Record", ""]
     md.append(f"{rec['picks']} picks logged, {rec['settled']} settled: {rec['wins']} won, {rec['losses']} lost"
@@ -158,7 +163,7 @@ def main(argv=None):
              "model_check": model.evaluate(preds, since), "history_matches": len(state["matches"])}
     save(DOCS / "picks.json", board, indent=1)
     template = (ROOT / "edgeline" / "page.html").read_text()
-    payload = json.dumps(board, ensure_ascii=False).replace("</", "<\\/")
+    payload = json.dumps(board, ensure_ascii=True).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
     (DOCS / "index.html").write_text(template.replace("/*BOARD*/null", payload))
     (ROOT / "TODAY.md").write_text(markdown(board))
     text = text_board(board)
