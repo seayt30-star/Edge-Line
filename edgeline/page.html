@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f0705">
+<title>Edgeline board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff7f1;--ink:#1b0e08;--mute:#76625a;--line:#efdfd3;--card:#fff;--clay:#ef5a1c;--night:#0f0705;--ball:#d4ef3c}
+@media(prefers-color-scheme:dark){:root{--bg:#120906;--ink:#fbeee6;--mute:#c4a596;--line:#2d1912;--card:#1a0e09}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Outfit,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.mono{font-family:"Geist Mono",ui-monospace,monospace;letter-spacing:-.02em}
+header{background:linear-gradient(180deg,#0f0705,#4a1706 55%,#ef5a1c);color:#fbeee6;padding:28px max(5vw,18px) 34px}
+.top{display:flex;align-items:center;gap:10px;font-weight:600;font-size:18px}
+h1{font-size:clamp(34px,7vw,56px);line-height:1;letter-spacing:-.05em;margin:26px 0 8px;font-weight:600}
+header p{margin:0;color:#f3dccf}
+main{max-width:980px;margin:0 auto;padding:24px max(5vw,18px) 60px;display:grid;gap:28px}
+h2{font-size:24px;letter-spacing:-.03em;margin:0 0 12px;font-weight:600}
+.picks{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.tk{border-radius:20px;background:var(--clay);color:#fff;padding:18px 20px}
+.tk .ev{font-size:13px;color:#ffe1cf;display:flex;justify-content:space-between;gap:8px}
+.tk h3{margin:6px 0 12px;font-size:28px;letter-spacing:-.03em;line-height:1.05}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;border-top:1.5px dashed rgba(255,255,255,.4);padding-top:12px}
+.nums small{display:block;font-size:11px;color:#ffe1cf}.nums b{font:500 17px "Geist Mono",monospace;white-space:nowrap}
+.pill{display:inline-block;margin-top:12px;font-size:12px;font-weight:600;padding:3px 9px;border-radius:7px;background:var(--ball);color:#1b0e08}
+.empty{border-radius:20px;background:var(--card);border:1px solid var(--line);padding:22px}
+.empty b{display:block;font-size:22px;letter-spacing:-.02em}.empty p{color:var(--mute);margin:6px 0 0}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.filters button{font:500 14px Outfit,sans-serif;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:8px 12px;min-height:40px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.list{border-radius:18px;background:var(--card);border:1px solid var(--line);overflow:hidden}
+.row{display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row time{font:13px "Geist Mono",monospace;color:var(--mute)}
+.row .m{font-weight:500;line-height:1.25}.row .m small{display:block;color:var(--mute);font-weight:400;font-size:13px}
+.v{font-size:12px;font-weight:600;padding:3px 9px;border-radius:7px;background:var(--line);color:var(--mute);white-space:nowrap;text-align:center}
+.v.pick{background:var(--clay);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.stat{border-radius:16px;background:var(--card);border:1px solid var(--line);padding:14px 16px}
+.stat small{display:block;color:var(--mute);font-size:13px}.stat b{font-size:26px;letter-spacing:-.03em;font-weight:600}
+.note{color:var(--mute);font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px 10px;border-top:1px solid var(--line)}th{color:var(--mute);font-weight:500}td.n,th.n{text-align:right;font-family:"Geist Mono",monospace}
+.scroll{overflow-x:auto;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+footer{color:var(--mute);font-size:13px;max-width:980px;margin:0 auto;padding:0 max(5vw,18px) 40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="#ef5a1c"/><path d="M5 19 C10 19 11 9 16 9 S21 14 23 13" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>Edgeline</div>
+  <h1 id="title">Today's board</h1>
+  <p id="sub"></p>
+</header>
+<main>
+  <section><h2>Picks</h2><div class="picks" id="picks"></div></section>
+  <section><h2>Every match priced</h2>
+    <div class="filters" id="filters"></div>
+    <div class="list" id="board"></div></section>
+  <section><h2>Record</h2><div class="stats" id="record"></div>
+    <div class="scroll" style="margin-top:12px"><table id="recent"></table></div></section>
+  <section><h2>Model check</h2><div class="stats" id="check"></div>
+    <p class="note" id="checknote"></p>
+    <div class="scroll"><table id="calib"></table></div></section>
+</main>
+<footer>Model estimates from Elo ratings built on finished Polymarket matches, compared with live Polymarket prices. Not betting advice, and no result is guaranteed. 21+ where required. If gambling stops being fun, call 1-800-GAMBLER.</footer>
+<script>
+{
+const B=/*BOARD*/null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const c=x=>Math.round(x*100)+'¢',p=x=>(x>=0?'+':'')+(x*100).toFixed(1);
+const tm=t=>new Date(t).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'});
+const day=t=>new Date(t).toLocaleDateString([],{weekday:'short',day:'numeric',month:'short'});
+if(!B){$('#sub').textContent='No board yet. Run the daily job once.';}else{
+ const rows=B.board,picks=rows.filter(r=>r.verdict==='pick');
+ $('#title').textContent=picks.length?`${picks.length} pick${picks.length>1?'s':''} today`:'No pick today';
+ $('#sub').textContent=`${day(B.generated.replace(' ','T')+'Z')} · ${rows.filter(r=>r.sides).length} matches priced · updated ${tm(B.generated.replace(' ','T')+'Z')}`;
+ $('#picks').innerHTML=picks.length?picks.map(r=>{const s=r.sides.find(s=>s.player===r.pick);return`<article class="tk"><div class="ev"><span>${esc(r.event.split(':')[0])}</span><span>${esc(day(r.t))} ${esc(tm(r.t))}</span></div><h3>${esc(s.player)}</h3><div class="nums"><div><small>Price</small><b>${c(s.price)}</b></div><div><small>Fair</small><b>${c(s.fair)}</b></div><div><small>Edge</small><b>${p(s.edge)}</b></div><div><small>Return</small><b>${(s.roi*100).toFixed(0)}%</b></div></div><span class="pill">Pick</span></article>`}).join('')
+  :`<div class="empty"><b>Nothing cleared the bar.</b><p>Every side was checked: none beat the market by ${B.rules.min_edge*100} points after fees. A pass keeps your bankroll.</p></div>`;
+ const kinds=[['all','All'],['pick','Picks'],['pass','Pass'],['thin market','Thin market'],['unrated','Unrated']];
+ let f='all';
+ const draw=()=>{const list=rows.filter(r=>f==='all'||r.verdict===f);
+  $('#board').innerHTML=list.length?list.map(r=>{const s=r.sides?r.sides.reduce((a,b)=>b.edge>a.edge?b:a):null;
+   return`<div class="row"><time>${esc(tm(r.t))}</time><div class="m">${esc(r.a)} v ${esc(r.b)}<small>${esc(r.event.split(':')[0])}${s?` · best side ${esc(s.player)} ${c(s.price)} / fair ${c(s.fair)} · edge ${p(s.edge)}`:''}</small></div><span class="v ${r.verdict==='pick'?'pick':''}">${esc(r.verdict)}</span></div>`}).join(''):'<div class="row"><span></span><div class="m">Nothing here today.</div></div>';
+  $('#filters').innerHTML=kinds.map(([k,l])=>`<button data-k="${k}" aria-pressed="${k===f}">${l} ${k==='all'?rows.length:rows.filter(r=>r.verdict===k).length}</button>`).join('')};
+ $('#filters').addEventListener('click',e=>{const b=e.target.closest('button');if(b){f=b.dataset.k;draw()}});draw();
+ const R=B.record;
+ $('#record').innerHTML=`<div class="stat"><small>Picks logged</small><b>${R.picks}</b></div><div class="stat"><small>Won – lost</small><b>${R.wins}–${R.losses}</b></div><div class="stat"><small>Return on stake</small><b>${R.roi==null?'—':(R.roi*100).toFixed(1)+'%'}</b></div><div class="stat"><small>Waiting to settle</small><b>${R.pending}</b></div>`;
+ $('#recent').innerHTML=B.recent_picks.length?`<tr><th>Date</th><th>Pick</th><th class="n">Price</th><th class="n">Edge</th><th>Result</th></tr>`+B.recent_picks.map(q=>`<tr><td>${esc(q.date)}</td><td>${esc(q.player)}</td><td class="n">${c(q.price)}</td><td class="n">${p(q.edge)}</td><td>${esc(q.result||'pending')}</td></tr>`).join(''):'<tr><td>No picks logged yet. Every pick is saved here before its match and graded after.</td></tr>';
+ const M=B.model_check;
+ if(M.n){$('#check').innerHTML=`<div class="stat"><small>Matches tested</small><b>${M.n.toLocaleString()}</b></div><div class="stat"><small>Picked the winner</small><b>${(M.accuracy*100).toFixed(1)}%</b></div><div class="stat"><small>Log loss</small><b>${M.log_loss}</b></div>`;
+  $('#checknote').textContent=`Last 90 days, each match predicted before its result was known. A coin flip scores a log loss of ${M.log_loss_coin_flip}; lower is better. Calibration: when the model says 70%, the favourite should win about 70% of the time.`;
+  $('#calib').innerHTML=`<tr><th>Model said</th><th class="n">Matches</th><th class="n">Predicted</th><th class="n">Won</th></tr>`+M.calibration.map(b=>`<tr><td>${esc(b.bin)}</td><td class="n">${b.n}</td><td class="n">${(b.predicted*100).toFixed(0)}%</td><td class="n">${(b.actual*100).toFixed(0)}%</td></tr>`).join('')}
+}
+}
+</script>
+</body>
+</html>
