@@ -62,11 +62,12 @@ footer{color:var(--mute);font-size:13px;max-width:980px;margin:0 auto;padding:0 
     <div class="list" id="board"></div></section>
   <section><h2>Record</h2><div class="stats" id="record"></div>
     <div class="scroll" style="margin-top:12px"><table id="recent"></table></div></section>
-  <section><h2>Model check</h2><div class="stats" id="check"></div>
+  <section><h2>Against the market</h2><div class="stats" id="bt"></div><p class="note" id="btnote"></p></section>
+  <section><h2>Ratings check</h2><div class="stats" id="check"></div>
     <p class="note" id="checknote"></p>
     <div class="scroll"><table id="calib"></table></div></section>
 </main>
-<footer>Model estimates from Elo ratings built on finished Polymarket matches, compared with live Polymarket prices. Not betting advice, and no result is guaranteed. 21+ where required. If gambling stops being fun, call 1-800-GAMBLER.</footer>
+<footer>Win chances combine the live Polymarket price with Elo ratings built on finished Polymarket matches, weighted by how much each has been right in the past. Not betting advice, and no result is guaranteed. 21+ where required. If gambling stops being fun, call 1-800-GAMBLER.</footer>
 <script>
 {
 const B=/*BOARD*/null;
@@ -91,6 +92,10 @@ if(!B){$('#sub').textContent='No board yet. Run the daily job once.';}else{
  const R=B.record;
  $('#record').innerHTML=`<div class="stat"><small>Picks logged</small><b>${R.picks}</b></div><div class="stat"><small>Won – lost</small><b>${R.wins}–${R.losses}</b></div><div class="stat"><small>Return on stake</small><b>${R.roi==null?'—':(R.roi*100).toFixed(1)+'%'}</b></div><div class="stat"><small>Waiting to settle</small><b>${R.pending}</b></div>`;
  $('#recent').innerHTML=B.recent_picks.length?`<tr><th>Date</th><th>Pick</th><th class="n">Price</th><th class="n">Edge</th><th>Result</th></tr>`+B.recent_picks.map(q=>`<tr><td>${esc(q.date)}</td><td>${esc(q.player)}</td><td class="n">${c(q.price)}</td><td class="n">${p(q.edge)}</td><td>${esc(q.result||'pending')}</td></tr>`).join(''):'<tr><td>No picks logged yet. Every pick is saved here before its match and graded after.</td></tr>';
+ const T=B.backtest;
+ if(T&&T.rule_test){const r=T.rule_test[String(B.rules.min_edge)]||T.rule_test['0.03'];
+  $('#bt').innerHTML=`<div class="stat"><small>Backtest picks</small><b>${r.bets}</b></div><div class="stat"><small>Won</small><b>${r.wins} (${Math.round(r.wins/r.bets*100)}%)</b></div><div class="stat"><small>Return on stake</small><b>${r.roi==null?'—':(r.roi>=0?'+':'')+(r.roi*100).toFixed(1)+'%'}</b></div><div class="stat"><small>Error vs market (lower wins)</small><b>${T.test.test_ll_combined} / ${T.test.test_ll_market}</b></div>`;
+  $('#btnote').textContent=`Tested on ${T.test_from} to ${T.test_to}, matches the model never trained on, buying at the real Polymarket price 30 minutes before each start plus 1¢ and the fee. This many bets still leaves a lot of room for luck, so treat it as encouraging, not proven.`}
  const M=B.model_check;
  if(M.n){$('#check').innerHTML=`<div class="stat"><small>Matches tested</small><b>${M.n.toLocaleString()}</b></div><div class="stat"><small>Picked the winner</small><b>${(M.accuracy*100).toFixed(1)}%</b></div><div class="stat"><small>Log loss</small><b>${M.log_loss}</b></div>`;
   $('#checknote').textContent=`Last 90 days, each match predicted before its result was known. A coin flip scores a log loss of ${M.log_loss_coin_flip}; lower is better. Calibration: when the model says 70%, the favourite should win about 70% of the time.`;

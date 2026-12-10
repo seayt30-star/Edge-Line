@@ -8,19 +8,19 @@ import math
 from collections import defaultdict
 
 START = 1500.0
-MIN_MATCHES = 10      # a player needs this many rated matches before we price them
+KMUL = 0.75           # rating speed, chosen by edgeline.tune on older matches
+MIN_MATCHES = 20      # a player needs this many rated matches before we price them
 
-# Pick rule, same as the website: blend toward the market, pay the fee, clear the bar.
-BLEND = 0.6           # working price = market + 0.6 x (model - market)
-MIN_EDGE = 0.03       # 3 points after fees
-MIN_ROI = 0.05        # 5 cents expected per dollar
+# Pick rule. The win chance comes from a fit of past results on BOTH the market price and
+# the Elo ratings (data/calibration.json, refreshed weekly by edgeline.tune), so the model
+# only moves away from the market as far as the ratings have earned in the past.
+MIN_EDGE = 0.03       # 3 points after the fee, buying at the ask
 MAX_SPREAD = 0.04     # skip thin books
 MIN_LIQUIDITY = 1000  # dollars on the book
-MAX_GAP = 0.12        # model and market this far apart: the market almost always knows something we don't
 
 
 def k_factor(n):
-    return 250.0 / (n + 5) ** 0.4
+    return KMUL * 250.0 / (n + 5) ** 0.4
 
 
 def win_prob(ra, rb):
@@ -82,36 +82,47 @@ def fee(rate, price):
     return rate * price * (1 - price)
 
 
-def assess(price, model_p, fee_rate):
-    """Edge and expected return of buying one share at `price` when the model says `model_p`."""
-    working = price + BLEND * (model_p - price)
+def logit(p):
+    p = min(max(p, 1e-4), 1 - 1e-4)
+    return math.log(p / (1 - p))
+
+
+def features(p_mkt, p_elo, n_min):
+    d = logit(p_elo) - logit(p_mkt)
+    return [1.0, logit(p_mkt), d, d * min(n_min, 60) / 60]
+
+
+def combine(w, p_mkt, p_elo, n_min):
+    z = sum(a * b for a, b in zip(w, features(p_mkt, p_elo, n_min)))
+    return 1 / (1 + math.exp(-max(min(z, 30), -30)))
+
+
+def assess(price, p, fee_rate):
+    """Edge and expected return of buying one share at `price` when the win chance is `p`."""
     f = fee(fee_rate, price)
-    edge = working - price - f
-    roi = working / (price + f) - 1
-    return {"price": round(price, 3), "fair": round(model_p, 3), "working": round(working, 3),
-            "fee": round(f, 4), "edge": round(edge, 4), "roi": round(roi, 4),
-            "pick": edge >= MIN_EDGE and roi >= MIN_ROI}
+    edge = p - price - f
+    roi = p / (price + f) - 1
+    return {"price": round(price, 3), "fair": round(p, 3), "fee": round(f, 4), "edge": round(edge, 4),
+            "roi": round(roi, 4), "pick": edge >= MIN_EDGE}
 
 
-def price_match(elo, m):
+def price_match(elo, m, w):
     """Both sides of one open market. Side A buys at the ask; side B at 1 - bid."""
     a, b = m["a"], m["b"]
     row = {k: m[k] for k in ("id", "t", "event", "a", "b", "liquidity", "volume", "slug")}
     row["spread"] = round(m["ask"] - m["bid"], 3)
     row["rated"] = {a: elo.n[a], b: elo.n[b]}
-    if not elo.known(a, b):
+    if not elo.known(a, b) or not w:
         row["verdict"] = "unrated"
         return row
-    p = elo.predict(a, b)
+    mid = (m["bid"] + m["ask"]) / 2
+    p_elo = elo.predict(a, b)
+    p = combine(w, mid, p_elo, min(elo.n[a], elo.n[b]))
+    row["elo"] = round(p_elo, 3)
     row["sides"] = [dict(player=a, **assess(m["ask"], p, m["fee_rate"])),
                     dict(player=b, **assess(1 - m["bid"], 1 - p, m["fee_rate"]))]
-    thin = row["spread"] > MAX_SPREAD or m["liquidity"] < MIN_LIQUIDITY
     best = max(row["sides"], key=lambda s: s["edge"])
-    if thin:
-        row["verdict"] = "thin market"
-    elif abs(p - (m["bid"] + m["ask"]) / 2) > MAX_GAP:
-        row["verdict"] = "too far from market"
-    elif False:
+    if row["spread"] > MAX_SPREAD or m["liquidity"] < MIN_LIQUIDITY:
         row["verdict"] = "thin market"
     elif best["pick"]:
         row["verdict"] = "pick"

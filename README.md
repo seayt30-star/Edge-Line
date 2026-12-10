@@ -21,22 +21,37 @@ Run it by hand any time: Actions → *Daily board* → *Run workflow*.
 
 ## The pick rule
 
-For each side of a match, buying one share at the ask price:
+1. **Ratings.** Elo for every player from every finished singles match on Polymarket.
+2. **Win chance.** A logistic fit of past results on the live market price *and* the Elo ratings
+   (`data/calibration.json`). The ratings only move the price as far as they have earned on past
+   matches, and they count for more once both players have plenty of rated matches.
+3. **Edge.** For each side, buying at the ask: `edge = win chance − price − fee`, with
+   `fee = 0.05 × price × (1 − price)`. A pick needs **3 points or more**.
+4. Skipped: players with fewer than 20 rated matches, spreads wider than 4¢, books under $1,000.
 
-```
-working = price + 0.6 × (model − price)     blend toward the market, for caution
-fee     = 0.05 × price × (1 − price)        Polymarket taker fee
-edge    = working − price − fee             pick if edge ≥ 0.03
-return  = working ÷ (price + fee) − 1       and return ≥ 5%
-```
+Every Monday the *Weekly tune* workflow fetches the newest pre-match prices, refits the weights on
+older matches and re-tests them on newer ones (`python -m edgeline.backtest`, then `python -m edgeline.tune`).
 
-Matches are skipped when either player has fewer than 10 rated matches, the spread is wider than 4¢ or the book holds less than $1,000. All of these live at the top of `edgeline/model.py`.
+## What the testing shows (10 Dec 2026)
 
-## Honest limits
+- **First rule (Elo with a fixed blend): lost 4.4%** over 10,472 backtest bets against real
+  pre-match prices. Elo alone is far worse at picking winners than the market. It was replaced.
+- **Current rule: +3.7% over 248 bets** on matches from 29 Oct to 10 Dec that the fit never saw,
+  buying at the price 30 minutes before the start plus 1¢ and the fee. Its winner predictions
+  slightly beat the market's on the same matches (log loss 0.5668 against 0.5694).
+- 248 bets is too few to rule out luck: a real edge of zero would often look like this.
+  The pick log on the page is the real test. Judge it after a few hundred settled picks.
 
-- The ratings are Elo on match results only: no surface, injuries or form beyond results. The market knows things the model does not, which is why the model is blended toward it.
-- The "Model check" on the page tests predictions on the last 90 days before each result was known. It checks the model is sensible, not that picks will profit: Polymarket does not keep pre-match prices in this data, so profit can only be shown by the pick log as it grows.
-- Nothing here is betting advice and no result is guaranteed. 21+ where required. 1-800-GAMBLER.
+## Security
+
+- The workflows run only on a schedule or when you press *Run workflow*, never on pull requests
+  from other people. Each asks only for permission to commit to this repo.
+- Third-party actions are pinned to exact commits; Dependabot proposes updates monthly.
+- All text from Polymarket is cleaned (control characters removed, length capped) and prices are
+  checked to be numbers between 0 and 1. The page escapes everything it shows, and the data it
+  embeds cannot close the script tag.
+- The Telegram token lives only in GitHub Secrets and is never printed or committed.
+- Turn on two-factor sign-in for your GitHub account: it is the one thing that protects the repo.
 
 ## Run locally
 

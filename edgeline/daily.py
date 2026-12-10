@@ -30,6 +30,12 @@ def save(path, obj, indent=None):
     path.write_text(json.dumps(obj, indent=indent, ensure_ascii=False))
 
 
+def save_history(state):
+    """One match per line, so each day's commit stores only the new lines."""
+    lines = ",\n".join(json.dumps(m, ensure_ascii=False, separators=(",", ":")) for m in state["matches"])
+    (DATA / "history.json").write_text('{"cursor":' + json.dumps(state.get("cursor")) + ',"matches":[\n' + lines + "\n]}\n")
+
+
 def grade(log, matches):
     """Settle logged picks against finished results. Profit is per $1 share."""
     result = {m["id"]: m for m in matches}
@@ -137,14 +143,15 @@ def main(argv=None):
     else:
         added = polymarket.fetch_history(state)
         print(f"history: +{added} matches, {len(state['matches'])} total", file=sys.stderr)
-        save(DATA / "history.json", state)
+        save_history(state)
         opens = polymarket.fetch_open(args.hours)
         save(DATA / "open.json", opens)
 
     elo, preds = model.run(state["matches"])
     now = dt.datetime.now(dt.timezone.utc)
     since = (now - dt.timedelta(days=90)).isoformat()
-    rows = sorted((model.price_match(elo, m) for m in opens), key=lambda r: r["t"])
+    cal = load(DATA / "calibration.json", {})
+    rows = sorted((model.price_match(elo, m, cal.get("w")) for m in opens), key=lambda r: r["t"])
 
     log = load(DATA / "picks_log.json", [])
     logged = {p["id"] for p in log}
@@ -157,8 +164,9 @@ def main(argv=None):
     save(DATA / "picks_log.json", log, indent=1)
 
     board = {"date": now.date().isoformat(), "generated": now.strftime("%Y-%m-%d %H:%M"),
-             "rules": {"blend": model.BLEND, "min_edge": model.MIN_EDGE, "min_roi": model.MIN_ROI,
-                       "max_spread": model.MAX_SPREAD, "max_gap": model.MAX_GAP, "min_liquidity": model.MIN_LIQUIDITY, "min_matches": model.MIN_MATCHES},
+             "rules": {"min_edge": model.MIN_EDGE, "max_spread": model.MAX_SPREAD,
+                       "min_liquidity": model.MIN_LIQUIDITY, "min_matches": model.MIN_MATCHES},
+             "backtest": {k: cal.get(k) for k in ("test", "rule_test", "test_from", "test_to")} if cal else None,
              "board": rows, "record": record, "recent_picks": log[-30:][::-1],
              "model_check": model.evaluate(preds, since), "history_matches": len(state["matches"])}
     save(DOCS / "picks.json", board, indent=1)

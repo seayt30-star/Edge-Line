@@ -1,0 +1,36 @@
+name: Weekly tune
+
+on:
+  schedule:
+    - cron: "23 9 * * 1"    # Mondays
+  workflow_dispatch: {}
+
+permissions: {}
+
+concurrency:
+  group: daily-board
+  cancel-in-progress: false
+
+jobs:
+  tune:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write   # commit the refreshed calibration, nothing else
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683  # v4.2.2, pinned
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5.6.0, pinned
+        with:
+          python-version: "3.12"
+      - name: Fetch new pre-match prices and re-test against the market
+        run: python -m edgeline.backtest --days 120
+      - name: Refit the market-plus-ratings weights on older matches, judge on newer
+        run: python -m edgeline.tune
+      - name: Save
+        run: |
+          git config user.name "edgeline-bot"
+          git config user.email "edgeline-bot@users.noreply.github.com"
+          git add data/prices.json data/backtest.json data/calibration.json
+          git diff --cached --quiet || git commit -m "Weekly tune $(date -u +%F)"
+          git pull --rebase
+          git push

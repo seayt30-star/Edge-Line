@@ -1,0 +1,269 @@
+{
+ "matches": 15033,
+ "window_days": 120,
+ "log_loss_market": 0.5688,
+ "log_loss_model": 0.6657,
+ "weight_on_model_beyond_market": 0.073,
+ "log_loss_test_market": 0.5559,
+ "log_loss_test_combined": 0.5546,
+ "rule_now_all": {
+  "bets": 10472,
+  "wins": 3531,
+  "roi": -0.0435,
+  "profit_per_share": -160.73
+ },
+ "rule_now_first_half": {
+  "bets": 5157,
+  "wins": 1793,
+  "roi": -0.0546,
+  "profit_per_share": -103.56
+ },
+ "rule_now_second_half": {
+  "bets": 5315,
+  "wins": 1738,
+  "roi": -0.0318,
+  "profit_per_share": -57.18
+ },
+ "grid": [
+  {
+   "blend": 0.1,
+   "max_gap": 0.08,
+   "train": {
+    "bets": 0,
+    "wins": 0,
+    "roi": null,
+    "profit_per_share": 0.0
+   },
+   "test": {
+    "bets": 0,
+    "wins": 0,
+    "roi": null,
+    "profit_per_share": 0.0
+   }
+  },
+  {
+   "blend": 0.1,
+   "max_gap": 0.15,
+   "train": {
+    "bets": 0,
+    "wins": 0,
+    "roi": null,
+    "profit_per_share": 0.0
+   },
+   "test": {
+    "bets": 0,
+    "wins": 0,
+    "roi": null,
+    "profit_per_share": 0.0
+   }
+  },
+  {
+   "blend": 0.1,
+   "max_gap": 1.0,
+   "train": {
+    "bets": 489,
+    "wins": 116,
+    "roi": 0.0349,
+    "profit_per_share": 3.92
+   },
+   "test": {
+    "bets": 587,
+    "wins": 169,
+    "roi": 0.234,
+    "profit_per_share": 32.05
+   }
+  },
+  {
+   "blend": 0.2,
+   "max_gap": 0.08,
+   "train": {
+    "bets": 0,
+    "wins": 0,
+    "roi": null,
+    "profit_per_share": 0.0
+   },
+   "test": {
+    "bets": 0,
+    "wins": 0,
+    "roi": null,
+    "profit_per_share": 0.0
+   }
+  },
+  {
+   "blend": 0.2,
+   "max_gap": 0.15,
+   "train": {
+    "bets": 0,
+    "wins": 0,
+    "roi": null,
+    "profit_per_share": 0.0
+   },
+   "test": {
+    "bets": 0,
+    "wins": 0,
+    "roi": null,
+    "profit_per_share": 0.0
+   }
+  },
+  {
+   "blend": 0.2,
+   "max_gap": 1.0,
+   "train": {
+    "bets": 2298,
+    "wins": 670,
+    "roi": -0.0464,
+    "profit_per_share": -32.57
+   },
+   "test": {
+    "bets": 2470,
+    "wins": 693,
+    "roi": 0.0223,
+    "profit_per_share": 15.14
+   }
+  },
+  {
+   "blend": 0.3,
+   "max_gap": 0.08,
+   "train": {
+    "bets": 0,
+    "wins": 0,
+    "roi": null,
+    "profit_per_share": 0.0
+   },
+   "test": {
+    "bets": 0,
+    "wins": 0,
+    "roi": null,
+    "profit_per_share": 0.0
+   }
+  },
+  {
+   "blend": 0.3,
+   "max_gap": 0.15,
+   "train": {
+    "bets": 283,
+    "wins": 75,
+    "roi": -0.1463,
+    "profit_per_share": -12.85
+   },
+   "test": {
+    "bets": 344,
+    "wins": 83,
+    "roi": -0.1273,
+    "profit_per_share": -12.11
+   }
+  },
+  {
+   "blend": 0.3,
+   "max_gap": 1.0,
+   "train": {
+    "bets": 3609,
+    "wins": 1152,
+    "roi": -0.0565,
+    "profit_per_share": -69.01
+   },
+   "test": {
+    "bets": 3736,
+    "wins": 1124,
+    "roi": -0.0153,
+    "profit_per_share": -17.51
+   }
+  },
+  {
+   "blend": 0.45,
+   "max_gap": 0.08,
+   "train": {
+    "bets": 3,
+    "wins": 0,
+    "roi": -1.0,
+    "profit_per_share": -0.19
+   },
+   "test": {
+    "bets": 10,
+    "wins": 0,
+    "roi": -1.0,
+    "profit_per_share": -0.72
+   }
+  },
+  {
+   "blend": 0.45,
+   "max_gap": 0.15,
+   "train": {
+    "bets": 1279,
+    "wins": 472,
+    "roi": -0.0738,
+    "profit_per_share": -37.61
+   },
+   "test": {
+    "bets": 1354,
+    "wins": 451,
+    "roi": -0.0967,
+    "profit_per_share": -48.3
+   }
+  },
+  {
+   "blend": 0.45,
+   "max_gap": 1.0,
+   "train": {
+    "bets": 4610,
+    "wins": 1552,
+    "roi": -0.0573,
+    "profit_per_share": -94.42
+   },
+   "test": {
+    "bets": 4750,
+    "wins": 1494,
+    "roi": -0.0354,
+    "profit_per_share": -54.8
+   }
+  },
+  {
+   "blend": 0.6,
+   "max_gap": 0.08,
+   "train": {
+    "bets": 263,
+    "wins": 90,
+    "roi": -0.0552,
+    "profit_per_share": -5.26
+   },
+   "test": {
+    "bets": 283,
+    "wins": 90,
+    "roi": -0.0499,
+    "profit_per_share": -4.73
+   }
+  },
+  {
+   "blend": 0.6,
+   "max_gap": 0.15,
+   "train": {
+    "bets": 1826,
+    "wins": 713,
+    "roi": -0.0615,
+    "profit_per_share": -46.74
+   },
+   "test": {
+    "bets": 1919,
+    "wins": 695,
+    "roi": -0.068,
+    "profit_per_share": -50.67
+   }
+  },
+  {
+   "blend": 0.6,
+   "max_gap": 1.0,
+   "train": {
+    "bets": 5157,
+    "wins": 1793,
+    "roi": -0.0546,
+    "profit_per_share": -103.56
+   },
+   "test": {
+    "bets": 5315,
+    "wins": 1738,
+    "roi": -0.0318,
+    "profit_per_share": -57.18
+   }
+  }
+ ]
+}

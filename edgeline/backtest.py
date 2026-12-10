@@ -73,7 +73,7 @@ def log_loss(rows):
     return -sum(y * math.log(max(p, 1e-9)) + (1 - y) * math.log(max(1 - p, 1e-9)) for p, y in rows) / len(rows)
 
 
-def simulate(rows, blend=model.BLEND, min_edge=model.MIN_EDGE, min_roi=model.MIN_ROI, max_gap=1.0):
+def simulate(rows, blend=0.6, min_edge=0.03, min_roi=0.05, max_gap=1.0):
     """Flat $1-per-share bets on every side the rule would pick."""
     n = wins = 0
     cost = profit = 0.0

@@ -87,8 +87,25 @@ def main():
     for r in sorted(results, key=lambda r: r["test_ll_combined"])[:8]:
         print({k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items() if k != "w"})
     print("chosen on train:", {k: (round(v, 4) if isinstance(v, float) else v) for k, v in best.items() if k != "w"})
+    # the pick rule on the combined probability, judged on the newer 40% only
+    from . import model
+    series = elo_series(hist, kmul=best["kmul"], min_n=best["min_n"], decay_days=best["decay"])
+    te = [m for m in priced[cut:] if m["id"] in series]
+    rule = {}
+    for min_edge in (0.01, 0.02, 0.03, 0.05):
+        bets = wins = 0; cost = profit = 0.0
+        for m in te:
+            mkt = prices[m["id"]]; p_elo, n_min = series[m["id"]]
+            pc = combined(best["w"], features(mkt, p_elo, n_min))
+            for price, p, won in ((mkt + 0.01, pc, m["win"] == 0), (1 - mkt + 0.01, 1 - pc, m["win"] == 1)):
+                f = model.fee(0.05, price)
+                if 0.03 < price < 0.97 and p - price - f >= min_edge:
+                    bets += 1; wins += won; cost += price + f; profit += (1 - price - f) if won else -(price + f)
+        print(f"combined rule, edge >= {min_edge}: {bets} bets, {wins} won, return {profit / cost * 100 if cost else 0:+.1f}%")
+        rule[str(min_edge)] = {"bets": bets, "wins": wins, "roi": round(profit / cost, 4) if cost else None}
     (DATA / "calibration.json").write_text(json.dumps({k: best[k] for k in ("kmul", "min_n", "decay", "w")} |
-                                                      {"test": {k: round(best[k], 4) for k in best if k.startswith("test")}}, indent=1))
+                                                      {"test": {k: round(best[k], 4) for k in best if k.startswith("test")}, "rule_test": rule,
+                                                       "test_from": priced[cut]["t"][:10], "test_to": priced[-1]["t"][:10]}, indent=1))
 
 
 if __name__ == "__main__":
