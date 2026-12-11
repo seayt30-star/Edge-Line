@@ -45,7 +45,9 @@
   "price": 0.29,
   "fair": 0.364,
   "fee": 0.0103,
-  "edge": 0.0634
+  "edge": 0.0634,
+  "result": "loss",
+  "profit": -0.3003
  },
  {
   "id": "7658064",
@@ -68,5 +70,16 @@
   "fair": 0.662,
   "fee": 0.012,
   "edge": 0.0503
+ },
+ {
+  "id": "7743473",
+  "date": "2026-12-11",
+  "t": "2026-12-12T11:30:00+00:00",
+  "event": "Monastir 3: Felix Balshaw vs Pavel Lagutin",
+  "player": "Pavel Lagutin",
+  "price": 0.39,
+  "fair": 0.494,
+  "fee": 0.0119,
+  "edge": 0.0922
  }
 ]
