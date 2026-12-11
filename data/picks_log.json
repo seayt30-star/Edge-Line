@@ -8,7 +8,9 @@
   "price": 0.2,
   "fair": 0.288,
   "fee": 0.008,
-  "edge": 0.0802
+  "edge": 0.0802,
+  "result": "loss",
+  "profit": -0.208
  },
  {
   "id": "7698357",
@@ -30,7 +32,9 @@
   "price": 0.21,
   "fair": 0.263,
   "fee": 0.0083,
-  "edge": 0.0444
+  "edge": 0.0444,
+  "result": "loss",
+  "profit": -0.2183
  },
  {
   "id": "7723623",
@@ -42,5 +46,27 @@
   "fair": 0.364,
   "fee": 0.0103,
   "edge": 0.0634
+ },
+ {
+  "id": "7658064",
+  "date": "2026-12-11",
+  "t": "2026-12-11T18:30:00+00:00",
+  "event": "Next Gen ATP Finals, Group A: Martin Landaluce vs Federico Cina",
+  "player": "Federico Cina",
+  "price": 0.31,
+  "fair": 0.422,
+  "fee": 0.0107,
+  "edge": 0.1016
+ },
+ {
+  "id": "7658061",
+  "date": "2026-12-11",
+  "t": "2026-12-11T20:00:00+00:00",
+  "event": "Next Gen ATP Finals, Group A: Darwin Blanch vs Joel Schwaerzler",
+  "player": "Darwin Blanch",
+  "price": 0.6,
+  "fair": 0.662,
+  "fee": 0.012,
+  "edge": 0.0503
  }
 ]
