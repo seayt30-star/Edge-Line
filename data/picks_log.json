@@ -106,6 +106,52 @@
   "price": 0.31,
   "fair": 0.441,
   "fee": 0.0107,
-  "edge": 0.1202
+  "edge": 0.1202,
+  "result": "loss",
+  "profit": -0.3207
+ },
+ {
+  "id": "7781555",
+  "date": "2026-12-13",
+  "t": "2026-12-13T16:00:00+00:00",
+  "event": "Next Gen ATP Finals, Final Stage: Martin Landaluce vs Darwin Blanch",
+  "player": "Darwin Blanch",
+  "price": 0.25,
+  "fair": 0.432,
+  "fee": 0.0094,
+  "edge": 0.1721
+ },
+ {
+  "id": "7766500",
+  "date": "2026-12-13",
+  "t": "2026-12-14T07:30:00+00:00",
+  "event": "Nonthaburi 4: Karan Singh vs Robert Strombachs",
+  "player": "Karan Singh",
+  "price": 0.39,
+  "fair": 0.452,
+  "fee": 0.0119,
+  "edge": 0.0505
+ },
+ {
+  "id": "7777560",
+  "date": "2026-12-13",
+  "t": "2026-12-14T09:00:00+00:00",
+  "event": "Guanzate: Oleksii Krutykh vs Daniel Rincon",
+  "player": "Oleksii Krutykh",
+  "price": 0.28,
+  "fair": 0.387,
+  "fee": 0.0101,
+  "edge": 0.0974
+ },
+ {
+  "id": "7778783",
+  "date": "2026-12-13",
+  "t": "2026-12-14T09:00:00+00:00",
+  "event": "Limoges: Jenny Lim vs Lucrezia Stefanini",
+  "player": "Jenny Lim",
+  "price": 0.18,
+  "fair": 0.22,
+  "fee": 0.0074,
+  "edge": 0.0326
  }
 ]
