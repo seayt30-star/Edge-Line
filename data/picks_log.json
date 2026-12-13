@@ -119,7 +119,9 @@
   "price": 0.25,
   "fair": 0.432,
   "fee": 0.0094,
-  "edge": 0.1721
+  "edge": 0.1721,
+  "result": "loss",
+  "profit": -0.2594
  },
  {
   "id": "7766500",
@@ -153,5 +155,16 @@
   "fair": 0.22,
   "fee": 0.0074,
   "edge": 0.0326
+ },
+ {
+  "id": "7782277",
+  "date": "2026-12-13",
+  "t": "2026-12-14T21:30:00+00:00",
+  "event": "Blumenau: Pedro Boscardin Dias vs Rafael Tosetto",
+  "player": "Rafael Tosetto",
+  "price": 0.17,
+  "fair": 0.241,
+  "fee": 0.0071,
+  "edge": 0.0637
  }
 ]
