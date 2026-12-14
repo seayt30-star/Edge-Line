@@ -177,5 +177,16 @@
   "fair": 0.239,
   "fee": 0.0074,
   "edge": 0.0513
+ },
+ {
+  "id": "7766476",
+  "date": "2026-12-14",
+  "t": "2026-12-15T07:30:00+00:00",
+  "event": "Nonthaburi 4: Ognjen Milic vs Moerani Bouzige",
+  "player": "Moerani Bouzige",
+  "price": 0.23,
+  "fair": 0.284,
+  "fee": 0.0089,
+  "edge": 0.0453
  }
 ]
