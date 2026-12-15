@@ -199,5 +199,16 @@
   "fair": 0.554,
   "fee": 0.0123,
   "edge": 0.1013
+ },
+ {
+  "id": "7836884",
+  "date": "2026-12-15",
+  "t": "2026-12-16T13:00:00+00:00",
+  "event": "Blumenau: Lorenzo Joaquin Rodriguez vs Alvaro Guillen Meza",
+  "player": "Lorenzo Joaquin Rodriguez",
+  "price": 0.5,
+  "fair": 0.567,
+  "fee": 0.0125,
+  "edge": 0.054
  }
 ]
