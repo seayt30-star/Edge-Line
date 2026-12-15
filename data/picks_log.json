@@ -188,5 +188,16 @@
   "fair": 0.284,
   "fee": 0.0089,
   "edge": 0.0453
+ },
+ {
+  "id": "7820297",
+  "date": "2026-12-15",
+  "t": "2026-12-15T16:15:00+00:00",
+  "event": "Guanzate: Alec Deckers vs Remy Bertola",
+  "player": "Alec Deckers",
+  "price": 0.44,
+  "fair": 0.554,
+  "fee": 0.0123,
+  "edge": 0.1013
  }
 ]
