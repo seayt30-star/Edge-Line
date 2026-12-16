@@ -198,7 +198,9 @@
   "price": 0.44,
   "fair": 0.554,
   "fee": 0.0123,
-  "edge": 0.1013
+  "edge": 0.1013,
+  "result": "win",
+  "profit": 0.5477
  },
  {
   "id": "7836884",
@@ -210,5 +212,16 @@
   "fair": 0.567,
   "fee": 0.0125,
   "edge": 0.054
+ },
+ {
+  "id": "7859460",
+  "date": "2026-12-16",
+  "t": "2026-12-17T09:00:00+00:00",
+  "event": "Guanzate: Leonardo Rossi vs Daniel Rincon",
+  "player": "Leonardo Rossi",
+  "price": 0.18,
+  "fair": 0.222,
+  "fee": 0.0074,
+  "edge": 0.0347
  }
 ]
