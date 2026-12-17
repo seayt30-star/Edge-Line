@@ -291,5 +291,27 @@
   "fair": 0.397,
   "fee": 0.0091,
   "edge": 0.1474
+ },
+ {
+  "id": "7881574",
+  "date": "2026-12-17",
+  "t": "2026-12-18T12:00:00+00:00",
+  "event": "Guanzate: Stefano Travaglia vs Alejo Sanchez Quilez",
+  "player": "Alejo Sanchez Quilez",
+  "price": 0.36,
+  "fair": 0.477,
+  "fee": 0.0115,
+  "edge": 0.1058
+ },
+ {
+  "id": "7880939",
+  "date": "2026-12-17",
+  "t": "2026-12-18T13:30:00+00:00",
+  "event": "Limoges: Shuai Zhang vs Jenny Lim",
+  "player": "Jenny Lim",
+  "price": 0.12,
+  "fair": 0.182,
+  "fee": 0.0053,
+  "edge": 0.0564
  }
 ]
