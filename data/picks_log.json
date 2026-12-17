@@ -222,6 +222,74 @@
   "price": 0.18,
   "fair": 0.222,
   "fee": 0.0074,
-  "edge": 0.0347
+  "edge": 0.0347,
+  "result": "loss",
+  "profit": -0.1874
+ },
+ {
+  "id": "7860240",
+  "date": "2026-12-17",
+  "t": "2026-12-17T12:40:00+00:00",
+  "event": "Guanzate: Stefano Travaglia vs Oliver Bonding",
+  "player": "Oliver Bonding",
+  "price": 0.27,
+  "fair": 0.352,
+  "fee": 0.0099,
+  "edge": 0.0722
+ },
+ {
+  "id": "7844086",
+  "date": "2026-12-17",
+  "t": "2026-12-17T15:30:00+00:00",
+  "event": "Blumenau: Vladyslav Orlov vs Nicolas Kicker",
+  "player": "Vladyslav Orlov",
+  "price": 0.21,
+  "fair": 0.251,
+  "fee": 0.0083,
+  "edge": 0.0326
+ },
+ {
+  "id": "7872784",
+  "date": "2026-12-17",
+  "t": "2026-12-17T16:30:00+00:00",
+  "event": "W50 Punta Cana: Dune Vaissaud vs Aurora Zantedeschi",
+  "player": "Dune Vaissaud",
+  "price": 0.12,
+  "fair": 0.157,
+  "fee": 0.0053,
+  "edge": 0.0313
+ },
+ {
+  "id": "7878477",
+  "date": "2026-12-17",
+  "t": "2026-12-18T03:00:00+00:00",
+  "event": "W15 Hua Hin: Kamonwan Yodpetch vs Jiaqi Wang",
+  "player": "Kamonwan Yodpetch",
+  "price": 0.35,
+  "fair": 0.407,
+  "fee": 0.0114,
+  "edge": 0.0458
+ },
+ {
+  "id": "7864399",
+  "date": "2026-12-17",
+  "t": "2026-12-18T09:00:00+00:00",
+  "event": "Guanzate: Svyatoslav Gulin vs Buvaysar Gadamauri",
+  "player": "Svyatoslav Gulin",
+  "price": 0.43,
+  "fair": 0.555,
+  "fee": 0.0123,
+  "edge": 0.1126
+ },
+ {
+  "id": "7878538",
+  "date": "2026-12-17",
+  "t": "2026-12-18T09:00:00+00:00",
+  "event": "Guanzate: Giorgio Tabacco vs Daniel Rincon",
+  "player": "Giorgio Tabacco",
+  "price": 0.24,
+  "fair": 0.397,
+  "fee": 0.0091,
+  "edge": 0.1474
  }
 ]
