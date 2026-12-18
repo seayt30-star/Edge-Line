@@ -307,7 +307,9 @@
   "price": 0.36,
   "fair": 0.477,
   "fee": 0.0115,
-  "edge": 0.1058
+  "edge": 0.1058,
+  "result": "loss",
+  "profit": -0.3715
  },
  {
   "id": "7880939",
@@ -318,7 +320,9 @@
   "price": 0.12,
   "fair": 0.182,
   "fee": 0.0053,
-  "edge": 0.0564
+  "edge": 0.0564,
+  "result": "loss",
+  "profit": -0.1253
  },
  {
   "id": "7883582",
@@ -329,7 +333,9 @@
   "price": 0.19,
   "fair": 0.24,
   "fee": 0.0077,
-  "edge": 0.042
+  "edge": 0.042,
+  "result": "loss",
+  "profit": -0.1977
  },
  {
   "id": "7891009",
@@ -352,5 +358,16 @@
   "fair": 0.51,
   "fee": 0.0124,
   "edge": 0.0472
+ },
+ {
+  "id": "7903007",
+  "date": "2026-12-18",
+  "t": "2026-12-19T13:00:00+00:00",
+  "event": "Guanzate: Stefano Travaglia vs Svyatoslav Gulin",
+  "player": "Svyatoslav Gulin",
+  "price": 0.35,
+  "fair": 0.536,
+  "fee": 0.0114,
+  "edge": 0.1751
  }
 ]
