@@ -257,7 +257,9 @@
   "price": 0.12,
   "fair": 0.157,
   "fee": 0.0053,
-  "edge": 0.0313
+  "edge": 0.0313,
+  "result": "win",
+  "profit": 0.8747
  },
  {
   "id": "7878477",
@@ -268,7 +270,9 @@
   "price": 0.35,
   "fair": 0.407,
   "fee": 0.0114,
-  "edge": 0.0458
+  "edge": 0.0458,
+  "result": "loss",
+  "profit": -0.3614
  },
  {
   "id": "7864399",
@@ -290,7 +294,9 @@
   "price": 0.24,
   "fair": 0.397,
   "fee": 0.0091,
-  "edge": 0.1474
+  "edge": 0.1474,
+  "result": "win",
+  "profit": 0.7509
  },
  {
   "id": "7881574",
@@ -313,5 +319,38 @@
   "fair": 0.182,
   "fee": 0.0053,
   "edge": 0.0564
+ },
+ {
+  "id": "7883582",
+  "date": "2026-12-18",
+  "t": "2026-12-18T15:30:00+00:00",
+  "event": "Limoges: Ekaterina Alexandrova vs Alice Tubello",
+  "player": "Alice Tubello",
+  "price": 0.19,
+  "fair": 0.24,
+  "fee": 0.0077,
+  "edge": 0.042
+ },
+ {
+  "id": "7891009",
+  "date": "2026-12-18",
+  "t": "2026-12-18T15:30:00+00:00",
+  "event": "Blumenau: Pedro Boscardin Dias vs Nicolas Kicker",
+  "player": "Nicolas Kicker",
+  "price": 0.57,
+  "fair": 0.628,
+  "fee": 0.0123,
+  "edge": 0.0455
+ },
+ {
+  "id": "7888006",
+  "date": "2026-12-18",
+  "t": "2026-12-18T16:00:00+00:00",
+  "event": "Blumenau: Alvaro Guillen Meza vs Santiago Rodriguez Taverna",
+  "player": "Santiago Rodriguez Taverna",
+  "price": 0.45,
+  "fair": 0.51,
+  "fee": 0.0124,
+  "edge": 0.0472
  }
 ]
