@@ -385,6 +385,30 @@
   "price": 0.3,
   "fair": 0.344,
   "fee": 0.0105,
-  "edge": 0.0333
+  "edge": 0.0333,
+  "result": "win",
+  "profit": 0.6895
+ },
+ {
+  "id": "7929219",
+  "date": "2026-12-20",
+  "t": "2026-12-20T14:30:00+00:00",
+  "event": "Limoges: Ekaterina Alexandrova vs Joanna Garland",
+  "player": "Joanna Garland",
+  "price": 0.36,
+  "fair": 0.41,
+  "fee": 0.0115,
+  "edge": 0.0388
+ },
+ {
+  "id": "7929864",
+  "date": "2026-12-20",
+  "t": "2026-12-20T15:00:00+00:00",
+  "event": "W35 Lima: Ana Sofia Sanchez vs Gabriela Ce",
+  "player": "Ana Sofia Sanchez",
+  "price": 0.31,
+  "fair": 0.413,
+  "fee": 0.0107,
+  "edge": 0.092
  }
 ]
