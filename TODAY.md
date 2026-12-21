@@ -1,6 +1,6 @@
 # Edgeline board: 2026-12-21
 
-Updated 2026-12-21 12:28 UTC. Open the page: `docs/index.html` (or your GitHub Pages link).
+Updated 2026-12-21 18:19 UTC. Open the page: `docs/index.html` (or your GitHub Pages link).
 
 ## No pick today
 
@@ -10,52 +10,23 @@ Nothing cleared the 3-point bar after fees.
 
 | Starts (UTC) | Match | Verdict | Best side | Price | Fair | Edge |
 |---|---|---|---|--:|--:|--:|
-| 12:30 | UTR: Sean Hodkin vs. Dylan Davies | unrated | | | | |
-| 12:52 | M15 Antalya: Fedor Sosedkin vs Alper Okay Meryumoglu | unrated | | | | |
-| 12:55 | UTR: Theo Coats vs. Freddy Blaydes | unrated | | | | |
-| 12:56 | M15 Antalya: Daniil Stepanov vs Kancho Nedyalkov | unrated | | | | |
-| 12:56 | W15 Antalya: Alisa Kazimirova vs Nehir Dogan | unrated | | | | |
-| 12:56 | W15 Antalya: Daria Volosova vs Sude Ulueren | unrated | | | | |
-| 12:56 | W15 Antalya: Sabina Shaydullina vs Patricia Maria Tig | unrated | | | | |
-| 13:05 | UTR: Amelia Rajecki vs. Isabella Wong | unrated | | | | |
-| 13:22 | W15 Monastir: Mathilde Ngijol Carre vs Emna Mathlouthi | unrated | | | | |
-| 13:26 | M15 Monastir: Nemanja Sapic vs Farzan Amiri | unrated | | | | |
-| 13:28 | M15 Antalya: Samuil Chestovaliev vs Ian Silva | unrated | | | | |
-| 13:28 | M15 Antalya: Fiete Julien Lorenz vs Riccardo DI VITA | unrated | | | | |
-| 13:30 | UTR: Leticia Romanova vs. Noemi La Cagnina | unrated | | | | |
-| 13:30 | UTR: Laurie Barendse vs. Shona Nakano | unrated | | | | |
-| 13:42 | W15 Monastir: Elsa Goy vs Marija Semenistaja | unrated | | | | |
-| 13:49 | M15 Monastir: Laurenz Grabia vs Ruslan Serazhetdinov | unrated | | | | |
-| 13:56 | M15 Antalya: Matteo Mura vs Alejandro Mateo Berge Nourescu | unrated | | | | |
-| 13:56 | M15 Antalya: Rodion Chetverikov vs ADRIAN CONSTANTIN | unrated | | | | |
-| 13:56 | M15 Antalya: Mikhail Fufygin vs Kurt Sayan | unrated | | | | |
-| 13:56 | W15 Antalya: Yevheniia Zelenska vs Sofia Tikus | unrated | | | | |
-| 14:05 | UTR: Thomas Drayton vs. Rhys Lawlor | unrated | | | | |
-| 14:09 | M15 Monastir: Liviu Popirlan vs Akhil Kumar Reddy Devarapalli | unrated | | | | |
-| 14:09 | W15 Monastir: Yelena Lebeau vs Anna Brunet-Brady | unrated | | | | |
-| 14:09 | W15 Monastir: Rana Haouas vs Yoana Moneva | unrated | | | | |
-| 14:15 | UTR: Abby Kelliher vs. Ema Baraniakova | unrated | | | | |
-| 14:22 | W15 Monastir: Delia Gaillard vs Sarah Boussaffir | unrated | | | | |
-| 14:26 | M15 Monastir: Xing Dao Chen vs Mohamed Amin Oueslati | unrated | | | | |
-| 14:42 | M15 Monastir: Drexler Dy vs Miles Speer | unrated | | | | |
-| 14:49 | M15 Monastir: Fedor Altukhov vs Ivan Dorokhov | unrated | | | | |
-| 14:50 | UTR: Andrea Burguete Beltran vs. Eliz Maloney | unrated | | | | |
-| 15:00 | UTR: Ellison Reynoldson vs. Elizabeth Fauchet | unrated | | | | |
-| 15:00 | UTR: Jennifer Jackson vs. Juliana Singeorzan | unrated | | | | |
-| 15:00 | UTR: Morgan Woodson vs. Rajat Shirur | unrated | | | | |
-| 15:26 | W15 Monastir: Stella Horacek vs Polina Skopintseva | unrated | | | | |
-| 15:30 | UTR: Hod'Abalo Isak Padio vs. Alexander Baez | unrated | | | | |
-| 15:30 | UTR: Mark Krupkin vs. Niels Ratiu | unrated | | | | |
-| 15:42 | W15 Monastir: Soo Young Choi vs Sasha Natalie Chimedza | unrated | | | | |
-| 16:40 | UTR: Aarjun Pandit vs. Samuel Zlotnik | unrated | | | | |
+| 19:06 | W15 Monastir: Alice Iozzi vs Karyna Fiadosik | unrated | | | | |
+| 19:09 | M15 Monastir: Fedor Altukhov vs Ivan Dorokhov | unrated | | | | |
+| 19:09 | W15 Monastir: Soo Young Choi vs Sasha Natalie Chimedza | unrated | | | | |
+| 19:09 | W15 Monastir: Stella Horacek vs Polina Skopintseva | unrated | | | | |
+| 19:09 | W15 Monastir: Alexia Lavinia Puiac vs Maja Michna | unrated | | | | |
+| 19:09 | W15 Monastir: Victoria Kapcia vs Selima Bendhia | unrated | | | | |
+| 19:09 | W15 Monastir: Jiyun Oh vs Nadya Zuyev | unrated | | | | |
+| 19:09 | W15 Monastir: Marta Bieniecka Zawerthal Duarte vs Eva Zabolotnaia | unrated | | | | |
 | 00:30 | M15 Bali: Yuto Oki vs Kriish Tyagi | unrated | | | | |
-| 00:30 | M15 Bali: Yurii Dzhavakian vs Ryuki Matsuda | thin market | Ryuki Matsuda | 68¢ | 70¢ | +0.4 |
+| 00:30 | M15 Bali: Yurii Dzhavakian vs Ryuki Matsuda | pass | Ryuki Matsuda | 73¢ | 74¢ | -0.3 |
 | 01:00 | UTR: Riko Ueda vs. Riho Goto | unrated | | | | |
 | 01:00 | UTR: Ayaho Okude Okude vs. Chinari Kobayashi | unrated | | | | |
 | 01:00 | UTR: Rena Tanaka vs. Chinari Kobayashi | unrated | | | | |
 | 01:00 | UTR: Ichino Horikawa vs. Chinari Kobayashi | unrated | | | | |
 | 01:00 | UTR: Natsuki Yamamoto vs. Taichi Wakamatsu | unrated | | | | |
 | 01:00 | UTR: Aryan Jit Singh vs. Kosuke Nakanishi | unrated | | | | |
+| 01:00 | UTR: Riku Nakamoto vs. Kosuke Nakanishi | unrated | | | | |
 | 01:00 | UTR: Riku Nakamoto vs. Koyu Yanagi | unrated | | | | |
 | 01:00 | UTR: Rena Tanaka vs. Ayana Yaguchi | unrated | | | | |
 | 02:10 | UTR: Ayaho Okude Okude vs. Ichino Horikawa | unrated | | | | |
@@ -67,11 +38,37 @@ Nothing cleared the 3-point bar after fees.
 | 03:30 | UTR: Hikaru Takahashi vs. Keita Kuroda | unrated | | | | |
 | 04:00 | W35 Pune: Sandeepti Singh Rao vs Reina Goto | unrated | | | | |
 | 04:00 | W35 Pune: Maiko Uchijima vs Madhurima Sawant | unrated | | | | |
-| 04:00 | W35 Pune: Zeel Desai vs Victoria Milovanova | thin market | Zeel Desai | 94¢ | 51¢ | -43.5 |
+| 04:00 | W35 Pune: Zeel Desai vs Victoria Milovanova | pass | Victoria Milovanova | 90¢ | 90¢ | -0.1 |
 | 04:00 | W35 Pune: Kamilla Bartone vs Sia Nulkar | unrated | | | | |
+| 04:45 | UTR: Sayuki Nagatomo vs. Moka Ito | unrated | | | | |
 | 05:00 | W35 Pune: Yuka Matsumoto vs Aishwarya Jadhav | unrated | | | | |
 | 05:00 | W35 Pune: Ella Seidel vs Polina Kuharenko | unrated | | | | |
 | 05:00 | W35 Pune: Sonal Patil vs Dalila Jakupovic | unrated | | | | |
+| 06:30 | W15 Antalya: Patricia Maria Tig vs Yevheniia Zelenska | unrated | | | | |
+| 06:30 | W15 Antalya: Anja Bianchi vs Yaroslava Sribna | unrated | | | | |
+| 06:30 | M15 Antalya: Jannik Soetebier vs Raffael Gasanov | unrated | | | | |
+| 06:30 | M15 Antalya: Mikhail Fufygin vs Matteo Caravelli | unrated | | | | |
+| 06:30 | M15 Antalya: Samuil Chestovaliev vs Artjoms Afanasjevs | unrated | | | | |
+| 06:30 | M15 Antalya: Alexander Gschiel vs Luca Ugel | unrated | | | | |
+| 06:30 | M15 Antalya: Aril Kayra Tuna vs Riccardo DI VITA | unrated | | | | |
+| 07:30 | W15 Antalya: Anna Zyryanova vs Aya Akan | unrated | | | | |
+| 07:30 | W15 Antalya: Ulyana Romanova vs Lucia Scheberova | unrated | | | | |
+| 07:30 | W15 Antalya: Andreya Glushkova vs Monika Gospodinova | unrated | | | | |
+| 07:30 | W15 Antalya: Hana Shabanpour vs Daria Volosova | unrated | | | | |
+| 07:30 | W15 Antalya: Mariam Karadzhaeva vs Nehir Dogan | unrated | | | | |
+| 07:30 | W15 Antalya: Elysa Axinie vs Justyna Anna Strykova | unrated | | | | |
+| 07:30 | M15 Antalya: Fedor Sosedkin vs Rodion Chetverikov | unrated | | | | |
+| 07:30 | M15 Antalya: Daniil Stepanov vs Eneko Rios Perez | unrated | | | | |
+| 08:30 | W15 Antalya: Adelina Lacinova vs Pavla Sviglerova | unrated | | | | |
+| 08:30 | W15 Antalya: Beatris Spasova vs Nala Kovacic | unrated | | | | |
+| 08:30 | W15 Antalya: Andreea Prisacariu vs Sandugash Kenzhibayeva | thin market | Andreea Prisacariu | 90¢ | 88¢ | -1.9 |
+| 08:30 | M15 Antalya: Drazen Petrovic vs Dragos Nicolae Madaras | thin market | Drazen Petrovic | 13¢ | 13¢ | -1.0 |
+| 08:30 | M15 Antalya: Alexander Wagner vs Evangelos Kypriotis | unrated | | | | |
+| 08:30 | M15 Antalya: Dmitry Popko vs Cagan Efe Tufekci | unrated | | | | |
+| 08:30 | M15 Antalya: Matteo Mura vs Jip Langerhuizen | unrated | | | | |
+| 09:30 | W15 Antalya: Klara Vaja vs Ustiniya Lekomtseva | thin market | Ustiniya Lekomtseva | 78¢ | 79¢ | +0.3 |
+| 10:30 | UTR: Karim Al-Amin vs. Tomas Curras Abasolo | thin market | Tomas Curras Abasolo | 91¢ | 51¢ | -40.6 |
+| 10:30 | UTR: Deni Zmak vs. Alberto Perez Mellado | unrated | | | | |
 | 15:30 | UTR: Achyuth Binu vs. Jou-George Gnjidic | unrated | | | | |
 | 15:30 | UTR: Marcus Schoeman vs. William Freshwater | unrated | | | | |
 
@@ -81,6 +78,6 @@ Nothing cleared the 3-point bar after fees.
 
 ## Model check (last 90 days, out of sample)
 
-6942 matches. Picked the winner 62.1% of the time. Log loss 0.6231 (a coin flip scores 0.6931; lower is better).
+6922 matches. Picked the winner 62.2% of the time. Log loss 0.6225 (a coin flip scores 0.6931; lower is better).
 
 _Model estimates, not betting advice. No result is guaranteed. 21+ where required. 1-800-GAMBLER._
