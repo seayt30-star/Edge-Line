@@ -1,6 +1,6 @@
 {
- "date": "2026-12-20",
- "generated": "2026-12-20 18:28",
+ "date": "2026-12-21",
+ "generated": "2026-12-21 12:28",
  "rules": {
   "min_edge": 0.03,
   "max_spread": 0.04,
@@ -9,253 +9,381 @@
  },
  "backtest": {
   "test": {
-   "test_ll_combined": 0.5675,
-   "test_ll_market": 0.5696,
-   "test_ll_elo": 0.658,
-   "test_acc_market": 0.6996,
-   "test_acc_combined": 0.697
+   "test_ll_combined": 0.5649,
+   "test_ll_market": 0.567,
+   "test_ll_elo": 0.6557,
+   "test_acc_market": 0.7005,
+   "test_acc_combined": 0.7011
   },
   "rule_test": {
    "0.01": {
-    "bets": 653,
-    "wins": 313,
-    "roi": -0.0465
+    "bets": 673,
+    "wins": 320,
+    "roi": -0.0453
    },
    "0.02": {
-    "bets": 385,
-    "wins": 175,
-    "roi": 0.0254
+    "bets": 391,
+    "wins": 174,
+    "roi": 0.0281
    },
    "0.03": {
-    "bets": 257,
-    "wins": 107,
-    "roi": 0.0305
+    "bets": 262,
+    "wins": 105,
+    "roi": -0.001
    },
    "0.05": {
-    "bets": 140,
-    "wins": 71,
-    "roi": 0.2681
+    "bets": 145,
+    "wins": 73,
+    "roi": 0.2636
    }
   },
-  "test_from": "2026-10-29",
-  "test_to": "2026-12-13"
+  "test_from": "2026-10-30",
+  "test_to": "2026-12-20"
  },
  "board": [
   {
-   "id": "7948137",
-   "t": "2026-12-20T18:30:00+00:00",
-   "event": "UTR: Jou-George Gnjidic vs. William Freshwater",
-   "a": "Jou-George Gnjidic",
-   "b": "William Freshwater",
-   "liquidity": 9.02,
-   "volume": 0.0,
-   "slug": "utr-gnjidic-freshwa-2026-12-21",
-   "spread": 0.9,
+   "id": "7883210",
+   "t": "2026-12-21T12:30:00+00:00",
+   "event": "UTR: Sean Hodkin vs. Dylan Davies",
+   "a": "Sean Hodkin",
+   "b": "Dylan Davies",
+   "liquidity": 93.85265475,
+   "volume": 55.454545,
+   "slug": "utr-hodkin-davies-2026-12-20",
+   "spread": 0.11,
    "rated": {
-    "Jou-George Gnjidic": 4,
-    "William Freshwater": 0
+    "Sean Hodkin": 5,
+    "Dylan Davies": 5
    },
    "verdict": "unrated"
   },
   {
-   "id": "7943036",
-   "t": "2026-12-20T18:31:30.878000+00:00",
-   "event": "M15 Bali: Azuma Visaya vs Denis Vishenchuk Vishenko",
-   "a": "Azuma Visaya",
-   "b": "Denis Vishenchuk Vishenko",
-   "liquidity": 2.7,
-   "volume": 0.0,
-   "slug": "itf-visaya1-vishen1-2026-12-21",
-   "spread": 0.91,
+   "id": "7944221",
+   "t": "2026-12-21T12:52:30.310000+00:00",
+   "event": "M15 Antalya: Fedor Sosedkin vs Alper Okay Meryumoglu",
+   "a": "Fedor Sosedkin",
+   "b": "Alper Okay Meryumoglu",
+   "liquidity": 2579.35421,
+   "volume": 70.0,
+   "slug": "itf-sosedk1-meryum1-2026-12-21",
+   "spread": 0.001,
    "rated": {
-    "Azuma Visaya": 27,
-    "Denis Vishenchuk Vishenko": 17
+    "Fedor Sosedkin": 14,
+    "Alper Okay Meryumoglu": 1
    },
    "verdict": "unrated"
   },
   {
-   "id": "7927161",
-   "t": "2026-12-20T18:37:30.976000+00:00",
-   "event": "M15 Monastir: Maciej Kazanowski vs Tim Ritzer",
-   "a": "Maciej Kazanowski",
-   "b": "Tim Ritzer",
-   "liquidity": 1.8,
+   "id": "7883206",
+   "t": "2026-12-21T12:55:00+00:00",
+   "event": "UTR: Theo Coats vs. Freddy Blaydes",
+   "a": "Theo Coats",
+   "b": "Freddy Blaydes",
+   "liquidity": 533.3207,
    "volume": 0.0,
-   "slug": "itf-kazano1-ritzer1-2026-12-20",
+   "slug": "utr-coats-blaydes-2026-12-20",
+   "spread": 0.21,
+   "rated": {
+    "Theo Coats": 4,
+    "Freddy Blaydes": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7944220",
+   "t": "2026-12-21T12:56:31.281000+00:00",
+   "event": "M15 Antalya: Daniil Stepanov vs Kancho Nedyalkov",
+   "a": "Daniil Stepanov",
+   "b": "Kancho Nedyalkov",
+   "liquidity": 1.7,
+   "volume": 0.0,
+   "slug": "itf-stepan2-nedyal1-2026-12-21",
    "spread": 0.96,
    "rated": {
-    "Maciej Kazanowski": 1,
-    "Tim Ritzer": 4
+    "Daniil Stepanov": 15,
+    "Kancho Nedyalkov": 1
    },
    "verdict": "unrated"
   },
   {
-   "id": "7927167",
-   "t": "2026-12-20T18:37:30.976000+00:00",
-   "event": "M15 Monastir: Dominique Graf vs Hugo Maurice",
-   "a": "Dominique Graf",
-   "b": "Hugo Maurice",
-   "liquidity": 2.0,
+   "id": "7944751",
+   "t": "2026-12-21T12:56:31.281000+00:00",
+   "event": "W15 Antalya: Alisa Kazimirova vs Nehir Dogan",
+   "a": "Alisa Kazimirova",
+   "b": "Nehir Dogan",
+   "liquidity": 1.7,
    "volume": 0.0,
-   "slug": "itf-graf1-mauric1-2026-12-20",
+   "slug": "itf-kazimi1-dogan1-2026-12-21",
    "spread": 0.96,
    "rated": {
-    "Dominique Graf": 10,
-    "Hugo Maurice": 12
+    "Alisa Kazimirova": 1,
+    "Nehir Dogan": 0
    },
    "verdict": "unrated"
   },
   {
-   "id": "7927169",
-   "t": "2026-12-20T18:37:30.976000+00:00",
-   "event": "M15 Monastir: Finn Reilly vs Noah Garcia",
-   "a": "Finn Reilly",
-   "b": "Noah Garcia",
-   "liquidity": 2.0,
+   "id": "7944752",
+   "t": "2026-12-21T12:56:31.281000+00:00",
+   "event": "W15 Antalya: Daria Volosova vs Sude Ulueren",
+   "a": "Daria Volosova",
+   "b": "Sude Ulueren",
+   "liquidity": 1.7,
    "volume": 0.0,
-   "slug": "itf-reilly1-garcia18-2026-12-20",
+   "slug": "itf-voloso1-uluere1-2026-12-21",
    "spread": 0.96,
    "rated": {
-    "Finn Reilly": 18,
-    "Noah Garcia": 0
+    "Daria Volosova": 4,
+    "Sude Ulueren": 1
    },
    "verdict": "unrated"
   },
   {
-   "id": "7927170",
-   "t": "2026-12-20T18:37:30.976000+00:00",
-   "event": "M15 Monastir: Filip Kosinski vs Sam Olszakowski",
-   "a": "Filip Kosinski",
-   "b": "Sam Olszakowski",
-   "liquidity": 2.5,
-   "volume": 0.0,
-   "slug": "itf-kosins1-olszak1-2026-12-20",
-   "spread": 0.91,
+   "id": "7944753",
+   "t": "2026-12-21T12:56:31.281000+00:00",
+   "event": "W15 Antalya: Sabina Shaydullina vs Patricia Maria Tig",
+   "a": "Sabina Shaydullina",
+   "b": "Patricia Maria Tig",
+   "liquidity": 2.442651,
+   "volume": 244.926988,
+   "slug": "itf-shaydu1-tig1-2026-12-21",
+   "spread": 0.967,
    "rated": {
-    "Filip Kosinski": 5,
-    "Sam Olszakowski": 0
+    "Sabina Shaydullina": 4,
+    "Patricia Maria Tig": 2
    },
    "verdict": "unrated"
   },
   {
-   "id": "7743328",
-   "t": "2026-12-20T18:50:00+00:00",
-   "event": "UTR: Mihai Alexandru Coman vs. Karim Al-Amin",
-   "a": "Mihai Alexandru Coman",
-   "b": "Karim Al-Amin",
-   "liquidity": 96.57,
+   "id": "7883203",
+   "t": "2026-12-21T13:05:00+00:00",
+   "event": "UTR: Amelia Rajecki vs. Isabella Wong",
+   "a": "Amelia Rajecki",
+   "b": "Isabella Wong",
+   "liquidity": 76.07,
    "volume": 0.0,
-   "slug": "utr-coman-alamin-2026-12-14",
-   "spread": 0.25,
+   "slug": "utr-rajecki-wong-2026-12-20",
+   "spread": 0.5,
    "rated": {
-    "Mihai Alexandru Coman": 17,
-    "Karim Al-Amin": 25
+    "Amelia Rajecki": 24,
+    "Isabella Wong": 3
    },
    "verdict": "unrated"
   },
   {
-   "id": "7934216",
-   "t": "2026-12-20T19:10:00+00:00",
-   "event": "UTR: Charlie Underwood vs. Alessandro-Damiano Ventre",
-   "a": "Charlie Underwood",
-   "b": "Alessandro-Damiano Ventre",
-   "liquidity": 81.27,
+   "id": "7948597",
+   "t": "2026-12-21T13:22:30.383000+00:00",
+   "event": "W15 Monastir: Mathilde Ngijol Carre vs Emna Mathlouthi",
+   "a": "Mathilde Ngijol Carre",
+   "b": "Emna Mathlouthi",
+   "liquidity": 1.7,
    "volume": 0.0,
-   "slug": "utr-underwo-ventre-2026-12-20",
-   "spread": 0.39,
+   "slug": "itf-carre2-mathlo1-2026-12-20",
+   "spread": 0.96,
    "rated": {
-    "Charlie Underwood": 0,
-    "Alessandro-Damiano Ventre": 3
+    "Mathilde Ngijol Carre": 8,
+    "Emna Mathlouthi": 4
    },
    "verdict": "unrated"
   },
   {
-   "id": "7934746",
-   "t": "2026-12-20T19:10:00+00:00",
-   "event": "UTR: Anne Christine Lutkemeyer Obregon vs. Sophia Dumitrascu",
-   "a": "Anne Christine Lutkemeyer Obregon",
-   "b": "Sophia Dumitrascu",
-   "liquidity": 5.0,
-   "volume": 0.0,
-   "slug": "utr-lutkeme-dumitra-2026-12-20",
-   "spread": 0.9,
+   "id": "7927164",
+   "t": "2026-12-21T13:26:30.997000+00:00",
+   "event": "M15 Monastir: Nemanja Sapic vs Farzan Amiri",
+   "a": "Nemanja Sapic",
+   "b": "Farzan Amiri",
+   "liquidity": 1.6,
+   "volume": 8.928572,
+   "slug": "itf-sapic1-amiri1-2026-12-20",
+   "spread": 0.96,
    "rated": {
-    "Anne Christine Lutkemeyer Obregon": 6,
-    "Sophia Dumitrascu": 6
+    "Nemanja Sapic": 4,
+    "Farzan Amiri": 4
    },
    "verdict": "unrated"
   },
   {
-   "id": "7935411",
-   "t": "2026-12-20T19:10:00+00:00",
-   "event": "UTR: Gus Grumet vs. Jp Day",
-   "a": "Gus Grumet",
-   "b": "Jp Day",
-   "liquidity": 224.3204,
+   "id": "7944227",
+   "t": "2026-12-21T13:28:30.314000+00:00",
+   "event": "M15 Antalya: Samuil Chestovaliev vs Ian Silva",
+   "a": "Samuil Chestovaliev",
+   "b": "Ian Silva",
+   "liquidity": 1.7,
    "volume": 0.0,
-   "slug": "utr-grumet-day-2026-12-20",
-   "spread": 0.13,
+   "slug": "itf-chesto1-silva15-2026-12-21",
+   "spread": 0.96,
    "rated": {
-    "Gus Grumet": 4,
-    "Jp Day": 1
+    "Samuil Chestovaliev": 15,
+    "Ian Silva": 1
    },
    "verdict": "unrated"
   },
   {
-   "id": "7948136",
-   "t": "2026-12-20T19:10:00+00:00",
-   "event": "UTR: Marcus Schoeman vs. Achyuth Binu",
-   "a": "Marcus Schoeman",
-   "b": "Achyuth Binu",
-   "liquidity": 9.02,
+   "id": "7944228",
+   "t": "2026-12-21T13:28:30.314000+00:00",
+   "event": "M15 Antalya: Fiete Julien Lorenz vs Riccardo DI VITA",
+   "a": "Fiete Julien Lorenz",
+   "b": "Riccardo DI VITA",
+   "liquidity": 1.7,
    "volume": 0.0,
-   "slug": "utr-schoema-binu-2026-12-21",
-   "spread": 0.9,
+   "slug": "itf-lorenz2-vita1-2026-12-21",
+   "spread": 0.96,
    "rated": {
-    "Marcus Schoeman": 0,
-    "Achyuth Binu": 1
+    "Fiete Julien Lorenz": 1,
+    "Riccardo DI VITA": 4
    },
    "verdict": "unrated"
   },
   {
-   "id": "7948138",
-   "t": "2026-12-20T19:15:00+00:00",
-   "event": "UTR: Benjamin Saltman vs. Samuel Zlotnik",
-   "a": "Benjamin Saltman",
-   "b": "Samuel Zlotnik",
-   "liquidity": 9.02,
+   "id": "7961588",
+   "t": "2026-12-21T13:30:00+00:00",
+   "event": "UTR: Leticia Romanova vs. Noemi La Cagnina",
+   "a": "Leticia Romanova",
+   "b": "Noemi La Cagnina",
+   "liquidity": 1860.9949,
    "volume": 0.0,
-   "slug": "utr-saltman-zlotnik-2026-12-21",
-   "spread": 0.9,
+   "slug": "utr-romanov-lacagni-2026-12-21",
+   "spread": 0.08,
    "rated": {
-    "Benjamin Saltman": 1,
-    "Samuel Zlotnik": 4
+    "Leticia Romanova": 16,
+    "Noemi La Cagnina": 16
    },
    "verdict": "unrated"
   },
   {
-   "id": "7934840",
-   "t": "2026-12-20T19:30:00+00:00",
-   "event": "UTR: Polina Marakhtanova vs. Tanvi Pandey",
-   "a": "Polina Marakhtanova",
-   "b": "Tanvi Pandey",
-   "liquidity": 12.32,
+   "id": "7961775",
+   "t": "2026-12-21T13:30:00+00:00",
+   "event": "UTR: Laurie Barendse vs. Shona Nakano",
+   "a": "Laurie Barendse",
+   "b": "Shona Nakano",
+   "liquidity": 124.22,
    "volume": 0.0,
-   "slug": "utr-marakht-pandey-2026-12-20",
-   "spread": 0.49,
+   "slug": "utr-barends-nakano-2026-12-21",
+   "spread": 0.28,
    "rated": {
-    "Polina Marakhtanova": 2,
-    "Tanvi Pandey": 5
+    "Laurie Barendse": 3,
+    "Shona Nakano": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7948598",
+   "t": "2026-12-21T13:42:31.222000+00:00",
+   "event": "W15 Monastir: Elsa Goy vs Marija Semenistaja",
+   "a": "Elsa Goy",
+   "b": "Marija Semenistaja",
+   "liquidity": 33.616,
+   "volume": 0.0,
+   "slug": "itf-goy1-semeni1-2026-12-20",
+   "spread": 0.14,
+   "rated": {
+    "Elsa Goy": 0,
+    "Marija Semenistaja": 11
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7927176",
+   "t": "2026-12-21T13:49:31.075000+00:00",
+   "event": "M15 Monastir: Laurenz Grabia vs Ruslan Serazhetdinov",
+   "a": "Laurenz Grabia",
+   "b": "Ruslan Serazhetdinov",
+   "liquidity": 1.6,
+   "volume": 0.0,
+   "slug": "itf-grabia1-serazh1-2026-12-20",
+   "spread": 0.96,
+   "rated": {
+    "Laurenz Grabia": 0,
+    "Ruslan Serazhetdinov": 11
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7944224",
+   "t": "2026-12-21T13:56:31.281000+00:00",
+   "event": "M15 Antalya: Matteo Mura vs Alejandro Mateo Berge Nourescu",
+   "a": "Matteo Mura",
+   "b": "Alejandro Mateo Berge Nourescu",
+   "liquidity": 2.1,
+   "volume": 0.0,
+   "slug": "itf-mura1-noures1-2026-12-21",
+   "spread": 0.96,
+   "rated": {
+    "Matteo Mura": 10,
+    "Alejandro Mateo Berge Nourescu": 14
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7944226",
+   "t": "2026-12-21T13:56:31.281000+00:00",
+   "event": "M15 Antalya: Rodion Chetverikov vs ADRIAN CONSTANTIN",
+   "a": "Rodion Chetverikov",
+   "b": "ADRIAN CONSTANTIN",
+   "liquidity": 50.0896,
+   "volume": 7.692308,
+   "slug": "itf-chetve1-consta2-2026-12-21",
+   "spread": 0.47,
+   "rated": {
+    "Rodion Chetverikov": 6,
+    "ADRIAN CONSTANTIN": 11
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7944229",
+   "t": "2026-12-21T13:56:31.281000+00:00",
+   "event": "M15 Antalya: Mikhail Fufygin vs Kurt Sayan",
+   "a": "Mikhail Fufygin",
+   "b": "Kurt Sayan",
+   "liquidity": 1.7,
+   "volume": 0.0,
+   "slug": "itf-fufygi1-sayan1-2026-12-21",
+   "spread": 0.96,
+   "rated": {
+    "Mikhail Fufygin": 5,
+    "Kurt Sayan": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7944754",
+   "t": "2026-12-21T13:56:31.281000+00:00",
+   "event": "W15 Antalya: Yevheniia Zelenska vs Sofia Tikus",
+   "a": "Yevheniia Zelenska",
+   "b": "Sofia Tikus",
+   "liquidity": 1.7,
+   "volume": 0.0,
+   "slug": "itf-zelens1-tikus1-2026-12-21",
+   "spread": 0.96,
+   "rated": {
+    "Yevheniia Zelenska": 4,
+    "Sofia Tikus": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7883160",
+   "t": "2026-12-21T14:05:00+00:00",
+   "event": "UTR: Thomas Drayton vs. Rhys Lawlor",
+   "a": "Thomas Drayton",
+   "b": "Rhys Lawlor",
+   "liquidity": 99.8166,
+   "volume": 0.0,
+   "slug": "utr-drayton-lawlor-2026-12-20",
+   "spread": 0.48,
+   "rated": {
+    "Thomas Drayton": 24,
+    "Rhys Lawlor": 14
    },
    "verdict": "unrated"
   },
   {
    "id": "7927178",
-   "t": "2026-12-20T19:37:30.976000+00:00",
+   "t": "2026-12-21T14:09:31.371000+00:00",
    "event": "M15 Monastir: Liviu Popirlan vs Akhil Kumar Reddy Devarapalli",
    "a": "Liviu Popirlan",
    "b": "Akhil Kumar Reddy Devarapalli",
-   "liquidity": 2.0,
+   "liquidity": 1.6,
    "volume": 0.0,
    "slug": "itf-popirl1-devara1-2026-12-20",
    "spread": 0.96,
@@ -267,14 +395,14 @@
   },
   {
    "id": "7948594",
-   "t": "2026-12-20T19:37:30.976000+00:00",
+   "t": "2026-12-21T14:09:31.371000+00:00",
    "event": "W15 Monastir: Yelena Lebeau vs Anna Brunet-Brady",
    "a": "Yelena Lebeau",
    "b": "Anna Brunet-Brady",
-   "liquidity": 3.0,
+   "liquidity": 1.7,
    "volume": 0.0,
    "slug": "itf-lebeau1-brunet1-2026-12-20",
-   "spread": 0.94,
+   "spread": 0.96,
    "rated": {
     "Yelena Lebeau": 3,
     "Anna Brunet-Brady": 7
@@ -283,14 +411,14 @@
   },
   {
    "id": "7948595",
-   "t": "2026-12-20T19:37:30.976000+00:00",
+   "t": "2026-12-21T14:09:31.371000+00:00",
    "event": "W15 Monastir: Rana Haouas vs Yoana Moneva",
    "a": "Rana Haouas",
    "b": "Yoana Moneva",
-   "liquidity": 3.0,
+   "liquidity": 1.7,
    "volume": 0.0,
    "slug": "itf-haouas1-moneva1-2026-12-20",
-   "spread": 0.94,
+   "spread": 0.96,
    "rated": {
     "Rana Haouas": 2,
     "Yoana Moneva": 13
@@ -298,76 +426,60 @@
    "verdict": "unrated"
   },
   {
-   "id": "7948134",
-   "t": "2026-12-20T20:00:00+00:00",
-   "event": "UTR: Mia Chudejova vs. Didi Bredberg Canizares",
-   "a": "Mia Chudejova",
-   "b": "Didi Bredberg Canizares",
-   "liquidity": 80.57,
+   "id": "7883191",
+   "t": "2026-12-21T14:15:00+00:00",
+   "event": "UTR: Abby Kelliher vs. Ema Baraniakova",
+   "a": "Abby Kelliher",
+   "b": "Ema Baraniakova",
+   "liquidity": 296.71,
    "volume": 0.0,
-   "slug": "utr-chudejo-bredber-2026-12-20",
-   "spread": 0.34,
+   "slug": "utr-kellihe-barania-2026-12-20",
+   "spread": 0.2,
    "rated": {
-    "Mia Chudejova": 15,
-    "Didi Bredberg Canizares": 12
+    "Abby Kelliher": 1,
+    "Ema Baraniakova": 1
    },
    "verdict": "unrated"
   },
   {
-   "id": "7948598",
-   "t": "2026-12-20T20:09:30.980000+00:00",
-   "event": "W15 Monastir: Elsa Goy vs Marija Semenistaja",
-   "a": "Elsa Goy",
-   "b": "Marija Semenistaja",
-   "liquidity": 3.0,
+   "id": "7961739",
+   "t": "2026-12-21T14:22:30.383000+00:00",
+   "event": "W15 Monastir: Delia Gaillard vs Sarah Boussaffir",
+   "a": "Delia Gaillard",
+   "b": "Sarah Boussaffir",
+   "liquidity": 35.514,
    "volume": 0.0,
-   "slug": "itf-goy1-semeni1-2026-12-20",
-   "spread": 0.94,
+   "slug": "itf-gailla1-boussa1-2026-12-21",
+   "spread": 0.15,
    "rated": {
-    "Elsa Goy": 0,
-    "Marija Semenistaja": 11
+    "Delia Gaillard": 21,
+    "Sarah Boussaffir": 13
    },
    "verdict": "unrated"
   },
   {
-   "id": "7927176",
-   "t": "2026-12-20T20:09:31.984000+00:00",
-   "event": "M15 Monastir: Laurenz Grabia vs Ruslan Serazhetdinov",
-   "a": "Laurenz Grabia",
-   "b": "Ruslan Serazhetdinov",
-   "liquidity": 2.0,
-   "volume": 0.0,
-   "slug": "itf-grabia1-serazh1-2026-12-20",
-   "spread": 0.96,
+   "id": "7927173",
+   "t": "2026-12-21T14:26:30.997000+00:00",
+   "event": "M15 Monastir: Xing Dao Chen vs Mohamed Amin Oueslati",
+   "a": "Xing Dao Chen",
+   "b": "Mohamed Amin Oueslati",
+   "liquidity": 831.939047,
+   "volume": 885.458104,
+   "slug": "itf-chen8-ouesla1-2026-12-20",
+   "spread": 0.09,
    "rated": {
-    "Laurenz Grabia": 0,
-    "Ruslan Serazhetdinov": 11
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7948597",
-   "t": "2026-12-20T20:37:30.976000+00:00",
-   "event": "W15 Monastir: Mathilde Ngijol Carre vs Emna Mathlouthi",
-   "a": "Mathilde Ngijol Carre",
-   "b": "Emna Mathlouthi",
-   "liquidity": 3.0,
-   "volume": 0.0,
-   "slug": "itf-carre2-mathlo1-2026-12-20",
-   "spread": 0.94,
-   "rated": {
-    "Mathilde Ngijol Carre": 8,
-    "Emna Mathlouthi": 4
+    "Xing Dao Chen": 22,
+    "Mohamed Amin Oueslati": 6
    },
    "verdict": "unrated"
   },
   {
    "id": "7927175",
-   "t": "2026-12-20T21:09:30.980000+00:00",
+   "t": "2026-12-21T14:42:31.222000+00:00",
    "event": "M15 Monastir: Drexler Dy vs Miles Speer",
    "a": "Drexler Dy",
    "b": "Miles Speer",
-   "liquidity": 2.0,
+   "liquidity": 1.6,
    "volume": 0.0,
    "slug": "itf-dy1-speer1-2026-12-20",
    "spread": 0.96,
@@ -379,11 +491,11 @@
   },
   {
    "id": "7927172",
-   "t": "2026-12-20T21:09:31.984000+00:00",
+   "t": "2026-12-21T14:49:31.075000+00:00",
    "event": "M15 Monastir: Fedor Altukhov vs Ivan Dorokhov",
    "a": "Fedor Altukhov",
    "b": "Ivan Dorokhov",
-   "liquidity": 2.0,
+   "liquidity": 1.6,
    "volume": 0.0,
    "slug": "itf-altukh1-dorokh1-2026-12-20",
    "spread": 0.96,
@@ -394,1199 +506,15 @@
    "verdict": "unrated"
   },
   {
-   "id": "7948596",
-   "t": "2026-12-20T22:09:30.980000+00:00",
-   "event": "W15 Monastir: Soo Young Choi vs Sasha Natalie Chimedza",
-   "a": "Soo Young Choi",
-   "b": "Sasha Natalie Chimedza",
-   "liquidity": 3.0,
-   "volume": 0.0,
-   "slug": "itf-choi5-chimed1-2026-12-20",
-   "spread": 0.94,
-   "rated": {
-    "Soo Young Choi": 2,
-    "Sasha Natalie Chimedza": 2
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7898088",
-   "t": "2026-12-21T01:00:00+00:00",
-   "event": "UTR: Rena Tanaka vs. Ayaho Okude Okude",
-   "a": "Rena Tanaka",
-   "b": "Ayaho Okude Okude",
-   "liquidity": 1206.6986,
-   "volume": 0.0,
-   "slug": "utr-tanaka-okude-2026-12-21",
-   "spread": 0.26,
-   "rated": {
-    "Rena Tanaka": 1,
-    "Ayaho Okude Okude": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7898175",
-   "t": "2026-12-21T01:00:00+00:00",
-   "event": "UTR: Toa Maeda vs. Natsuki Yamamoto",
-   "a": "Toa Maeda",
-   "b": "Natsuki Yamamoto",
-   "liquidity": 9.0,
-   "volume": 0.0,
-   "slug": "utr-maeda-yamamot-2026-12-21",
-   "spread": 0.82,
-   "rated": {
-    "Toa Maeda": 0,
-    "Natsuki Yamamoto": 20
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7898190",
-   "t": "2026-12-21T01:00:00+00:00",
-   "event": "UTR: Hikaru Takahashi vs. Kosuke Shibano",
-   "a": "Hikaru Takahashi",
-   "b": "Kosuke Shibano",
-   "liquidity": 766.4436,
-   "volume": 0.0,
-   "slug": "utr-takahas-shibano-2026-12-21",
-   "spread": 0.18,
-   "rated": {
-    "Hikaru Takahashi": 0,
-    "Kosuke Shibano": 5
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7898191",
-   "t": "2026-12-21T01:00:00+00:00",
-   "event": "UTR: Taichi Wakamatsu vs. Ryusei Hashimoto",
-   "a": "Taichi Wakamatsu",
-   "b": "Ryusei Hashimoto",
-   "liquidity": 1474.177,
-   "volume": 0.0,
-   "slug": "utr-wakamat-hashimo-2026-12-21",
-   "spread": 0.2,
-   "rated": {
-    "Taichi Wakamatsu": 0,
-    "Ryusei Hashimoto": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7898571",
-   "t": "2026-12-21T01:00:00+00:00",
-   "event": "UTR: Ichino Horikawa vs. Ayana Yaguchi",
-   "a": "Ichino Horikawa",
-   "b": "Ayana Yaguchi",
-   "liquidity": 766.7838,
-   "volume": 0.0,
-   "slug": "utr-horikaw-yaguchi-2026-12-21",
-   "spread": 0.2,
-   "rated": {
-    "Ichino Horikawa": 0,
-    "Ayana Yaguchi": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7943037",
-   "t": "2026-12-21T01:00:00+00:00",
-   "event": "M15 Bali: Dmitry Dolzhenkov vs Jake Dembo",
-   "a": "Dmitry Dolzhenkov",
-   "b": "Jake Dembo",
-   "liquidity": 132.2448,
-   "volume": 14.705883,
-   "slug": "itf-dolzhe1-dembo1-2026-12-21",
-   "spread": 0.06,
-   "rated": {
-    "Dmitry Dolzhenkov": 19,
-    "Jake Dembo": 16
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7943038",
-   "t": "2026-12-21T01:00:00+00:00",
-   "event": "M15 Bali: Alexander Chang vs Yu Tanaka",
-   "a": "Alexander Chang",
-   "b": "Yu Tanaka",
-   "liquidity": 1028.2038,
-   "volume": 321.894606,
-   "slug": "itf-chang2-tanaka1-2026-12-21",
-   "spread": 0.05,
-   "rated": {
-    "Alexander Chang": 35,
-    "Yu Tanaka": 17
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7943040",
-   "t": "2026-12-21T01:00:00+00:00",
-   "event": "M15 Bali: Arjun Mehrotra vs Karl Kazuma Lee",
-   "a": "Arjun Mehrotra",
-   "b": "Karl Kazuma Lee",
-   "liquidity": 1142.634,
-   "volume": 264.683531,
-   "slug": "itf-mehrot1-lee20-2026-12-21",
-   "spread": 0.04,
-   "rated": {
-    "Arjun Mehrotra": 20,
-    "Karl Kazuma Lee": 13
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7943039",
-   "t": "2026-12-21T01:00:00+00:00",
-   "event": "M15 Bali: Egor Agafonov vs Mikal Statham",
-   "a": "Egor Agafonov",
-   "b": "Mikal Statham",
-   "liquidity": 610.1695,
-   "volume": 0.0,
-   "slug": "itf-agafon1-statha1-2026-12-21",
-   "spread": 0.07,
-   "rated": {
-    "Egor Agafonov": 13,
-    "Mikal Statham": 11
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7898100",
-   "t": "2026-12-21T02:10:00+00:00",
-   "event": "UTR: Sayuki Nagatomo vs. Kaili Demi Teso",
-   "a": "Sayuki Nagatomo",
-   "b": "Kaili Demi Teso",
-   "liquidity": 4.9,
-   "volume": 0.0,
-   "slug": "utr-nagatom-teso-2026-12-21",
-   "spread": 0.8,
-   "rated": {
-    "Sayuki Nagatomo": 1,
-    "Kaili Demi Teso": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7898187",
-   "t": "2026-12-21T02:10:00+00:00",
-   "event": "UTR: Aryan Jit Singh vs. Riku Nakamoto",
-   "a": "Aryan Jit Singh",
-   "b": "Riku Nakamoto",
-   "liquidity": 3.9,
-   "volume": 0.0,
-   "slug": "utr-singh-nakamot-2026-12-21",
-   "spread": 0.84,
-   "rated": {
-    "Aryan Jit Singh": 10,
-    "Riku Nakamoto": 3
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7898195",
-   "t": "2026-12-21T02:10:00+00:00",
-   "event": "UTR: Koyu Yanagi vs. Kosuke Nakanishi",
-   "a": "Koyu Yanagi",
-   "b": "Kosuke Nakanishi",
-   "liquidity": 3.9,
-   "volume": 0.0,
-   "slug": "utr-yanagi-nakanis-2026-12-21",
-   "spread": 0.84,
-   "rated": {
-    "Koyu Yanagi": 1,
-    "Kosuke Nakanishi": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7898233",
-   "t": "2026-12-21T02:15:00+00:00",
-   "event": "UTR: Ryusei Miyazato vs. Keita Kuroda",
-   "a": "Ryusei Miyazato",
-   "b": "Keita Kuroda",
-   "liquidity": 1135.5619,
-   "volume": 0.0,
-   "slug": "utr-miyazat-kuroda-2026-12-21",
-   "spread": 0.14,
-   "rated": {
-    "Ryusei Miyazato": 0,
-    "Keita Kuroda": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7943041",
-   "t": "2026-12-21T02:15:00+00:00",
-   "event": "M15 Bali: Ryotaro Taguchi vs Niklas Grunewald",
-   "a": "Ryotaro Taguchi",
-   "b": "Niklas Grunewald",
-   "liquidity": 1036.2582,
-   "volume": 118.499197,
-   "slug": "itf-taguch1-grunew1-2026-12-21",
-   "spread": 0.03,
-   "rated": {
-    "Ryotaro Taguchi": 25,
-    "Niklas Grunewald": 17
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7943042",
-   "t": "2026-12-21T02:15:00+00:00",
-   "event": "M15 Bali: Evgenii Tiurnev vs Gunawan Trismuwantara",
-   "a": "Evgenii Tiurnev",
-   "b": "Gunawan Trismuwantara",
-   "liquidity": 17.5218,
-   "volume": 0.0,
-   "slug": "itf-tiurne1-trismu1-2026-12-21",
-   "spread": 0.14,
-   "rated": {
-    "Evgenii Tiurnev": 13,
-    "Gunawan Trismuwantara": 16
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7898099",
-   "t": "2026-12-21T03:30:00+00:00",
-   "event": "UTR: Yuki Nishikawa vs. Moka Ito",
-   "a": "Yuki Nishikawa",
-   "b": "Moka Ito",
-   "liquidity": 4.9,
-   "volume": 0.0,
-   "slug": "utr-nishika-ito-2026-12-21",
-   "spread": 0.8,
-   "rated": {
-    "Yuki Nishikawa": 0,
-    "Moka Ito": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7898181",
-   "t": "2026-12-21T03:30:00+00:00",
-   "event": "UTR: Kodai Abe vs. Hiiro Sakamoto",
-   "a": "Kodai Abe",
-   "b": "Hiiro Sakamoto",
-   "liquidity": 7.15,
-   "volume": 0.0,
-   "slug": "utr-abe-sakamot-2026-12-21",
-   "spread": 0.71,
-   "rated": {
-    "Kodai Abe": 0,
-    "Hiiro Sakamoto": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7898192",
-   "t": "2026-12-21T03:30:00+00:00",
-   "event": "UTR: Koshiro Nakamae vs. Kotaro Mochizuki",
-   "a": "Koshiro Nakamae",
-   "b": "Kotaro Mochizuki",
-   "liquidity": 557.2032,
-   "volume": 0.0,
-   "slug": "utr-nakamae-mochizu-2026-12-21",
-   "spread": 0.19,
-   "rated": {
-    "Koshiro Nakamae": 0,
-    "Kotaro Mochizuki": 6
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7939639",
-   "t": "2026-12-21T04:00:00+00:00",
-   "event": "W35 Pune: Aishwarya Jadhav vs Riya Sachdeva",
-   "a": "Aishwarya Jadhav",
-   "b": "Riya Sachdeva",
-   "liquidity": 772.6823,
-   "volume": 493.720002,
-   "slug": "itf-jadhav2-sachde3-2026-12-21",
-   "spread": 0.02,
-   "rated": {
-    "Aishwarya Jadhav": 8,
-    "Riya Sachdeva": 6
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7939640",
-   "t": "2026-12-21T04:00:00+00:00",
-   "event": "W35 Pune: Mandegar Farzami vs Parthsarthi Arun Mundhe",
-   "a": "Mandegar Farzami",
-   "b": "Parthsarthi Arun Mundhe",
-   "liquidity": 545.8799,
-   "volume": 0.0,
-   "slug": "itf-farzam1-mundhe1-2026-12-21",
-   "spread": 0.08,
-   "rated": {
-    "Mandegar Farzami": 21,
-    "Parthsarthi Arun Mundhe": 6
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7939641",
-   "t": "2026-12-21T04:00:00+00:00",
-   "event": "W35 Pune: Akanksha Dileep Nitture vs Yuka Matsumoto",
-   "a": "Akanksha Dileep Nitture",
-   "b": "Yuka Matsumoto",
-   "liquidity": 552.9745,
-   "volume": 6.944442,
-   "slug": "itf-nittur1-matsum1-2026-12-21",
-   "spread": 0.07,
-   "rated": {
-    "Akanksha Dileep Nitture": 5,
-    "Yuka Matsumoto": 34
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7939643",
-   "t": "2026-12-21T04:00:00+00:00",
-   "event": "W35 Pune: Maiko Uchijima vs POOJA INGALE",
-   "a": "Maiko Uchijima",
-   "b": "POOJA INGALE",
-   "liquidity": 383.31988424,
-   "volume": 14.285716,
-   "slug": "itf-uchiji1-ingale2-2026-12-21",
-   "spread": 0.01,
-   "rated": {
-    "Maiko Uchijima": 29,
-    "POOJA INGALE": 4
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7898091",
-   "t": "2026-12-21T04:45:00+00:00",
-   "event": "UTR: Riko Ueda vs. Miyu Nakashima",
-   "a": "Riko Ueda",
-   "b": "Miyu Nakashima",
-   "liquidity": 3.15,
-   "volume": 0.0,
-   "slug": "utr-ueda-nakashi-2026-12-21",
-   "spread": 0.87,
-   "rated": {
-    "Riko Ueda": 0,
-    "Miyu Nakashima": 15
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7939642",
-   "t": "2026-12-21T05:30:00+00:00",
-   "event": "W35 Pune: Jennifer Luikham vs Bela Tamhankar",
-   "a": "Jennifer Luikham",
-   "b": "Bela Tamhankar",
-   "liquidity": 625.1303,
-   "volume": 11.5,
-   "slug": "itf-luikha1-tamhan1-2026-12-21",
-   "spread": 0.07,
-   "rated": {
-    "Jennifer Luikham": 4,
-    "Bela Tamhankar": 5
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7939644",
-   "t": "2026-12-21T05:30:00+00:00",
-   "event": "W35 Pune: Maria Mikhailova vs Mu Jie Tzeng",
-   "a": "Maria Mikhailova",
-   "b": "Mu Jie Tzeng",
-   "liquidity": 445.7593,
-   "volume": 0.0,
-   "slug": "itf-mikhai1-tzeng1-2026-12-21",
-   "spread": 0.07,
-   "rated": {
-    "Maria Mikhailova": 16,
-    "Mu Jie Tzeng": 18
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7939645",
-   "t": "2026-12-21T07:00:00+00:00",
-   "event": "W35 Pune: Yashaswini Panwar vs Prathyusha Rachapudi",
-   "a": "Yashaswini Panwar",
-   "b": "Prathyusha Rachapudi",
-   "liquidity": 619.3132,
-   "volume": 1216.971224,
-   "slug": "itf-panwar1-rachap1-2026-12-21",
-   "spread": 0.07,
-   "rated": {
-    "Yashaswini Panwar": 11,
-    "Prathyusha Rachapudi": 10
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7939646",
-   "t": "2026-12-21T07:00:00+00:00",
-   "event": "W35 Pune: Sevil Yuldasheva vs Hiroko Kuwata",
-   "a": "Sevil Yuldasheva",
-   "b": "Hiroko Kuwata",
-   "liquidity": 594.3204,
-   "volume": 26.111112,
-   "slug": "itf-yuldas1-kuwata1-2026-12-21",
-   "spread": 0.07,
-   "rated": {
-    "Sevil Yuldasheva": 24,
-    "Hiroko Kuwata": 7
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944214",
-   "t": "2026-12-21T07:00:00+00:00",
-   "event": "M15 Antalya: Luca Ugel vs Evan Galea",
-   "a": "Luca Ugel",
-   "b": "Evan Galea",
-   "liquidity": 39.2163,
-   "volume": 12.0,
-   "slug": "itf-ugel1-galea1-2026-12-21",
-   "spread": 0.15,
-   "rated": {
-    "Luca Ugel": 7,
-    "Evan Galea": 17
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944215",
-   "t": "2026-12-21T07:00:00+00:00",
-   "event": "M15 Antalya: Mustapha El Natour vs Aril Kayra Tuna",
-   "a": "Mustapha El Natour",
-   "b": "Aril Kayra Tuna",
-   "liquidity": 18.9139,
-   "volume": 0.0,
-   "slug": "itf-natour1-tuna2-2026-12-21",
-   "spread": 0.14,
-   "rated": {
-    "Mustapha El Natour": 24,
-    "Aril Kayra Tuna": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944216",
-   "t": "2026-12-21T07:00:00+00:00",
-   "event": "M15 Antalya: Matteo Caravelli vs Julius Seitz",
-   "a": "Matteo Caravelli",
-   "b": "Julius Seitz",
-   "liquidity": 5.3,
-   "volume": 0.0,
-   "slug": "itf-carave1-seitz1-2026-12-21",
-   "spread": 0.88,
-   "rated": {
-    "Matteo Caravelli": 1,
-    "Julius Seitz": 2
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944740",
-   "t": "2026-12-21T07:00:00+00:00",
-   "event": "W15 Antalya: Monika Gospodinova vs ARINA YAKUSHEVA",
-   "a": "Monika Gospodinova",
-   "b": "ARINA YAKUSHEVA",
-   "liquidity": 14.1484,
-   "volume": 0.0,
-   "slug": "itf-gospod1-yakush1-2026-12-21",
-   "spread": 0.12,
-   "rated": {
-    "Monika Gospodinova": 13,
-    "ARINA YAKUSHEVA": 3
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944741",
-   "t": "2026-12-21T07:00:00+00:00",
-   "event": "W15 Antalya: Andreya Glushkova vs Senem Nalbant",
-   "a": "Andreya Glushkova",
-   "b": "Senem Nalbant",
-   "liquidity": 4.2,
-   "volume": 0.0,
-   "slug": "itf-glushk1-nalban1-2026-12-21",
-   "spread": 0.88,
-   "rated": {
-    "Andreya Glushkova": 16,
-    "Senem Nalbant": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944742",
-   "t": "2026-12-21T07:00:00+00:00",
-   "event": "W15 Antalya: Hana Shabanpour vs Ayshan Karimli",
-   "a": "Hana Shabanpour",
-   "b": "Ayshan Karimli",
-   "liquidity": 4.2,
-   "volume": 0.0,
-   "slug": "itf-shaban1-kariml1-2026-12-21",
-   "spread": 0.88,
-   "rated": {
-    "Hana Shabanpour": 6,
-    "Ayshan Karimli": 2
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944744",
-   "t": "2026-12-21T07:00:00+00:00",
-   "event": "W15 Antalya: Ginevra De Angelis vs Ulyana Romanova",
-   "a": "Ginevra De Angelis",
-   "b": "Ulyana Romanova",
-   "liquidity": 17.0982,
-   "volume": 0.0,
-   "slug": "itf-angeli1-romano3-2026-12-21",
-   "spread": 0.14,
-   "rated": {
-    "Ginevra De Angelis": 7,
-    "Ulyana Romanova": 2
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944743",
-   "t": "2026-12-21T07:00:00+00:00",
-   "event": "W15 Antalya: Yaroslava Sribna vs Natalie Tsomaia",
-   "a": "Yaroslava Sribna",
-   "b": "Natalie Tsomaia",
-   "liquidity": 15.7331,
-   "volume": 0.0,
-   "slug": "itf-sribna1-tsomai1-2026-12-21",
-   "spread": 0.15,
-   "rated": {
-    "Yaroslava Sribna": 4,
-    "Natalie Tsomaia": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944217",
-   "t": "2026-12-21T08:00:00+00:00",
-   "event": "M15 Antalya: Aleksandr Chistiakov vs Artjoms Afanasjevs",
-   "a": "Aleksandr Chistiakov",
-   "b": "Artjoms Afanasjevs",
-   "liquidity": 11.46,
-   "volume": 10.82,
-   "slug": "itf-chisti1-afanas1-2026-12-21",
-   "spread": 0.76,
-   "rated": {
-    "Aleksandr Chistiakov": 2,
-    "Artjoms Afanasjevs": 17
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944218",
-   "t": "2026-12-21T08:00:00+00:00",
-   "event": "M15 Antalya: Alexander Gschiel vs Samuele Tondelli",
-   "a": "Alexander Gschiel",
-   "b": "Samuele Tondelli",
-   "liquidity": 14.9872,
-   "volume": 0.0,
-   "slug": "itf-gschie1-tondel1-2026-12-21",
-   "spread": 0.14,
-   "rated": {
-    "Alexander Gschiel": 10,
-    "Samuele Tondelli": 2
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944219",
-   "t": "2026-12-21T08:00:00+00:00",
-   "event": "M15 Antalya: Jannik Soetebier vs GIAMPAOLO PESCUCCI",
-   "a": "Jannik Soetebier",
-   "b": "GIAMPAOLO PESCUCCI",
-   "liquidity": 16.1418,
-   "volume": 0.0,
-   "slug": "itf-soeteb1-pescuc2-2026-12-21",
-   "spread": 0.15,
-   "rated": {
-    "Jannik Soetebier": 6,
-    "GIAMPAOLO PESCUCCI": 5
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944745",
-   "t": "2026-12-21T08:00:00+00:00",
-   "event": "W15 Antalya: minel naz kaynak vs Anja Bianchi",
-   "a": "minel naz kaynak",
-   "b": "Anja Bianchi",
-   "liquidity": 16.9037,
-   "volume": 0.0,
-   "slug": "itf-kaynak1-bianch2-2026-12-21",
-   "spread": 0.15,
-   "rated": {
-    "minel naz kaynak": 3,
-    "Anja Bianchi": 6
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944747",
-   "t": "2026-12-21T08:00:00+00:00",
-   "event": "W15 Antalya: Lucia Scheberova vs Deniz Cakil",
-   "a": "Lucia Scheberova",
-   "b": "Deniz Cakil",
-   "liquidity": 4.2,
-   "volume": 0.0,
-   "slug": "itf-schebe1-cakil1-2026-12-21",
-   "spread": 0.88,
-   "rated": {
-    "Lucia Scheberova": 1,
-    "Deniz Cakil": 5
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944746",
-   "t": "2026-12-21T08:00:00+00:00",
-   "event": "W15 Antalya: Ana Maria Brotea vs Anna Zyryanova",
-   "a": "Ana Maria Brotea",
-   "b": "Anna Zyryanova",
-   "liquidity": 14.071,
-   "volume": 0.0,
-   "slug": "itf-brotea1-zyryan1-2026-12-21",
-   "spread": 0.12,
-   "rated": {
-    "Ana Maria Brotea": 10,
-    "Anna Zyryanova": 3
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944748",
-   "t": "2026-12-21T08:00:00+00:00",
-   "event": "W15 Antalya: Mariam Karadzhaeva vs Nina Kuptsova",
-   "a": "Mariam Karadzhaeva",
-   "b": "Nina Kuptsova",
-   "liquidity": 15.0148,
-   "volume": 0.0,
-   "slug": "itf-karadz1-kuptso1-2026-12-21",
-   "spread": 0.14,
-   "rated": {
-    "Mariam Karadzhaeva": 3,
-    "Nina Kuptsova": 6
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944749",
-   "t": "2026-12-21T08:00:00+00:00",
-   "event": "W15 Antalya: Pola Batkiewicz vs Aya Akan",
-   "a": "Pola Batkiewicz",
-   "b": "Aya Akan",
-   "liquidity": 4.2,
-   "volume": 0.0,
-   "slug": "itf-batkie1-akan1-2026-12-21",
-   "spread": 0.88,
-   "rated": {
-    "Pola Batkiewicz": 0,
-    "Aya Akan": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7927395",
-   "t": "2026-12-21T08:30:00+00:00",
-   "event": "W15 Monastir: Matilda Duerig vs MERIEM MAKHLOUF",
-   "a": "Matilda Duerig",
-   "b": "MERIEM MAKHLOUF",
-   "liquidity": 2.2,
-   "volume": 11.904762,
-   "slug": "itf-duerig1-makhlo2-2026-12-20",
-   "spread": 0.98,
-   "rated": {
-    "Matilda Duerig": 0,
-    "MERIEM MAKHLOUF": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7927399",
-   "t": "2026-12-21T08:30:00+00:00",
-   "event": "W15 Monastir: Lavinia Sophia Cacace Gismondi vs Selima Bendhia",
-   "a": "Lavinia Sophia Cacace Gismondi",
-   "b": "Selima Bendhia",
-   "liquidity": 2.2,
-   "volume": 0.0,
-   "slug": "itf-gismon1-bendhi1-2026-12-20",
-   "spread": 0.98,
-   "rated": {
-    "Lavinia Sophia Cacace Gismondi": 2,
-    "Selima Bendhia": 3
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7927401",
-   "t": "2026-12-21T08:30:00+00:00",
-   "event": "W15 Monastir: Luisa Fusil vs Nadine Hamrouni",
-   "a": "Luisa Fusil",
-   "b": "Nadine Hamrouni",
-   "liquidity": 2.2,
-   "volume": 0.0,
-   "slug": "itf-fusil1-hamrou1-2026-12-20",
-   "spread": 0.98,
-   "rated": {
-    "Luisa Fusil": 7,
-    "Nadine Hamrouni": 4
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7927403",
-   "t": "2026-12-21T08:30:00+00:00",
-   "event": "W15 Monastir: Zahra berrando vs Maja Michna",
-   "a": "Zahra berrando",
-   "b": "Maja Michna",
-   "liquidity": 2.4,
-   "volume": 0.0,
-   "slug": "itf-berran1-michna1-2026-12-20",
-   "spread": 0.92,
-   "rated": {
-    "Zahra berrando": 0,
-    "Maja Michna": 7
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7927404",
-   "t": "2026-12-21T08:30:00+00:00",
-   "event": "W15 Monastir: Nadya Zuyev vs LINA YOUSSEF",
-   "a": "Nadya Zuyev",
-   "b": "LINA YOUSSEF",
-   "liquidity": 2.2,
-   "volume": 0.0,
-   "slug": "itf-zuyev1-yousse2-2026-12-20",
-   "spread": 0.98,
-   "rated": {
-    "Nadya Zuyev": 3,
-    "LINA YOUSSEF": 4
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7927406",
-   "t": "2026-12-21T08:30:00+00:00",
-   "event": "W15 Monastir: Anissa Avetisian vs Min Young Choi",
-   "a": "Anissa Avetisian",
-   "b": "Min Young Choi",
-   "liquidity": 4.24,
-   "volume": 0.0,
-   "slug": "itf-saada1-choi3-2026-12-20",
-   "spread": 0.94,
-   "rated": {
-    "Anissa Avetisian": 0,
-    "Min Young Choi": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944220",
-   "t": "2026-12-21T09:00:00+00:00",
-   "event": "M15 Antalya: Daniil Stepanov vs Kancho Nedyalkov",
-   "a": "Daniil Stepanov",
-   "b": "Kancho Nedyalkov",
-   "liquidity": 14.386,
-   "volume": 0.0,
-   "slug": "itf-stepan2-nedyal1-2026-12-21",
-   "spread": 0.08,
-   "rated": {
-    "Daniil Stepanov": 15,
-    "Kancho Nedyalkov": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944222",
-   "t": "2026-12-21T09:00:00+00:00",
-   "event": "M15 Antalya: Maxim Yevdayev vs Eneko Rios Perez",
-   "a": "Maxim Yevdayev",
-   "b": "Eneko Rios Perez",
-   "liquidity": 32.951,
-   "volume": 11.0,
-   "slug": "itf-yevday1-perez2-2026-12-21",
-   "spread": 0.07,
-   "rated": {
-    "Maxim Yevdayev": 7,
-    "Eneko Rios Perez": 7
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944221",
-   "t": "2026-12-21T09:00:00+00:00",
-   "event": "M15 Antalya: Fedor Sosedkin vs Alper Okay Meryumoglu",
-   "a": "Fedor Sosedkin",
-   "b": "Alper Okay Meryumoglu",
-   "liquidity": 16.2432,
-   "volume": 0.0,
-   "slug": "itf-sosedk1-meryum1-2026-12-21",
-   "spread": 0.14,
-   "rated": {
-    "Fedor Sosedkin": 14,
-    "Alper Okay Meryumoglu": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944223",
-   "t": "2026-12-21T09:00:00+00:00",
-   "event": "M15 Antalya: Andriy Maksymenko vs Raffael Gasanov",
-   "a": "Andriy Maksymenko",
-   "b": "Raffael Gasanov",
-   "liquidity": 4.7,
-   "volume": 0.0,
-   "slug": "itf-maksym1-gasano2-2026-12-21",
-   "spread": 0.9,
-   "rated": {
-    "Andriy Maksymenko": 1,
-    "Raffael Gasanov": 15
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944750",
-   "t": "2026-12-21T09:00:00+00:00",
-   "event": "W15 Antalya: Anastasia Huijsegoms vs Justyna Anna Strykova",
-   "a": "Anastasia Huijsegoms",
-   "b": "Justyna Anna Strykova",
-   "liquidity": 15.953,
-   "volume": 0.0,
-   "slug": "itf-huijse1-stryko1-2026-12-21",
-   "spread": 0.14,
-   "rated": {
-    "Anastasia Huijsegoms": 7,
-    "Justyna Anna Strykova": 3
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944751",
-   "t": "2026-12-21T09:00:00+00:00",
-   "event": "W15 Antalya: Alisa Kazimirova vs Nehir Dogan",
-   "a": "Alisa Kazimirova",
-   "b": "Nehir Dogan",
-   "liquidity": 4.2,
-   "volume": 0.0,
-   "slug": "itf-kazimi1-dogan1-2026-12-21",
-   "spread": 0.88,
-   "rated": {
-    "Alisa Kazimirova": 1,
-    "Nehir Dogan": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944752",
-   "t": "2026-12-21T09:00:00+00:00",
-   "event": "W15 Antalya: Daria Volosova vs Sude Ulueren",
-   "a": "Daria Volosova",
-   "b": "Sude Ulueren",
-   "liquidity": 15.5261,
-   "volume": 0.0,
-   "slug": "itf-voloso1-uluere1-2026-12-21",
-   "spread": 0.14,
-   "rated": {
-    "Daria Volosova": 4,
-    "Sude Ulueren": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944753",
-   "t": "2026-12-21T09:00:00+00:00",
-   "event": "W15 Antalya: Sabina Shaydullina vs Patricia Maria Tig",
-   "a": "Sabina Shaydullina",
-   "b": "Patricia Maria Tig",
-   "liquidity": 100.0794,
-   "volume": 40.40815,
-   "slug": "itf-shaydu1-tig1-2026-12-21",
-   "spread": 0.04,
-   "rated": {
-    "Sabina Shaydullina": 4,
-    "Patricia Maria Tig": 2
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7927164",
-   "t": "2026-12-21T09:30:00+00:00",
-   "event": "M15 Monastir: Nemanja Sapic vs Farzan Amiri",
-   "a": "Nemanja Sapic",
-   "b": "Farzan Amiri",
-   "liquidity": 3.94,
-   "volume": 8.928572,
-   "slug": "itf-sapic1-amiri1-2026-12-20",
-   "spread": 0.94,
-   "rated": {
-    "Nemanja Sapic": 4,
-    "Farzan Amiri": 4
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7883164",
-   "t": "2026-12-21T10:00:00+00:00",
-   "event": "UTR: Michael Shaw vs. Jack Curtis",
-   "a": "Michael Shaw",
-   "b": "Jack Curtis",
-   "liquidity": 97.9077,
-   "volume": 0.0,
-   "slug": "utr-shaw-curtis-2026-12-20",
-   "spread": 0.54,
-   "rated": {
-    "Michael Shaw": 0,
-    "Jack Curtis": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7883177",
-   "t": "2026-12-21T10:00:00+00:00",
-   "event": "UTR: Henry Jefferson vs. Benjamin Gusic Wan",
-   "a": "Henry Jefferson",
-   "b": "Benjamin Gusic Wan",
-   "liquidity": 121.4581,
-   "volume": 0.0,
-   "slug": "utr-jeffers-gusicwa-2026-12-20",
-   "spread": 0.48,
-   "rated": {
-    "Henry Jefferson": 11,
-    "Benjamin Gusic Wan": 22
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944224",
-   "t": "2026-12-21T10:00:00+00:00",
-   "event": "M15 Antalya: Matteo Mura vs Alejandro Mateo Berge Nourescu",
-   "a": "Matteo Mura",
-   "b": "Alejandro Mateo Berge Nourescu",
-   "liquidity": 20.1117,
-   "volume": 0.0,
-   "slug": "itf-mura1-noures1-2026-12-21",
-   "spread": 0.15,
-   "rated": {
-    "Matteo Mura": 10,
-    "Alejandro Mateo Berge Nourescu": 14
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944225",
-   "t": "2026-12-21T10:00:00+00:00",
-   "event": "M15 Antalya: Jip Langerhuizen vs Filippo Valdetara",
-   "a": "Jip Langerhuizen",
-   "b": "Filippo Valdetara",
-   "liquidity": 5.3,
-   "volume": 0.0,
-   "slug": "itf-langer1-valdet1-2026-12-21",
-   "spread": 0.88,
-   "rated": {
-    "Jip Langerhuizen": 1,
-    "Filippo Valdetara": 8
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944226",
-   "t": "2026-12-21T10:00:00+00:00",
-   "event": "M15 Antalya: Rodion Chetverikov vs ADRIAN CONSTANTIN",
-   "a": "Rodion Chetverikov",
-   "b": "ADRIAN CONSTANTIN",
-   "liquidity": 19.4597,
-   "volume": 0.0,
-   "slug": "itf-chetve1-consta2-2026-12-21",
-   "spread": 0.14,
-   "rated": {
-    "Rodion Chetverikov": 6,
-    "ADRIAN CONSTANTIN": 11
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944227",
-   "t": "2026-12-21T10:00:00+00:00",
-   "event": "M15 Antalya: Samuil Chestovaliev vs Ian Silva",
-   "a": "Samuil Chestovaliev",
-   "b": "Ian Silva",
-   "liquidity": 5.3,
-   "volume": 0.0,
-   "slug": "itf-chesto1-silva15-2026-12-21",
-   "spread": 0.88,
-   "rated": {
-    "Samuil Chestovaliev": 15,
-    "Ian Silva": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944228",
-   "t": "2026-12-21T10:00:00+00:00",
-   "event": "M15 Antalya: Fiete Julien Lorenz vs Riccardo DI VITA",
-   "a": "Fiete Julien Lorenz",
-   "b": "Riccardo DI VITA",
-   "liquidity": 5.3,
-   "volume": 0.0,
-   "slug": "itf-lorenz2-vita1-2026-12-21",
-   "spread": 0.88,
-   "rated": {
-    "Fiete Julien Lorenz": 1,
-    "Riccardo DI VITA": 4
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944229",
-   "t": "2026-12-21T10:00:00+00:00",
-   "event": "M15 Antalya: Mikhail Fufygin vs Kurt Sayan",
-   "a": "Mikhail Fufygin",
-   "b": "Kurt Sayan",
-   "liquidity": 5.3,
-   "volume": 0.0,
-   "slug": "itf-fufygi1-sayan1-2026-12-21",
-   "spread": 0.88,
-   "rated": {
-    "Mikhail Fufygin": 5,
-    "Kurt Sayan": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7944754",
-   "t": "2026-12-21T10:00:00+00:00",
-   "event": "W15 Antalya: Yevheniia Zelenska vs Sofia Tikus",
-   "a": "Yevheniia Zelenska",
-   "b": "Sofia Tikus",
-   "liquidity": 4.2,
-   "volume": 0.0,
-   "slug": "itf-zelens1-tikus1-2026-12-21",
-   "spread": 0.88,
-   "rated": {
-    "Yevheniia Zelenska": 4,
-    "Sofia Tikus": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7927173",
-   "t": "2026-12-21T10:30:00+00:00",
-   "event": "M15 Monastir: Xing Dao Chen vs Mohamed Amin Oueslati",
-   "a": "Xing Dao Chen",
-   "b": "Mohamed Amin Oueslati",
-   "liquidity": 672.477277,
-   "volume": 755.412648,
-   "slug": "itf-chen8-ouesla1-2026-12-20",
-   "spread": 0.049,
-   "rated": {
-    "Xing Dao Chen": 22,
-    "Mohamed Amin Oueslati": 6
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7883184",
-   "t": "2026-12-21T11:15:00+00:00",
-   "event": "UTR: Teodora Prisadnikova vs. Jinte de Boer",
-   "a": "Teodora Prisadnikova",
-   "b": "Jinte de Boer",
-   "liquidity": 121.7578,
-   "volume": 0.0,
-   "slug": "utr-prisadn-deboer-2026-12-20",
-   "spread": 0.49,
-   "rated": {
-    "Teodora Prisadnikova": 0,
-    "Jinte de Boer": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7948599",
-   "t": "2026-12-21T11:30:00+00:00",
-   "event": "W15 Monastir: Stella Horacek vs Polina Skopintseva",
-   "a": "Stella Horacek",
-   "b": "Polina Skopintseva",
-   "liquidity": 5.5,
-   "volume": 0.0,
-   "slug": "itf-horace1-skopin1-2026-12-21",
-   "spread": 0.9,
-   "rated": {
-    "Stella Horacek": 3,
-    "Polina Skopintseva": 10
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7883203",
-   "t": "2026-12-21T12:30:00+00:00",
-   "event": "UTR: Amelia Rajecki vs. Isabella Wong",
-   "a": "Amelia Rajecki",
-   "b": "Isabella Wong",
-   "liquidity": 126.659,
-   "volume": 0.0,
-   "slug": "utr-rajecki-wong-2026-12-20",
-   "spread": 0.49,
-   "rated": {
-    "Amelia Rajecki": 24,
-    "Isabella Wong": 3
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7883206",
-   "t": "2026-12-21T12:30:00+00:00",
-   "event": "UTR: Theo Coats vs. Freddy Blaydes",
-   "a": "Theo Coats",
-   "b": "Freddy Blaydes",
-   "liquidity": 89.1105,
-   "volume": 0.0,
-   "slug": "utr-coats-blaydes-2026-12-20",
-   "spread": 0.65,
-   "rated": {
-    "Theo Coats": 4,
-    "Freddy Blaydes": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "7883210",
-   "t": "2026-12-21T12:30:00+00:00",
-   "event": "UTR: Sean Hodkin vs. Dylan Davies",
-   "a": "Sean Hodkin",
-   "b": "Dylan Davies",
-   "liquidity": 110.1576,
-   "volume": 0.0,
-   "slug": "utr-hodkin-davies-2026-12-20",
-   "spread": 0.51,
-   "rated": {
-    "Sean Hodkin": 5,
-    "Dylan Davies": 5
-   },
-   "verdict": "unrated"
-  },
-  {
    "id": "7883204",
-   "t": "2026-12-21T13:45:00+00:00",
+   "t": "2026-12-21T14:50:00+00:00",
    "event": "UTR: Andrea Burguete Beltran vs. Eliz Maloney",
    "a": "Andrea Burguete Beltran",
    "b": "Eliz Maloney",
-   "liquidity": 79.37,
+   "liquidity": 93.25,
    "volume": 0.0,
    "slug": "utr-burguet-maloney-2026-12-20",
-   "spread": 0.44,
+   "spread": 0.46,
    "rated": {
     "Andrea Burguete Beltran": 4,
     "Eliz Maloney": 29
@@ -1599,7 +527,7 @@
    "event": "UTR: Ellison Reynoldson vs. Elizabeth Fauchet",
    "a": "Ellison Reynoldson",
    "b": "Elizabeth Fauchet",
-   "liquidity": 0.6,
+   "liquidity": 0.4,
    "volume": 0.0,
    "slug": "utr-reynold-fauchet-2026-12-20",
    "spread": 0.98,
@@ -1615,7 +543,7 @@
    "event": "UTR: Jennifer Jackson vs. Juliana Singeorzan",
    "a": "Jennifer Jackson",
    "b": "Juliana Singeorzan",
-   "liquidity": 0.5,
+   "liquidity": 0.4,
    "volume": 0.0,
    "slug": "utr-jackson-singeor-2026-12-20",
    "spread": 0.98,
@@ -1631,13 +559,551 @@
    "event": "UTR: Morgan Woodson vs. Rajat Shirur",
    "a": "Morgan Woodson",
    "b": "Rajat Shirur",
-   "liquidity": 0.5,
+   "liquidity": 0.4,
    "volume": 0.0,
    "slug": "utr-woodson-shirur-2026-12-20",
    "spread": 0.98,
    "rated": {
     "Morgan Woodson": 1,
     "Rajat Shirur": 2
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7948599",
+   "t": "2026-12-21T15:26:30.997000+00:00",
+   "event": "W15 Monastir: Stella Horacek vs Polina Skopintseva",
+   "a": "Stella Horacek",
+   "b": "Polina Skopintseva",
+   "liquidity": 14.303,
+   "volume": 0.0,
+   "slug": "itf-horace1-skopin1-2026-12-21",
+   "spread": 0.15,
+   "rated": {
+    "Stella Horacek": 3,
+    "Polina Skopintseva": 10
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7948898",
+   "t": "2026-12-21T15:30:00+00:00",
+   "event": "UTR: Hod'Abalo Isak Padio vs. Alexander Baez",
+   "a": "Hod'Abalo Isak Padio",
+   "b": "Alexander Baez",
+   "liquidity": 727.1991,
+   "volume": 0.0,
+   "slug": "utr-padio-baez-2026-12-21",
+   "spread": 0.16,
+   "rated": {
+    "Hod'Abalo Isak Padio": 0,
+    "Alexander Baez": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7949793",
+   "t": "2026-12-21T15:30:00+00:00",
+   "event": "UTR: Mark Krupkin vs. Niels Ratiu",
+   "a": "Mark Krupkin",
+   "b": "Niels Ratiu",
+   "liquidity": 111.77,
+   "volume": 0.0,
+   "slug": "utr-krupkin-ratiu-2026-12-21",
+   "spread": 0.3,
+   "rated": {
+    "Mark Krupkin": 1,
+    "Niels Ratiu": 5
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7948596",
+   "t": "2026-12-21T15:42:31.222000+00:00",
+   "event": "W15 Monastir: Soo Young Choi vs Sasha Natalie Chimedza",
+   "a": "Soo Young Choi",
+   "b": "Sasha Natalie Chimedza",
+   "liquidity": 39.2699,
+   "volume": 12.0,
+   "slug": "itf-choi5-chimed1-2026-12-20",
+   "spread": 0.32,
+   "rated": {
+    "Soo Young Choi": 2,
+    "Sasha Natalie Chimedza": 2
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7952954",
+   "t": "2026-12-21T16:40:00+00:00",
+   "event": "UTR: Aarjun Pandit vs. Samuel Zlotnik",
+   "a": "Aarjun Pandit",
+   "b": "Samuel Zlotnik",
+   "liquidity": 1114.4009,
+   "volume": 0.0,
+   "slug": "utr-pandit-zlotnik-2026-12-21",
+   "spread": 0.03,
+   "rated": {
+    "Aarjun Pandit": 0,
+    "Samuel Zlotnik": 5
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7961189",
+   "t": "2026-12-22T00:30:00+00:00",
+   "event": "M15 Bali: Yuto Oki vs Kriish Tyagi",
+   "a": "Yuto Oki",
+   "b": "Kriish Tyagi",
+   "liquidity": 883.2203,
+   "volume": 8.921569,
+   "slug": "itf-oki1-tyagi1-2026-12-22",
+   "spread": 0.03,
+   "rated": {
+    "Yuto Oki": 32,
+    "Kriish Tyagi": 16
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7961188",
+   "t": "2026-12-22T00:30:00+00:00",
+   "event": "M15 Bali: Yurii Dzhavakian vs Ryuki Matsuda",
+   "a": "Yurii Dzhavakian",
+   "b": "Ryuki Matsuda",
+   "liquidity": 450.86628881,
+   "volume": 1020.673043,
+   "slug": "itf-dzhava1-matsud1-2026-12-22",
+   "spread": 0.01,
+   "rated": {
+    "Yurii Dzhavakian": 24,
+    "Ryuki Matsuda": 50
+   },
+   "elo": 0.571,
+   "sides": [
+    {
+     "player": "Yurii Dzhavakian",
+     "price": 0.33,
+     "fair": 0.305,
+     "fee": 0.0111,
+     "edge": -0.0358,
+     "roi": -0.1051,
+     "pick": false
+    },
+    {
+     "player": "Ryuki Matsuda",
+     "price": 0.68,
+     "fair": 0.695,
+     "fee": 0.0109,
+     "edge": 0.0039,
+     "roi": 0.0057,
+     "pick": false
+    }
+   ],
+   "verdict": "thin market"
+  },
+  {
+   "id": "7898087",
+   "t": "2026-12-22T01:00:00+00:00",
+   "event": "UTR: Riko Ueda vs. Riho Goto",
+   "a": "Riko Ueda",
+   "b": "Riho Goto",
+   "liquidity": 2.9,
+   "volume": 0.0,
+   "slug": "utr-ueda-goto-2026-12-21",
+   "spread": 0.96,
+   "rated": {
+    "Riko Ueda": 0,
+    "Riho Goto": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7898090",
+   "t": "2026-12-22T01:00:00+00:00",
+   "event": "UTR: Ayaho Okude Okude vs. Chinari Kobayashi",
+   "a": "Ayaho Okude Okude",
+   "b": "Chinari Kobayashi",
+   "liquidity": 2.9,
+   "volume": 0.0,
+   "slug": "utr-okude-kobayas-2026-12-21",
+   "spread": 0.96,
+   "rated": {
+    "Ayaho Okude Okude": 0,
+    "Chinari Kobayashi": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7898096",
+   "t": "2026-12-22T01:00:00+00:00",
+   "event": "UTR: Rena Tanaka vs. Chinari Kobayashi",
+   "a": "Rena Tanaka",
+   "b": "Chinari Kobayashi",
+   "liquidity": 2.9,
+   "volume": 0.0,
+   "slug": "utr-tanaka-kobayas-2026-12-21",
+   "spread": 0.96,
+   "rated": {
+    "Rena Tanaka": 1,
+    "Chinari Kobayashi": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7898098",
+   "t": "2026-12-22T01:00:00+00:00",
+   "event": "UTR: Ichino Horikawa vs. Chinari Kobayashi",
+   "a": "Ichino Horikawa",
+   "b": "Chinari Kobayashi",
+   "liquidity": 2.9,
+   "volume": 0.0,
+   "slug": "utr-horikaw-kobayas-2026-12-21",
+   "spread": 0.96,
+   "rated": {
+    "Ichino Horikawa": 0,
+    "Chinari Kobayashi": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7898177",
+   "t": "2026-12-22T01:00:00+00:00",
+   "event": "UTR: Natsuki Yamamoto vs. Taichi Wakamatsu",
+   "a": "Natsuki Yamamoto",
+   "b": "Taichi Wakamatsu",
+   "liquidity": 40.85,
+   "volume": 0.0,
+   "slug": "utr-yamamot-wakamat-2026-12-21",
+   "spread": 0.51,
+   "rated": {
+    "Natsuki Yamamoto": 20,
+    "Taichi Wakamatsu": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7898180",
+   "t": "2026-12-22T01:00:00+00:00",
+   "event": "UTR: Aryan Jit Singh vs. Kosuke Nakanishi",
+   "a": "Aryan Jit Singh",
+   "b": "Kosuke Nakanishi",
+   "liquidity": 4.5,
+   "volume": 0.0,
+   "slug": "utr-singh-nakanis-2026-12-21",
+   "spread": 0.9,
+   "rated": {
+    "Aryan Jit Singh": 10,
+    "Kosuke Nakanishi": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7898193",
+   "t": "2026-12-22T01:00:00+00:00",
+   "event": "UTR: Riku Nakamoto vs. Koyu Yanagi",
+   "a": "Riku Nakamoto",
+   "b": "Koyu Yanagi",
+   "liquidity": 2.9,
+   "volume": 0.0,
+   "slug": "utr-nakamot-yanagi-2026-12-21",
+   "spread": 0.88,
+   "rated": {
+    "Riku Nakamoto": 3,
+    "Koyu Yanagi": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7898573",
+   "t": "2026-12-22T01:00:00+00:00",
+   "event": "UTR: Rena Tanaka vs. Ayana Yaguchi",
+   "a": "Rena Tanaka",
+   "b": "Ayana Yaguchi",
+   "liquidity": 36.75,
+   "volume": 0.0,
+   "slug": "utr-tanaka-yaguchi-2026-12-21",
+   "spread": 0.51,
+   "rated": {
+    "Rena Tanaka": 1,
+    "Ayana Yaguchi": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7898092",
+   "t": "2026-12-22T02:10:00+00:00",
+   "event": "UTR: Ayaho Okude Okude vs. Ichino Horikawa",
+   "a": "Ayaho Okude Okude",
+   "b": "Ichino Horikawa",
+   "liquidity": 151.7311,
+   "volume": 0.0,
+   "slug": "utr-okude-horikaw-2026-12-21",
+   "spread": 0.47,
+   "rated": {
+    "Ayaho Okude Okude": 0,
+    "Ichino Horikawa": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7898179",
+   "t": "2026-12-22T02:10:00+00:00",
+   "event": "UTR: Kotaro Mochizuki vs. Kodai Abe",
+   "a": "Kotaro Mochizuki",
+   "b": "Kodai Abe",
+   "liquidity": 2.4,
+   "volume": 0.0,
+   "slug": "utr-mochizu-abe-2026-12-21",
+   "spread": 0.9,
+   "rated": {
+    "Kotaro Mochizuki": 6,
+    "Kodai Abe": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7898189",
+   "t": "2026-12-22T02:10:00+00:00",
+   "event": "UTR: Koshiro Nakamae vs. Hiiro Sakamoto",
+   "a": "Koshiro Nakamae",
+   "b": "Hiiro Sakamoto",
+   "liquidity": 159.3114,
+   "volume": 0.0,
+   "slug": "utr-nakamae-sakamot-2026-12-21",
+   "spread": 0.34,
+   "rated": {
+    "Koshiro Nakamae": 0,
+    "Hiiro Sakamoto": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7898184",
+   "t": "2026-12-22T02:15:00+00:00",
+   "event": "UTR: Toa Maeda vs. Ryusei Hashimoto",
+   "a": "Toa Maeda",
+   "b": "Ryusei Hashimoto",
+   "liquidity": 38.7,
+   "volume": 0.0,
+   "slug": "utr-maeda-hashimo-2026-12-21",
+   "spread": 0.58,
+   "rated": {
+    "Toa Maeda": 0,
+    "Ryusei Hashimoto": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7898094",
+   "t": "2026-12-22T03:30:00+00:00",
+   "event": "UTR: Kaili Demi Teso vs. Yuki Nishikawa",
+   "a": "Kaili Demi Teso",
+   "b": "Yuki Nishikawa",
+   "liquidity": 2.9,
+   "volume": 0.0,
+   "slug": "utr-teso-nishika-2026-12-21",
+   "spread": 0.96,
+   "rated": {
+    "Kaili Demi Teso": 0,
+    "Yuki Nishikawa": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7898178",
+   "t": "2026-12-22T03:30:00+00:00",
+   "event": "UTR: Kosuke Shibano vs. Ryusei Miyazato",
+   "a": "Kosuke Shibano",
+   "b": "Ryusei Miyazato",
+   "liquidity": 136.8133,
+   "volume": 0.0,
+   "slug": "utr-shibano-miyazat-2026-12-21",
+   "spread": 0.58,
+   "rated": {
+    "Kosuke Shibano": 5,
+    "Ryusei Miyazato": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7898231",
+   "t": "2026-12-22T03:30:00+00:00",
+   "event": "UTR: Hikaru Takahashi vs. Keita Kuroda",
+   "a": "Hikaru Takahashi",
+   "b": "Keita Kuroda",
+   "liquidity": 10.55,
+   "volume": 0.0,
+   "slug": "utr-takahas-kuroda-2026-12-21",
+   "spread": 0.67,
+   "rated": {
+    "Hikaru Takahashi": 0,
+    "Keita Kuroda": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7962010",
+   "t": "2026-12-22T04:00:00+00:00",
+   "event": "W35 Pune: Sandeepti Singh Rao vs Reina Goto",
+   "a": "Sandeepti Singh Rao",
+   "b": "Reina Goto",
+   "liquidity": 14.2125,
+   "volume": 0.0,
+   "slug": "itf-rao1-goto1-2026-12-22",
+   "spread": 0.87,
+   "rated": {
+    "Sandeepti Singh Rao": 13,
+    "Reina Goto": 23
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7962011",
+   "t": "2026-12-22T04:00:00+00:00",
+   "event": "W35 Pune: Maiko Uchijima vs Madhurima Sawant",
+   "a": "Maiko Uchijima",
+   "b": "Madhurima Sawant",
+   "liquidity": 14.5872,
+   "volume": 0.0,
+   "slug": "itf-uchiji1-sawant1-2026-12-22",
+   "spread": 0.92,
+   "rated": {
+    "Maiko Uchijima": 30,
+    "Madhurima Sawant": 16
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7962012",
+   "t": "2026-12-22T04:00:00+00:00",
+   "event": "W35 Pune: Zeel Desai vs Victoria Milovanova",
+   "a": "Zeel Desai",
+   "b": "Victoria Milovanova",
+   "liquidity": 14.9951,
+   "volume": 0.0,
+   "slug": "itf-desai1-milova2-2026-12-22",
+   "spread": 0.87,
+   "rated": {
+    "Zeel Desai": 27,
+    "Victoria Milovanova": 33
+   },
+   "elo": 0.171,
+   "sides": [
+    {
+     "player": "Zeel Desai",
+     "price": 0.94,
+     "fair": 0.508,
+     "fee": 0.0028,
+     "edge": -0.435,
+     "roi": -0.4613,
+     "pick": false
+    },
+    {
+     "player": "Victoria Milovanova",
+     "price": 0.93,
+     "fair": 0.492,
+     "fee": 0.0033,
+     "edge": -0.4411,
+     "roi": -0.4727,
+     "pick": false
+    }
+   ],
+   "verdict": "thin market"
+  },
+  {
+   "id": "7962015",
+   "t": "2026-12-22T04:00:00+00:00",
+   "event": "W35 Pune: Kamilla Bartone vs Sia Nulkar",
+   "a": "Kamilla Bartone",
+   "b": "Sia Nulkar",
+   "liquidity": 13.7198,
+   "volume": 0.0,
+   "slug": "itf-barton1-nulkar1-2026-12-22",
+   "spread": 0.83,
+   "rated": {
+    "Kamilla Bartone": 22,
+    "Sia Nulkar": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7962013",
+   "t": "2026-12-22T05:00:00+00:00",
+   "event": "W35 Pune: Yuka Matsumoto vs Aishwarya Jadhav",
+   "a": "Yuka Matsumoto",
+   "b": "Aishwarya Jadhav",
+   "liquidity": 8.92,
+   "volume": 0.0,
+   "slug": "itf-matsum1-jadhav2-2026-12-22",
+   "spread": 0.92,
+   "rated": {
+    "Yuka Matsumoto": 35,
+    "Aishwarya Jadhav": 9
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7962014",
+   "t": "2026-12-22T05:00:00+00:00",
+   "event": "W35 Pune: Ella Seidel vs Polina Kuharenko",
+   "a": "Ella Seidel",
+   "b": "Polina Kuharenko",
+   "liquidity": 8.92,
+   "volume": 0.0,
+   "slug": "itf-seidel1-kuhare1-2026-12-22",
+   "spread": 0.92,
+   "rated": {
+    "Ella Seidel": 27,
+    "Polina Kuharenko": 14
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7962016",
+   "t": "2026-12-22T05:00:00+00:00",
+   "event": "W35 Pune: Sonal Patil vs Dalila Jakupovic",
+   "a": "Sonal Patil",
+   "b": "Dalila Jakupovic",
+   "liquidity": 8.92,
+   "volume": 0.0,
+   "slug": "itf-patil1-jakupo1-2026-12-22",
+   "spread": 0.92,
+   "rated": {
+    "Sonal Patil": 12,
+    "Dalila Jakupovic": 27
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7950316",
+   "t": "2026-12-22T15:30:00+00:00",
+   "event": "UTR: Achyuth Binu vs. Jou-George Gnjidic",
+   "a": "Achyuth Binu",
+   "b": "Jou-George Gnjidic",
+   "liquidity": 3.3,
+   "volume": 0.0,
+   "slug": "utr-binu-gnjidic-2026-12-21",
+   "spread": 0.86,
+   "rated": {
+    "Achyuth Binu": 2,
+    "Jou-George Gnjidic": 5
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "7950317",
+   "t": "2026-12-22T15:30:00+00:00",
+   "event": "UTR: Marcus Schoeman vs. William Freshwater",
+   "a": "Marcus Schoeman",
+   "b": "William Freshwater",
+   "liquidity": 6347.5474,
+   "volume": 0.0,
+   "slug": "utr-schoema-freshwa-2026-12-21",
+   "spread": 0.02,
+   "rated": {
+    "Marcus Schoeman": 1,
+    "William Freshwater": 1
    },
    "verdict": "unrated"
   }
@@ -2020,35 +1486,35 @@
   }
  ],
  "model_check": {
-  "n": 6994,
-  "accuracy": 0.6202,
-  "log_loss": 0.624,
-  "brier": 0.2215,
+  "n": 6942,
+  "accuracy": 0.6213,
+  "log_loss": 0.6231,
+  "brier": 0.2211,
   "log_loss_coin_flip": 0.6931,
   "calibration": [
    {
     "bin": "50-60%",
-    "n": 2816,
+    "n": 2793,
     "predicted": 0.548,
-    "actual": 0.531
+    "actual": 0.532
    },
    {
     "bin": "60-70%",
-    "n": 2110,
+    "n": 2091,
     "predicted": 0.647,
     "actual": 0.596
    },
    {
     "bin": "70-80%",
-    "n": 1100,
+    "n": 1092,
     "predicted": 0.742,
-    "actual": 0.64
+    "actual": 0.642
    },
    {
     "bin": "80-90%",
-    "n": 264,
+    "n": 262,
     "predicted": 0.834,
-    "actual": 0.723
+    "actual": 0.725
    },
    {
     "bin": "90-100%",
@@ -2058,5 +1524,5 @@
    }
   ]
  },
- "history_matches": 58325
+ "history_matches": 58363
 }
