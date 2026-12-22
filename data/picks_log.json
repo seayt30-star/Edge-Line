@@ -414,5 +414,16 @@
   "edge": 0.092,
   "result": "loss",
   "profit": -0.3207
+ },
+ {
+  "id": "7979810",
+  "date": "2026-12-22",
+  "t": "2026-12-23T01:30:00+00:00",
+  "event": "M15 Bali: Florent Bax vs Sam Ryan Ziegann",
+  "player": "Sam Ryan Ziegann",
+  "price": 0.13,
+  "fair": 0.167,
+  "fee": 0.0057,
+  "edge": 0.0308
  }
 ]
