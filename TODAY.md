@@ -1,6 +1,6 @@
-# Edgeline board: 2026-12-23
+# Edgeline board: 2026-12-24
 
-Updated 2026-12-23 18:26 UTC. Open the page: `docs/index.html` (or your GitHub Pages link).
+Updated 2026-12-24 12:25 UTC. Open the page: `docs/index.html` (or your GitHub Pages link).
 
 ## No pick today
 
@@ -10,55 +10,40 @@ Nothing cleared the 3-point bar after fees.
 
 | Starts (UTC) | Match | Verdict | Best side | Price | Fair | Edge |
 |---|---|---|---|--:|--:|--:|
-| 00:30 | M15 Bali: Sam Ryan Ziegann vs Ryuki Matsuda | pass | Sam Ryan Ziegann | 27¢ | 30¢ | +2.5 |
-| 00:30 | M15 Bali: Manas Dhamne vs Ryotaro Taguchi | unrated | | | | |
-| 00:30 | M15 Bali: Riku Takahata vs Oleg Prihodko | unrated | | | | |
-| 01:00 | M15 Bali: Yu Tanaka vs Robert Strombachs | unrated | | | | |
-| 01:30 | M15 Bali: Kriish Tyagi vs M Rifqi Fitriadi | unrated | | | | |
-| 01:30 | M15 Bali: Aaron Funk vs Thijs Boogaard | pass | Aaron Funk | 20¢ | 20¢ | -0.9 |
-| 01:30 | M15 Bali: Arthur Weber vs Egor Agafonov | unrated | | | | |
-| 02:00 | M15 Bali: Filip Peliwo vs Sasikumar Mukund | pass | Filip Peliwo | 57¢ | 57¢ | -1.6 |
-| 04:30 | W35 Pune: Maiko Uchijima vs Victoria Milovanova | pass | Maiko Uchijima | 10¢ | 9¢ | -1.1 |
-| 04:30 | W35 Pune: Sahaja Yamalapalli vs Kamilla Bartone | pass | Sahaja Yamalapalli | 62¢ | 64¢ | +1.3 |
-| 04:30 | W35 Pune: Ella Seidel vs Ikumi Yamazaki | pass | Ella Seidel | 90¢ | 89¢ | -1.1 |
-| 04:30 | W35 Pune: Shrivalli Rashmikaa Bhamidipaty vs Dalila Jakupovic | unrated | | | | |
-| 05:30 | W35 Pune: Reina Goto vs Elina Nepliy | pass | Reina Goto | 42¢ | 42¢ | -1.3 |
-| 05:30 | W35 Pune: Vaidehee Chaudhari vs Zuzanna Bednarz | unrated | | | | |
-| 05:30 | W35 Pune: Yuka Matsumoto vs Arina Arifullina | pass | Arina Arifullina | 65¢ | 65¢ | -1.1 |
-| 05:30 | W35 Pune: Franziska Sziedat vs Mu Jie Tzeng | pass | Franziska Sziedat | 57¢ | 60¢ | +1.3 |
-| 07:00 | W15 Antalya: Andreea Prisacariu vs Anna Kartseva | pass | Andreea Prisacariu | 76¢ | 75¢ | -1.9 |
-| 07:00 | W15 Antalya: Aya Akan vs Ilay Yoruk | unrated | | | | |
-| 07:00 | W15 Antalya: Sara Victoria Balan vs Ustiniya Lekomtseva | thin market | Sara Victoria Balan | 86¢ | 85¢ | -1.5 |
-| 07:00 | W15 Antalya: Adelina Lacinova vs Ekaterina Agureeva | thin market | Adelina Lacinova | 82¢ | 84¢ | +1.8 |
-| 07:00 | W15 Antalya: Lucie Pawlak vs Laura Boehner | unrated | | | | |
-| 07:00 | W15 Antalya: Beatris Spasova vs Doga Turkmen | thin market | Doga Turkmen | 84¢ | 80¢ | -4.4 |
-| 07:00 | M15 Antalya: Filip Cristian Jianu vs Aleksa Ciric | unrated | | | | |
-| 07:00 | M15 Antalya: Ali Yazdani vs Roman Sancilio | unrated | | | | |
-| 08:00 | W15 Antalya: Nehir Dogan vs Duru Soke | unrated | | | | |
-| 08:00 | W15 Antalya: Valeria Garnevska vs Anna Snigireva | thin market | Anna Snigireva | 65¢ | 62¢ | -4.7 |
-| 08:00 | M15 Antalya: Alexander Gschiel vs Arda Azkara | unrated | | | | |
-| 08:00 | M15 Antalya: Dmitry Popko vs Alexander Wagner | thin market | Dmitry Popko | 90¢ | 89¢ | -1.3 |
-| 08:00 | M15 Antalya: Matteo Mura vs Dragos Nicolae Madaras | unrated | | | | |
-| 08:00 | M15 Antalya: Daniil Stepanov vs Riccardo DI VITA | unrated | | | | |
-| 08:00 | M15 Antalya: Raffael Gasanov vs Nikita Mashtakov | unrated | | | | |
-| 08:00 | M15 Antalya: Gokberk Saritas vs Heorhii Shylov | thin market | Heorhii Shylov | 93¢ | 90¢ | -3.8 |
-| 08:30 | M15 Monastir: Tim Ritzer vs Volodymyr Iakubenko | unrated | | | | |
-| 09:30 | M15 Monastir: Kylian Collignon vs Mohamed Ali Abibsi | pass | Mohamed Ali Abibsi | 61¢ | 60¢ | -1.7 |
-| 09:30 | M15 Monastir: Ruslan Serazhetdinov vs Samir Hamza Reguig | unrated | | | | |
-| 09:30 | M15 Monastir: Pyotr Nesterov vs Yannis Batsabaken | unrated | | | | |
-| 09:30 | W15 Monastir: Meriem Ben Ezzedine vs Georgina Hays | unrated | | | | |
-| 09:30 | W15 Monastir: Sana Garakani vs Sarah Boussaffir | unrated | | | | |
-| 09:30 | W15 Monastir: Aya El Sayed vs Jiyun Oh | unrated | | | | |
-| 09:30 | W15 Monastir: Jaimee Collinson vs Jialin Tian | unrated | | | | |
-| 09:30 | W15 Monastir: Selima Bendhia vs Sophia Biolay | unrated | | | | |
-| 10:30 | M15 Monastir: Mark Tsetlin vs Tomasz Berkieta | unrated | | | | |
-| 10:30 | M15 Monastir: Kris van Wyk vs Hugo Maurice | unrated | | | | |
-| 10:30 | M15 Monastir: Amir Omarkhanov vs Remy Dugardin | thin market | Amir Omarkhanov | 63¢ | 62¢ | -2.1 |
-| 10:30 | M15 Monastir: Roan Jones vs Sydney Zick | unrated | | | | |
-| 10:30 | W15 Monastir: Sapfo Sakellaridi vs Amarni Banks | unrated | | | | |
-| 10:30 | W15 Monastir: Selina Dal vs Gala Ivanovic | unrated | | | | |
-| 10:30 | W15 Monastir: Ma RuoXi vs Yiru Chen | unrated | | | | |
-| 10:30 | W15 Monastir: Alexia-Shara Iancu vs Ada Kumru | thin market | Ada Kumru | 93¢ | 88¢ | -5.0 |
+| 12:27 | M15 Monastir: Ruslan Serazhetdinov vs Samir Hamza Reguig | unrated | | | | |
+| 12:27 | M15 Monastir: Kris van Wyk vs Hugo Maurice | unrated | | | | |
+| 12:27 | M15 Monastir: Roan Jones vs Sydney Zick | unrated | | | | |
+| 12:27 | W15 Monastir: Meriem Ben Ezzedine vs Georgina Hays | unrated | | | | |
+| 12:27 | W15 Monastir: Selima Bendhia vs Sophia Biolay | unrated | | | | |
+| 12:56 | W15 Monastir: Alexia-Shara Iancu vs Ada Kumru | pass | Ada Kumru | 93¢ | 93¢ | -0.1 |
+| 13:22 | W15 Monastir: Sapfo Sakellaridi vs Amarni Banks | unrated | | | | |
+| 13:27 | W15 Monastir: Selina Dal vs Gala Ivanovic | unrated | | | | |
+| 13:27 | M15 Monastir: Amir Omarkhanov vs Remy Dugardin | pass | Amir Omarkhanov | 53¢ | 53¢ | -1.2 |
+| 13:27 | W15 Monastir: Ma RuoXi vs Yiru Chen | unrated | | | | |
+| 13:30 | W15 Monastir: Valeriia Artemeva vs Capucine DOURNES | unrated | | | | |
+| 01:00 | UTR: Kaili Demi Teso vs. Mai Sasaki | unrated | | | | |
+| 01:00 | UTR: Kurumi Tamura vs. Riho Goto | unrated | | | | |
+| 01:00 | UTR: Riku Nakamoto vs. Taketo Takamisawa | unrated | | | | |
+| 01:00 | UTR: Taichi Wakamatsu vs. Yuta Kikuchi | unrated | | | | |
+| 01:00 | UTR: Jesse de Jager vs. Koshiro Nakamae | unrated | | | | |
+| 01:00 | M15 Bali: Ryotaro Taguchi vs Thijs Boogaard | pass | Thijs Boogaard | 74¢ | 74¢ | -0.9 |
+| 01:00 | M15 Bali: Ryuki Matsuda vs M Rifqi Fitriadi | thin market | Ryuki Matsuda | 44¢ | 42¢ | -2.8 |
+| 01:00 | M15 Bali: Sasikumar Mukund vs Robert Strombachs | pass | Sasikumar Mukund | 18¢ | 19¢ | +0.5 |
+| 01:30 | UTR: Natsuki Yamamoto vs. Kotaro Mochizuki | unrated | | | | |
+| 01:30 | UTR: Alice Pesci vs. Riko Ueda | unrated | | | | |
+| 02:00 | M15 Bali: Arthur Weber vs Oleg Prihodko | pass | Arthur Weber | 61¢ | 61¢ | -1.3 |
+| 02:10 | UTR: Sera Nishimoto vs. Rena Tanaka | unrated | | | | |
+| 02:10 | UTR: Yuta Kawahashi vs. Kosuke Shibano | unrated | | | | |
+| 02:10 | UTR: Natsuki Yamamoto vs. Keita Kuroda | unrated | | | | |
+| 03:30 | UTR: Koyu Yanagi vs. Ryusei Miyazato | unrated | | | | |
+| 03:30 | UTR: Hiiro Sakamoto vs. Toa Maeda | unrated | | | | |
+| 03:30 | UTR: Ichino Horikawa vs. Moe Nakahara | unrated | | | | |
+| 04:30 | W35 Pune: Sahaja Yamalapalli vs Shrivalli Rashmikaa Bhamidipaty | unrated | | | | |
+| 04:30 | W35 Pune: Ella Seidel vs Reina Goto | thin market | Ella Seidel | 94¢ | 51¢ | -43.2 |
+| 04:40 | UTR: Alice Pesci vs. Moka Ito | unrated | | | | |
+| 04:40 | UTR: Yuki Nishikawa vs. Miyu Nakashima | unrated | | | | |
+| 05:30 | W35 Pune: Franziska Sziedat vs Arina Arifullina | thin market | Franziska Sziedat | 97¢ | 50¢ | -47.1 |
+| 05:30 | W35 Pune: Zuzanna Bednarz vs Victoria Milovanova | thin market | Zuzanna Bednarz | 95¢ | 52¢ | -43.3 |
 
 ## Record
 
@@ -66,6 +51,6 @@ Nothing cleared the 3-point bar after fees.
 
 ## Model check (last 90 days, out of sample)
 
-6823 matches. Picked the winner 62.3% of the time. Log loss 0.6217 (a coin flip scores 0.6931; lower is better).
+6807 matches. Picked the winner 62.2% of the time. Log loss 0.6218 (a coin flip scores 0.6931; lower is better).
 
 _Model estimates, not betting advice. No result is guaranteed. 21+ where required. 1-800-GAMBLER._
