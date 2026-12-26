@@ -1,6 +1,6 @@
-# Edgeline board: 2026-12-25
+# Edgeline board: 2026-12-26
 
-Updated 2026-12-25 18:21 UTC. Open the page: `docs/index.html` (or your GitHub Pages link).
+Updated 2026-12-26 12:16 UTC. Open the page: `docs/index.html` (or your GitHub Pages link).
 
 ## No pick today
 
@@ -10,30 +10,37 @@ Nothing cleared the 3-point bar after fees.
 
 | Starts (UTC) | Match | Verdict | Best side | Price | Fair | Edge |
 |---|---|---|---|--:|--:|--:|
-| 00:00 | UTR: Koyu Yanagi vs. Ryusei Miyazato | unrated | | | | |
-| 00:00 | UTR: Hiiro Sakamoto vs. Toa Maeda | unrated | | | | |
-| 00:00 | UTR: Ichino Horikawa vs. Moe Nakahara | unrated | | | | |
-| 00:00 | UTR: Kotaro Mochizuki vs. Aryan Jit Singh | unrated | | | | |
-| 01:00 | M15 Bali: Arthur Weber vs Robert Strombachs | pass | Arthur Weber | 37¢ | 36¢ | -1.7 |
-| 01:00 | M15 Bali: Ryuki Matsuda vs Thijs Boogaard | pass | Ryuki Matsuda | 26¢ | 27¢ | +0.2 |
-| 01:10 | UTR: Kodai Abe vs. Ryusei Hashimoto | unrated | | | | |
-| 01:10 | UTR: Jesse de Jager vs. Riku Nakamoto | unrated | | | | |
-| 01:10 | UTR: Kurumi Tamura vs. Mai Sasaki | unrated | | | | |
-| 01:10 | UTR: Yuta Kawahashi vs. Yuta Kikuchi | unrated | | | | |
-| 01:10 | UTR: Rena Tanaka vs. Junri Namigata | unrated | | | | |
-| 02:30 | UTR: Riho Goto vs. Kaili Demi Teso | unrated | | | | |
-| 02:30 | UTR: Koshiro Nakamae vs. Taketo Takamisawa | unrated | | | | |
-| 02:30 | UTR: Kosuke Shibano vs. Taichi Wakamatsu | unrated | | | | |
-| 03:40 | UTR: Riko Ueda vs. Ayana Yaguchi | unrated | | | | |
-| 04:30 | W35 Pune: Sahaja Yamalapalli vs Franziska Sziedat | pass | Franziska Sziedat | 22¢ | 25¢ | +2.3 |
-| 04:30 | W35 Pune: Ella Seidel vs Victoria Milovanova | pass | Victoria Milovanova | 30¢ | 32¢ | +0.4 |
-| 07:00 | M15 Antalya: Heorhii Shylov vs Nikita Mashtakov | thin market | Heorhii Shylov | 18¢ | 19¢ | +0.5 |
-| 07:00 | M15 Antalya: Filip Cristian Jianu vs Dmitry Popko | thin market | Filip Cristian Jianu | 61¢ | 60¢ | -1.8 |
-| 07:00 | W15 Antalya: Andreea Prisacariu vs Adelina Lacinova | pass | Adelina Lacinova | 64¢ | 63¢ | -1.8 |
-| 07:00 | W15 Antalya: Ilay Yoruk vs Sara Victoria Balan | pass | Sara Victoria Balan | 72¢ | 71¢ | -2.4 |
-| 09:00 | W15 Monastir: Amarni Banks vs Ada Kumru | unrated | | | | |
-| 09:00 | W15 Monastir: Gala Ivanovic vs Sophia Biolay | thin market | Gala Ivanovic | 93¢ | 50¢ | -43.1 |
-| 00:00 | UTR: Keita Kuroda vs. Hikaru Takahashi | unrated | | | | |
+| 00:30 | M25 Bali: Stefan Vujic vs Elias Julian Werner | unrated | | | | |
+| 00:30 | M25 Bali: Yuto Oki vs Niklas Grunewald | unrated | | | | |
+| 01:00 | UTR: Riko Ueda vs. Ayana Yaguchi | unrated | | | | |
+| 01:00 | M15 Bali: Thijs Boogaard vs Robert Strombachs | pass | Robert Strombachs | 54¢ | 54¢ | -1.0 |
+| 01:30 | M25 Bali: Denis Vishenchuk Vishenko vs Arjun Mehrotra | unrated | | | | |
+| 01:30 | M25 Bali: Egor Agafonov vs Renaldi Aqila A Salim | unrated | | | | |
+| 01:55 | UTR: Riho Goto vs. Kaili Demi Teso | unrated | | | | |
+| 02:00 | M25 Bali: Claudio Renardi Lumanau vs Rafalentino Ali Da Costa | unrated | | | | |
+| 02:05 | UTR: Kosuke Shibano vs. Taichi Wakamatsu | unrated | | | | |
+| 02:10 | UTR: Kodai Abe vs. Ryusei Hashimoto | unrated | | | | |
+| 02:30 | M25 Bali: Lucky Candra Kurniawan vs Shaheed Alam | unrated | | | | |
+| 02:30 | M25 Bali: Kriish Tyagi vs Mikal Statham | unrated | | | | |
+| 02:30 | M25 Bali: Nicholas David Ionel vs Andrei Corneliu Gadoiu | unrated | | | | |
+| 03:00 | M25 Bali: Stefan Menichella vs Riku Takahata | unrated | | | | |
+| 03:30 | UTR: Keita Kuroda vs. Hikaru Takahashi | unrated | | | | |
+| 03:30 | UTR: Moka Ito vs. Sayuki Nagatomo | unrated | | | | |
+| 03:30 | M25 Bali: Ethan David Zapp vs Yu Tanaka | unrated | | | | |
+| 03:30 | M25 Bali: Azuma Visaya vs Mukkesh Sabaresh Vijay Shankar | unrated | | | | |
+| 03:30 | M25 Bali: Ryotaro Taguchi vs Aldhito ramadhan Dwi kurniawan | unrated | | | | |
+| 04:00 | M25 Bali: Tin Chen vs Dmitrii Shirokii | unrated | | | | |
+| 04:30 | W35 Pune: Victoria Milovanova vs Sahaja Yamalapalli | pass | Victoria Milovanova | 51¢ | 53¢ | +0.9 |
+| 04:30 | M25 Bali: Dmitry Dolzhenkov vs Saki TANGE | unrated | | | | |
+| 04:30 | M25 Bali: Nick Beamish vs Jake Dembo | unrated | | | | |
+| 05:30 | M25 Bali: Akhmadjon Toshmukhamedov vs Gunawan Trismuwantara | unrated | | | | |
+| 17:00 | UTR: Piotr Andrzejewski vs. James Quattro | unrated | | | | |
+| 17:00 | UTR: Saahil Gupte vs. Drew Hedgecoe | unrated | | | | |
+| 17:00 | UTR: Raegan Farm vs. Kinaa Graham | unrated | | | | |
+| 18:10 | UTR: Aarjun Pandit vs. Kanan Gasimov | unrated | | | | |
+| 18:10 | UTR: Anirudh Nallaparaju vs. Ritesh Patil | unrated | | | | |
+| 18:10 | UTR: Luna Ivkovic vs. Anna Putilina | unrated | | | | |
+| 18:10 | UTR: Elena Mireles vs. Daria Budko | unrated | | | | |
 
 ## Record
 
@@ -41,6 +48,6 @@ Nothing cleared the 3-point bar after fees.
 
 ## Model check (last 90 days, out of sample)
 
-6777 matches. Picked the winner 62.3% of the time. Log loss 0.6215 (a coin flip scores 0.6931; lower is better).
+6757 matches. Picked the winner 62.2% of the time. Log loss 0.6214 (a coin flip scores 0.6931; lower is better).
 
 _Model estimates, not betting advice. No result is guaranteed. 21+ where required. 1-800-GAMBLER._
