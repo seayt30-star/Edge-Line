@@ -427,5 +427,27 @@
   "edge": 0.0308,
   "result": "win",
   "profit": 0.8643
+ },
+ {
+  "id": "8093873",
+  "date": "2026-12-29",
+  "t": "2026-12-29T12:36:58.261000+00:00",
+  "event": "M15 Monastir: Ammar Elamin vs Kris van Wyk",
+  "player": "Ammar Elamin",
+  "price": 0.37,
+  "fair": 0.414,
+  "fee": 0.0117,
+  "edge": 0.0327
+ },
+ {
+  "id": "8109081",
+  "date": "2026-12-29",
+  "t": "2026-12-30T04:00:00+00:00",
+  "event": "M25 Bali: Florent Bax vs Ryuki Matsuda",
+  "player": "Ryuki Matsuda",
+  "price": 0.37,
+  "fair": 0.466,
+  "fee": 0.0117,
+  "edge": 0.0847
  }
 ]
