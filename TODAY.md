@@ -1,45 +1,21 @@
 # Edgeline board: 2026-12-29
 
-Updated 2026-12-29 12:27 UTC. Open the page: `docs/index.html` (or your GitHub Pages link).
+Updated 2026-12-29 18:24 UTC. Open the page: `docs/index.html` (or your GitHub Pages link).
 
 ## Picks
 
 | Match | Pick | Price | Fair | Edge | Return | Starts (UTC) |
 |---|---|--:|--:|--:|--:|---|
-| M15 Monastir: Ammar Elamin vs Kris van Wyk | **Ammar Elamin** | 37¢ | 41¢ | +3.3 | +8.6% | 12:36 |
-| M25 Bali: Florent Bax vs Ryuki Matsuda | **Ryuki Matsuda** | 37¢ | 47¢ | +8.5 | +22.2% | 04:00 |
+| M25 Bali: Florent Bax vs Ryuki Matsuda | **Ryuki Matsuda** | 39¢ | 48¢ | +7.6 | +18.8% | 04:00 |
 
 ## Full board
 
 | Starts (UTC) | Match | Verdict | Best side | Price | Fair | Edge |
 |---|---|---|---|--:|--:|--:|
-| 12:36 | W15 Monastir: Aya El Sayed vs Maja Pawelska | pass | Maja Pawelska | 47¢ | 46¢ | -1.7 |
-| 12:36 | M15 Monastir: Ammar Elamin vs Kris van Wyk | pick | Ammar Elamin | 37¢ | 41¢ | +3.3 |
-| 12:40 | UTR: Danique Havermans vs. Katerina Melicharova | unrated | | | | |
-| 12:41 | W15 Monastir: Charlotte CORA--BRUNETON vs Barbora Michalkova | unrated | | | | |
-| 12:42 | W15 Monastir: Meriem Ben Ezzedine vs Jialin Tian | unrated | | | | |
-| 12:45 | M15 Monastir: Essa Qabazard vs Bader Idrees | unrated | | | | |
-| 12:59 | M15 Monastir: Gabriele Bosio vs Sulaiman Syed | unrated | | | | |
-| 13:00 | UTR: Jip van Assendelft vs. Noah Zeiger | unrated | | | | |
-| 13:15 | UTR: Tim Hammes vs. Niels Lootsma | unrated | | | | |
-| 13:50 | UTR: Ida Clement vs. Jasmijn Gimbrere | unrated | | | | |
-| 15:00 | UTR: Amy Gray vs. Scarlett Nicholson | unrated | | | | |
-| 15:00 | UTR: Lucia Donnelly vs. Allie Bittner | unrated | | | | |
-| 16:00 | UTR: Caleb Saltz vs. Luke Laughlin | unrated | | | | |
-| 16:00 | UTR: Cole Henceroth vs. Alexander Simone | unrated | | | | |
-| 16:00 | UTR: Jack Di Menna vs. Cadence Benchetrit | unrated | | | | |
-| 16:10 | UTR: Taly Licht vs. Addison Yang Comiskey | unrated | | | | |
-| 16:10 | UTR: Raphaelle Leroux vs. Monika Wojcik | unrated | | | | |
-| 17:00 | UTR: James Quattro vs. Drew Hedgecoe | unrated | | | | |
-| 17:00 | UTR: Ritesh Patil vs. Kanan Gasimov | unrated | | | | |
-| 17:00 | UTR: Elena Mireles vs. Luna Ivkovic | unrated | | | | |
-| 17:00 | UTR: Marina Fuduric vs. Isabella Basson | unrated | | | | |
-| 18:00 | UTR: Sophie Llewellyn vs. Shachf Lieberman | unrated | | | | |
-| 18:00 | UTR: Maksim Tikhomirov vs. Chase Gerloff | unrated | | | | |
-| 18:00 | UTR: Sebastian Bielen vs. Aaron Beduhn | unrated | | | | |
-| 18:00 | UTR: Santiago Valle vs. Oleksandr Vysochenko | unrated | | | | |
-| 18:10 | UTR: Lincoln Battle vs. Tomas Pinho | unrated | | | | |
-| 18:10 | UTR: Kenna Erickson vs. Raegan Farm | unrated | | | | |
+| 18:30 | UTR: Lincoln Battle vs. Tomas Pinho | unrated | | | | |
+| 18:30 | UTR: Kenna Erickson vs. Raegan Farm | unrated | | | | |
+| 18:30 | UTR: Maksim Tikhomirov vs. Chase Gerloff | unrated | | | | |
+| 18:30 | UTR: Santiago Valle vs. Oleksandr Vysochenko | unrated | | | | |
 | 19:00 | UTR: Amy Gray vs. Allie Bittner | unrated | | | | |
 | 19:00 | UTR: Lucia Donnelly vs. Scarlett Nicholson | unrated | | | | |
 | 19:00 | UTR: Lawee Sherif vs. Nathaniel Suh | unrated | | | | |
@@ -60,15 +36,15 @@ Updated 2026-12-29 12:27 UTC. Open the page: `docs/index.html` (or your GitHub P
 | 00:30 | UTR: Wihan van der Merwe vs. Dimitri Bagaric | unrated | | | | |
 | 00:30 | UTR: Tom Evans vs. Jera Staley | unrated | | | | |
 | 00:30 | UTR: Kynan Enwright vs. Dominik Macej | unrated | | | | |
-| 00:30 | M25 Bali: Azuma Visaya vs Filip Peliwo | pass | Azuma Visaya | 35¢ | 35¢ | -0.7 |
+| 00:30 | M25 Bali: Azuma Visaya vs Filip Peliwo | pass | Azuma Visaya | 32¢ | 32¢ | -0.7 |
 | 00:30 | M25 Bali: Rafalentino Ali Da Costa vs Arthur Weber | unrated | | | | |
 | 00:30 | M25 Bali: Anthony Susanto vs Moez Echargui | unrated | | | | |
 | 00:30 | M25 Bali: Shaheed Alam vs Aziz Dougaz | unrated | | | | |
 | 01:00 | UTR: Natsuki Yamamoto vs. Yuga Tashiro | unrated | | | | |
 | 01:00 | UTR: Junri Namigata vs. Mana Kawamura | unrated | | | | |
-| 01:30 | M25 Bali: Yurii Dzhavakian vs Riku Takahata | pass | Yurii Dzhavakian | 57¢ | 57¢ | -1.5 |
-| 01:30 | M25 Bali: Robert Strombachs vs Arjun Mehrotra | pass | Robert Strombachs | 96¢ | 96¢ | +0.2 |
-| 01:30 | M25 Bali: Pierre Delage vs Alexander Chang | pass | Pierre Delage | 45¢ | 45¢ | -1.3 |
+| 01:30 | M25 Bali: Yurii Dzhavakian vs Riku Takahata | pass | Yurii Dzhavakian | 58¢ | 57¢ | -2.5 |
+| 01:30 | M25 Bali: Robert Strombachs vs Arjun Mehrotra | pass | Robert Strombachs | 95¢ | 96¢ | +0.9 |
+| 01:30 | M25 Bali: Pierre Delage vs Alexander Chang | pass | Pierre Delage | 48¢ | 48¢ | -1.7 |
 | 02:00 | UTR: Zachary Adam-Gedge vs. Hugh Winter | unrated | | | | |
 | 02:00 | UTR: Adrian Arcon vs. Jack Bruce-Smith | unrated | | | | |
 | 02:00 | M25 Bali: M Rifqi Fitriadi vs Nicholas David Ionel | unrated | | | | |
@@ -87,12 +63,12 @@ Updated 2026-12-29 12:27 UTC. Open the page: `docs/index.html` (or your GitHub P
 | 04:00 | UTR: Rei Miyamoto vs. Yuna Sugiyama | unrated | | | | |
 | 04:00 | M25 Bali: Takuya Kumasaka vs Manas Dhamne | unrated | | | | |
 | 04:00 | M25 Bali: Ryotaro Taguchi vs Pierre Yves Bailly | unrated | | | | |
-| 04:00 | M25 Bali: Florent Bax vs Ryuki Matsuda | pick | Ryuki Matsuda | 37¢ | 47¢ | +8.5 |
+| 04:00 | M25 Bali: Florent Bax vs Ryuki Matsuda | pick | Ryuki Matsuda | 39¢ | 48¢ | +7.6 |
 | 04:00 | M25 Bali: Nathan Anthony Barki vs Gunawan Trismuwantara | unrated | | | | |
 | 04:00 | W35 Pune: Reina Goto vs Kashish Bhatia | unrated | | | | |
 | 04:00 | W35 Pune: Sandeepti Singh Rao vs Sonal Patil | unrated | | | | |
 | 04:00 | W35 Pune: Parthsarthi Arun Mundhe vs Franziska Sziedat | unrated | | | | |
-| 04:00 | W35 Pune: Sahaja Yamalapalli vs Kamilla Bartone | pass | Sahaja Yamalapalli | 76¢ | 78¢ | +0.6 |
+| 04:00 | W35 Pune: Sahaja Yamalapalli vs Kamilla Bartone | pass | Sahaja Yamalapalli | 68¢ | 70¢ | +0.5 |
 | 05:00 | W35 Pune: Elina Nepliy vs Madhurima Sawant | unrated | | | | |
 | 05:00 | W35 Pune: Hiroko Kuwata vs Shihomi Li Xuan Leong | unrated | | | | |
 | 05:00 | W35 Pune: Prathyusha Rachapudi vs Victoria Milovanova | unrated | | | | |
@@ -100,33 +76,64 @@ Updated 2026-12-29 12:27 UTC. Open the page: `docs/index.html` (or your GitHub P
 | 05:10 | UTR: Natsuki Irokawa vs. Aoi Yoshida | unrated | | | | |
 | 06:30 | W35 Pune: Shrivalli Rashmikaa Bhamidipaty vs Vaidehee Chaudhari | unrated | | | | |
 | 06:30 | W35 Pune: Anya Arora vs Alyssa Reguer | unrated | | | | |
-| 06:30 | W35 Pune: Ella Seidel vs Anchisa Chanta | pass | Ella Seidel | 88¢ | 88¢ | -0.2 |
+| 06:30 | W35 Pune: Ella Seidel vs Anchisa Chanta | pass | Ella Seidel | 86¢ | 88¢ | +1.2 |
 | 06:30 | W35 Pune: Maria Golovina vs Yashaswini Panwar | unrated | | | | |
-| 08:00 | UTR: Edward Etty vs. Niels Lootsma | unrated | | | | |
-| 08:00 | UTR: Jurriaan Bol vs. Amadatus Admiraal | unrated | | | | |
-| 08:00 | UTR: Tim Hammes vs. Rein Koenders | unrated | | | | |
 | 08:00 | UTR: Jip van Assendelft vs. Gabriel Jacquemin | unrated | | | | |
-| 08:00 | UTR: Cas De Ruiter vs. David Eichenseher | unrated | | | | |
 | 08:00 | UTR: Lars Wagenaar vs. Noah Zeiger | unrated | | | | |
-| 08:00 | UTR: Peter Alam vs. Cedric Stanke | unrated | | | | |
 | 08:00 | UTR: Aleksander Blus vs. Raul Clarijs | unrated | | | | |
 | 08:00 | UTR: Danique Havermans vs. Jasmijn Gimbrere | unrated | | | | |
 | 08:00 | UTR: Ida Clement vs. Katerina Melicharova | unrated | | | | |
-| 08:00 | UTR: Laurie Barendse vs. Lea Fojcik | unrated | | | | |
-| 08:00 | UTR: Fleur Sprengers vs. Karla Bartel | unrated | | | | |
-| 08:00 | UTR: Nelly Knezkova vs. Diana Marcinkevica | unrated | | | | |
-| 08:00 | UTR: Safien Boulonois vs. Zejda Veljacic | unrated | | | | |
-| 08:00 | UTR: Leonie Moeller vs. Charlotte van Zonneveld | unrated | | | | |
-| 08:00 | UTR: Philipp Bosse vs. Raul Clarijs | unrated | | | | |
-| 10:00 | M25 Marrakech: Zangar Nurlanuly vs Sean Cuenin | thin market | Sean Cuenin | 95¢ | 76¢ | -18.9 |
-| 10:00 | M25 Marrakech: Gerard Campana Lee vs Kirill Kivattsev | thin market | Gerard Campana Lee | 89¢ | 81¢ | -8.5 |
+| 08:30 | M15 Monastir: Ruslan Serazhetdinov vs Aleksander Konstantin | unrated | | | | |
+| 08:30 | M15 Monastir: Amir Omarkhanov vs Alaa Trifi | unrated | | | | |
+| 08:30 | M15 Monastir: Malek El-Qurneh vs Sydney Zick | unrated | | | | |
+| 08:30 | M15 Monastir: Pierre Ngijol Carre vs Toufik Sahtali | unrated | | | | |
+| 08:30 | M15 Monastir: Hugo Maurice vs Nicolas Robert | unrated | | | | |
+| 08:30 | W15 Monastir: Yoana Moneva vs Margot Phanthala | unrated | | | | |
+| 08:30 | W15 Monastir: Polina Skopintseva vs Ma RuoXi | unrated | | | | |
+| 08:30 | W15 Monastir: Sarafina Olivia Hansen vs Louna Zoppas | unrated | | | | |
+| 09:10 | UTR: Tim Hammes vs. Rein Koenders | unrated | | | | |
+| 09:10 | UTR: Fleur Sprengers vs. Karla Bartel | unrated | | | | |
+| 09:10 | UTR: Safien Boulonois vs. Zejda Veljacic | unrated | | | | |
+| 09:10 | UTR: Philipp Bosse vs. Raul Clarijs | unrated | | | | |
+| 09:30 | M15 Monastir: Mohamed Ali Abibsi vs Timofei Derepasko | pass | Mohamed Ali Abibsi | 30¢ | 29¢ | -1.7 |
+| 09:30 | M15 Monastir: Giovanni Ciocca vs Samir Hamza Reguig | unrated | | | | |
+| 09:30 | M15 Monastir: Nazim Makhlouf vs Omar Knani | unrated | | | | |
+| 09:30 | M15 Monastir: Facundo Grasso vs Liviu Popirlan | unrated | | | | |
+| 09:30 | W15 Monastir: Jiangxue HAN vs Ela Plosnik | unrated | | | | |
+| 09:30 | W15 Monastir: Eva Zabolotnaia vs Alexia-Shara Iancu | unrated | | | | |
+| 09:30 | W15 Monastir: Charlotte Pikkaart vs Jiyun Oh | thin market | Jiyun Oh | 64¢ | 59¢ | -6.4 |
+| 09:30 | W15 Monastir: Amarni Banks vs Aleksandra Iankovskaia | unrated | | | | |
+| 10:00 | M25 Marrakech: Gerard Campana Lee vs Kirill Kivattsev | pass | Gerard Campana Lee | 78¢ | 78¢ | -1.2 |
 | 10:00 | M25 Marrakech: REDA EL AOUNI vs Branko Djuric | unrated | | | | |
-| 11:00 | M25 Marrakech: Walid Ahouda vs Yassine Dlimi | thin market | Walid Ahouda | 60¢ | 54¢ | -7.3 |
-| 11:00 | M25 Marrakech: Iannis Miletich vs Alexandre Aubriot | thin market | Iannis Miletich | 83¢ | 68¢ | -15.2 |
-| 12:00 | M25 Marrakech: Calvin Hemery vs Amine Jamji | thin market | Calvin Hemery | 96¢ | 74¢ | -22.2 |
-| 12:00 | M25 Marrakech: Sandro Kopp vs Michiel De Krom | thin market | Sandro Kopp | 69¢ | 66¢ | -4.0 |
+| 10:00 | M25 Marrakech: Iannis Miletich vs Alexandre Aubriot | thin market | Iannis Miletich | 67¢ | 65¢ | -3.3 |
+| 10:00 | M25 Marrakech: Sandro Kopp vs Michiel De Krom | thin market | Michiel De Krom | 21¢ | 19¢ | -2.8 |
+| 10:00 | M25 Marrakech: Younes Lalami vs Ivan Gakhov | unrated | | | | |
+| 10:30 | UTR: Edward Etty vs. Niels Lootsma | unrated | | | | |
+| 10:30 | UTR: Cas De Ruiter vs. David Eichenseher | unrated | | | | |
+| 10:30 | UTR: Laurie Barendse vs. Lea Fojcik | unrated | | | | |
+| 10:30 | UTR: Leonie Moeller vs. Charlotte van Zonneveld | unrated | | | | |
+| 10:30 | UTR: Edward Etty vs. Timo de Visser | unrated | | | | |
+| 11:00 | M25 Marrakech: Zangar Nurlanuly vs Sean Cuenin | pass | Sean Cuenin | 88¢ | 88¢ | -0.2 |
+| 11:00 | M25 Marrakech: Jay Clarke vs Gabriele Pennaforti | thin market | Gabriele Pennaforti | 30¢ | 25¢ | -6.4 |
+| 11:00 | M25 Marrakech: Ryan Nijboer vs Bruno Pujol Navarro | thin market | Ryan Nijboer | 86¢ | 82¢ | -4.8 |
+| 11:00 | M25 Marrakech: Adrian Andreev vs Federico Guarducci | unrated | | | | |
+| 11:00 | M25 Marrakech: Abdelaziz Guennouni vs Karim Bennani | unrated | | | | |
+| 11:00 | M15 Monastir: Ivan Dorokhov vs Kylian Collignon | thin market | Kylian Collignon | 90¢ | 86¢ | -4.1 |
+| 11:00 | M15 Monastir: Vaal Urankar vs Sam Olszakowski | unrated | | | | |
+| 11:00 | M15 Monastir: Kasra Rahmani vs Sebastian Heinrich | thin market | Kasra Rahmani | 90¢ | 54¢ | -36.2 |
+| 11:00 | W15 Monastir: Ke Ren vs Mirjana Jovanovic | thin market | Mirjana Jovanovic | 55¢ | 48¢ | -8.1 |
+| 11:00 | W15 Monastir: Abigeyle Bhopal vs Mia Wainwright | unrated | | | | |
+| 11:00 | W15 Monastir: Astrid Cirotte vs Gloria Levinsky | unrated | | | | |
+| 11:00 | W15 Monastir: Nehir Dogan vs Maria Sholokhova | unrated | | | | |
+| 12:00 | UTR: Jurriaan Bol vs. Amadatus Admiraal | unrated | | | | |
+| 12:00 | UTR: Peter Alam vs. Cedric Stanke | unrated | | | | |
+| 12:00 | UTR: Nelly Knezkova vs. Diana Marcinkevica | unrated | | | | |
+| 12:00 | M25 Marrakech: Walid Ahouda vs Yassine Dlimi | pass | Yassine Dlimi | 54¢ | 53¢ | -2.1 |
 | 12:00 | M25 Marrakech: Taha Baadi vs Alex Marti Pujolras | unrated | | | | |
-| 13:00 | M25 Marrakech: Younes Lalami vs Ivan Gakhov | unrated | | | | |
+| 12:00 | M25 Marrakech: Juan Esteban Inostroza Alfaro vs Tiago Pereira | unrated | | | | |
+| 12:00 | M25 Marrakech: Amine Fahim vs Egor Khotchenkov | unrated | | | | |
+| 12:00 | M25 Marrakech: Youssef Kadiri Hassani vs Ali Missoum | unrated | | | | |
+| 14:00 | M25 Marrakech: Calvin Hemery vs Amine Jamji | thin market | Calvin Hemery | 95¢ | 91¢ | -3.9 |
 | 16:00 | UTR: Sebastian Bielen vs. Jack Reis | unrated | | | | |
 | 16:00 | UTR: Jack Di Menna vs. Alexander Simone | unrated | | | | |
 | 16:00 | UTR: Santiago Valle vs. Chase Gerloff | unrated | | | | |
@@ -151,13 +158,33 @@ Updated 2026-12-29 12:27 UTC. Open the page: `docs/index.html` (or your GitHub P
 | 16:00 | UTR: Callum Markowitz vs. Vitaliy Horovoy | unrated | | | | |
 | 16:00 | UTR: Callum Markowitz vs. Tristan Stratton | unrated | | | | |
 | 16:00 | UTR: Tristan Stratton vs. Vitaliy Horovoy | unrated | | | | |
+| 16:30 | Six Kings Slam: Carlos Alcaraz vs. Alexander Zverev | pass | Carlos Alcaraz | 68¢ | 68¢ | -0.7 |
+| 18:00 | Six Kings Slam: Lorenzo Musetti vs. Novak Djokovic | pass | Novak Djokovic | 56¢ | 56¢ | -1.4 |
+| 19:00 | UTR: Adam Chodur vs. Adam Bain | unrated | | | | |
+| 19:00 | UTR: Hudson Rivera vs. Lev Seidman | unrated | | | | |
+| 19:00 | UTR: Jp Day vs. Lev Seidman | unrated | | | | |
+| 19:00 | UTR: Miles Clark vs. Lev Seidman | unrated | | | | |
+| 19:00 | UTR: Hudson Rivera vs. Jp Day | unrated | | | | |
+| 19:00 | UTR: Adam Chodur vs. Patrick Zahraj | unrated | | | | |
+| 19:00 | UTR: Elijah Strode vs. Robert Yang | unrated | | | | |
+| 19:00 | UTR: Adam Bain vs. Patrick Zahraj | unrated | | | | |
+| 19:00 | UTR: Maximilian Wuelfing vs. Adam Bain | unrated | | | | |
+| 19:00 | UTR: Adam Chodur vs. Maximilian Wuelfing | unrated | | | | |
+| 19:00 | UTR: Nischal Spurling vs. Jovan Lubbe | unrated | | | | |
+| 19:00 | UTR: Maximilian Wuelfing vs. Patrick Zahraj | unrated | | | | |
+| 19:00 | UTR: Hudson Rivera vs. Miles Clark | unrated | | | | |
+| 19:00 | UTR: Jp Day vs. Miles Clark | unrated | | | | |
+| 19:00 | UTR: Justin Chung vs. Elijah Strode | unrated | | | | |
+| 19:00 | UTR: Xavier Calvelo vs. Jovan Lubbe | unrated | | | | |
+| 19:00 | UTR: Justin Chung vs. Robert Yang | unrated | | | | |
+| 19:00 | UTR: Nischal Spurling vs. Xavier Calvelo | unrated | | | | |
 
 ## Record
 
-37 picks logged, 22 settled: 7 won, 15 lost, return +7.9% on stake.
+37 picks logged, 23 settled: 7 won, 16 lost, return +1.9% on stake.
 
 ## Model check (last 90 days, out of sample)
 
-6560 matches. Picked the winner 62.4% of the time. Log loss 0.6192 (a coin flip scores 0.6931; lower is better).
+6541 matches. Picked the winner 62.3% of the time. Log loss 0.6191 (a coin flip scores 0.6931; lower is better).
 
 _Model estimates, not betting advice. No result is guaranteed. 21+ where required. 1-800-GAMBLER._
