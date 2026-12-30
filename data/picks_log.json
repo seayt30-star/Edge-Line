@@ -453,5 +453,16 @@
   "edge": 0.0847,
   "result": "win",
   "profit": 0.6183
+ },
+ {
+  "id": "8143969",
+  "date": "2026-12-30",
+  "t": "2026-12-31T10:00:00+00:00",
+  "event": "M25 Marrakech: Jay Clarke vs Branko Djuric",
+  "player": "Branko Djuric",
+  "price": 0.45,
+  "fair": 0.559,
+  "fee": 0.0124,
+  "edge": 0.0969
  }
 ]
