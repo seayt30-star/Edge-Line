@@ -466,5 +466,16 @@
   "edge": 0.0969,
   "result": "win",
   "profit": 0.5376
+ },
+ {
+  "id": "8170075",
+  "date": "2027-01-01",
+  "t": "2027-01-02T01:00:00+00:00",
+  "event": "M25 Bali: Aziz Dougaz vs Moez Echargui",
+  "player": "Aziz Dougaz",
+  "price": 0.56,
+  "fair": 0.616,
+  "fee": 0.0123,
+  "edge": 0.0439
  }
 ]

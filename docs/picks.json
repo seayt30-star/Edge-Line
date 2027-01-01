@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "generated": "2026-12-31 18:23",
+ "date": "2027-01-01",
+ "generated": "2027-01-01 12:25",
  "rules": {
   "min_edge": 0.03,
   "max_spread": 0.04,
@@ -42,1609 +42,15 @@
  },
  "board": [
   {
-   "id": "8160577",
-   "t": "2026-12-31T18:35:00+00:00",
-   "event": "UTR: Sophie Llewellyn vs. Amy Gray",
-   "a": "Sophie Llewellyn",
-   "b": "Amy Gray",
-   "liquidity": 5.2498,
-   "volume": 0.0,
-   "slug": "utr-llewell-gray-2026-12-31",
-   "spread": 0.96,
-   "rated": {
-    "Sophie Llewellyn": 5,
-    "Amy Gray": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033795",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Adam Chodur vs. Adam Bain",
-   "a": "Adam Chodur",
-   "b": "Adam Bain",
-   "liquidity": 0.05,
-   "volume": 0.0,
-   "slug": "utr-chodur-bain-2026-12-29",
-   "spread": 0.99,
-   "rated": {
-    "Adam Chodur": 5,
-    "Adam Bain": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033796",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Hudson Rivera vs. Lev Seidman",
-   "a": "Hudson Rivera",
-   "b": "Lev Seidman",
-   "liquidity": 0.05,
-   "volume": 0.0,
-   "slug": "utr-rivera-seidman-2026-12-29",
-   "spread": 0.99,
-   "rated": {
-    "Hudson Rivera": 0,
-    "Lev Seidman": 5
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033797",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Jp Day vs. Lev Seidman",
-   "a": "Jp Day",
-   "b": "Lev Seidman",
-   "liquidity": 0.05,
-   "volume": 0.0,
-   "slug": "utr-day-seidman-2026-12-29",
-   "spread": 0.99,
-   "rated": {
-    "Jp Day": 2,
-    "Lev Seidman": 5
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033798",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Miles Clark vs. Lev Seidman",
-   "a": "Miles Clark",
-   "b": "Lev Seidman",
-   "liquidity": 0.05,
-   "volume": 0.0,
-   "slug": "utr-clark-seidman-2026-12-29",
-   "spread": 0.99,
-   "rated": {
-    "Miles Clark": 19,
-    "Lev Seidman": 5
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033799",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Hudson Rivera vs. Jp Day",
-   "a": "Hudson Rivera",
-   "b": "Jp Day",
-   "liquidity": 0.05,
-   "volume": 0.0,
-   "slug": "utr-rivera-day-2026-12-29",
-   "spread": 0.99,
-   "rated": {
-    "Hudson Rivera": 0,
-    "Jp Day": 2
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033800",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Adam Chodur vs. Patrick Zahraj",
-   "a": "Adam Chodur",
-   "b": "Patrick Zahraj",
-   "liquidity": 0.05,
-   "volume": 0.0,
-   "slug": "utr-chodur-zahraj-2026-12-29",
-   "spread": 0.99,
-   "rated": {
-    "Adam Chodur": 5,
-    "Patrick Zahraj": 37
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033801",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Elijah Strode vs. Robert Yang",
-   "a": "Elijah Strode",
-   "b": "Robert Yang",
-   "liquidity": 0.05,
-   "volume": 0.0,
-   "slug": "utr-strode-yang-2026-12-29",
-   "spread": 0.99,
-   "rated": {
-    "Elijah Strode": 19,
-    "Robert Yang": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033802",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Adam Bain vs. Patrick Zahraj",
-   "a": "Adam Bain",
-   "b": "Patrick Zahraj",
-   "liquidity": 0.05,
-   "volume": 0.0,
-   "slug": "utr-bain-zahraj-2026-12-29",
-   "spread": 0.99,
-   "rated": {
-    "Adam Bain": 0,
-    "Patrick Zahraj": 37
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033804",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Maximilian Wuelfing vs. Adam Bain",
-   "a": "Maximilian Wuelfing",
-   "b": "Adam Bain",
-   "liquidity": 0.05,
-   "volume": 0.0,
-   "slug": "utr-wuelfin-bain-2026-12-29",
-   "spread": 0.99,
-   "rated": {
-    "Maximilian Wuelfing": 0,
-    "Adam Bain": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033806",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Adam Chodur vs. Maximilian Wuelfing",
-   "a": "Adam Chodur",
-   "b": "Maximilian Wuelfing",
-   "liquidity": 0.05,
-   "volume": 0.0,
-   "slug": "utr-chodur-wuelfin-2026-12-29",
-   "spread": 0.99,
-   "rated": {
-    "Adam Chodur": 5,
-    "Maximilian Wuelfing": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033807",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Nischal Spurling vs. Jovan Lubbe",
-   "a": "Nischal Spurling",
-   "b": "Jovan Lubbe",
-   "liquidity": 0.05,
-   "volume": 0.0,
-   "slug": "utr-spurlin-lubbe-2026-12-29",
-   "spread": 0.99,
-   "rated": {
-    "Nischal Spurling": 1,
-    "Jovan Lubbe": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033811",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Maximilian Wuelfing vs. Patrick Zahraj",
-   "a": "Maximilian Wuelfing",
-   "b": "Patrick Zahraj",
-   "liquidity": 0.05,
-   "volume": 0.0,
-   "slug": "utr-wuelfin-zahraj-2026-12-29",
-   "spread": 0.99,
-   "rated": {
-    "Maximilian Wuelfing": 0,
-    "Patrick Zahraj": 37
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033812",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Hudson Rivera vs. Miles Clark",
-   "a": "Hudson Rivera",
-   "b": "Miles Clark",
-   "liquidity": 0.05,
-   "volume": 0.0,
-   "slug": "utr-rivera-clark-2026-12-29",
-   "spread": 0.99,
-   "rated": {
-    "Hudson Rivera": 0,
-    "Miles Clark": 19
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033815",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Jp Day vs. Miles Clark",
-   "a": "Jp Day",
-   "b": "Miles Clark",
-   "liquidity": 0.05,
-   "volume": 0.0,
-   "slug": "utr-day-clark-2026-12-29",
-   "spread": 0.99,
-   "rated": {
-    "Jp Day": 2,
-    "Miles Clark": 19
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033816",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Justin Chung vs. Elijah Strode",
-   "a": "Justin Chung",
-   "b": "Elijah Strode",
-   "liquidity": 129.9941,
-   "volume": 0.0,
-   "slug": "utr-chung-strode-2026-12-29",
-   "spread": 0.37,
-   "rated": {
-    "Justin Chung": 2,
-    "Elijah Strode": 19
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033820",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Justin Chung vs. Robert Yang",
-   "a": "Justin Chung",
-   "b": "Robert Yang",
-   "liquidity": 0.05,
-   "volume": 0.0,
-   "slug": "utr-chung-yang-2026-12-29",
-   "spread": 0.99,
-   "rated": {
-    "Justin Chung": 2,
-    "Robert Yang": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8033821",
-   "t": "2026-12-31T19:00:00+00:00",
-   "event": "UTR: Nischal Spurling vs. Xavier Calvelo",
-   "a": "Nischal Spurling",
-   "b": "Xavier Calvelo",
-   "liquidity": 0.05,
-   "volume": 0.0,
-   "slug": "utr-spurlin-calvelo-2026-12-29",
-   "spread": 0.99,
-   "rated": {
-    "Nischal Spurling": 1,
-    "Xavier Calvelo": 2
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8160576",
-   "t": "2026-12-31T19:15:00+00:00",
-   "event": "UTR: Raphaelle Leroux vs. Addison Yang Comiskey",
-   "a": "Raphaelle Leroux",
-   "b": "Addison Yang Comiskey",
-   "liquidity": 38.9024,
-   "volume": 0.0,
-   "slug": "utr-leroux-comiske-2026-12-31",
-   "spread": 0.36,
-   "rated": {
-    "Raphaelle Leroux": 0,
-    "Addison Yang Comiskey": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8147783",
-   "t": "2026-12-31T19:30:00+00:00",
-   "event": "UTR: Jack Reis vs. Jack Di Menna",
-   "a": "Jack Reis",
-   "b": "Jack Di Menna",
-   "liquidity": 608.9366,
-   "volume": 80.211102,
-   "slug": "utr-reis-dimenna-2026-12-31",
-   "spread": 0.05,
-   "rated": {
-    "Jack Reis": 0,
-    "Jack Di Menna": 5
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8147784",
-   "t": "2026-12-31T19:30:00+00:00",
-   "event": "UTR: Santiago Valle vs. Caleb Saltz",
-   "a": "Santiago Valle",
-   "b": "Caleb Saltz",
-   "liquidity": 566.0901,
-   "volume": 16.12,
-   "slug": "utr-valle-saltz-2026-12-31",
-   "spread": 0.21,
-   "rated": {
-    "Santiago Valle": 0,
-    "Caleb Saltz": 4
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8147785",
-   "t": "2026-12-31T19:30:00+00:00",
-   "event": "UTR: Chase Gerloff vs. Luke Laughlin",
-   "a": "Chase Gerloff",
-   "b": "Luke Laughlin",
-   "liquidity": 57.599,
-   "volume": 0.0,
-   "slug": "utr-gerloff-laughli-2026-12-31",
-   "spread": 0.26,
-   "rated": {
-    "Chase Gerloff": 0,
-    "Luke Laughlin": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8147582",
-   "t": "2026-12-31T20:00:00+00:00",
-   "event": "UTR: Alaina Lisanti vs. Elena Mireles",
-   "a": "Alaina Lisanti",
-   "b": "Elena Mireles",
-   "liquidity": 5.25,
-   "volume": 0.0,
-   "slug": "utr-lisanti-mireles-2026-12-31",
-   "spread": 0.96,
-   "rated": {
-    "Alaina Lisanti": 1,
-    "Elena Mireles": 5
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8148522",
-   "t": "2026-12-31T20:00:00+00:00",
-   "event": "UTR: Prathinav Chunduru vs. Ritesh Patil",
-   "a": "Prathinav Chunduru",
-   "b": "Ritesh Patil",
-   "liquidity": 1207.2497,
-   "volume": 37.124865,
-   "slug": "utr-chundur-patil-2026-12-31",
-   "spread": 0.08,
-   "rated": {
-    "Prathinav Chunduru": 15,
-    "Ritesh Patil": 2
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8148523",
-   "t": "2026-12-31T20:00:00+00:00",
-   "event": "UTR: Daria Budko vs. Kinaa Graham",
-   "a": "Daria Budko",
-   "b": "Kinaa Graham",
-   "liquidity": 155.4468,
-   "volume": 10.64,
-   "slug": "utr-budko-graham-2026-12-31",
-   "spread": 0.4,
-   "rated": {
-    "Daria Budko": 0,
-    "Kinaa Graham": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8148768",
-   "t": "2026-12-31T20:00:00+00:00",
-   "event": "UTR: Anirudh Nallaparaju vs. Drew Hedgecoe",
-   "a": "Anirudh Nallaparaju",
-   "b": "Drew Hedgecoe",
-   "liquidity": 1749.8368,
-   "volume": 29.810316,
-   "slug": "utr-nallapa-hedgeco-2026-12-31",
-   "spread": 0.08,
-   "rated": {
-    "Anirudh Nallaparaju": 0,
-    "Drew Hedgecoe": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8147786",
-   "t": "2026-12-31T20:40:00+00:00",
-   "event": "UTR: Cadence Benchetrit vs. Aaron Beduhn",
-   "a": "Cadence Benchetrit",
-   "b": "Aaron Beduhn",
-   "liquidity": 165.0044,
-   "volume": 8.93,
-   "slug": "utr-benchet-beduhn-2026-12-31",
-   "spread": 0.3,
-   "rated": {
-    "Cadence Benchetrit": 16,
-    "Aaron Beduhn": 3
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8148521",
-   "t": "2026-12-31T21:10:00+00:00",
-   "event": "UTR: Yerassyl Yerdilda vs. Lincoln Battle",
-   "a": "Yerassyl Yerdilda",
-   "b": "Lincoln Battle",
-   "liquidity": 148.6923,
-   "volume": 0.0,
-   "slug": "utr-yerdild-battle-2026-12-31",
-   "spread": 0.21,
-   "rated": {
-    "Yerassyl Yerdilda": 7,
-    "Lincoln Battle": 13
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8148769",
-   "t": "2026-12-31T21:10:00+00:00",
-   "event": "UTR: Kanan Gasimov vs. Ryan Corcoran",
-   "a": "Kanan Gasimov",
-   "b": "Ryan Corcoran",
-   "liquidity": 1790.728,
-   "volume": 65.251219,
-   "slug": "utr-gasimov-corcora-2026-12-31",
-   "spread": 0.02,
-   "rated": {
-    "Kanan Gasimov": 4,
-    "Ryan Corcoran": 3
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8161038",
-   "t": "2027-01-01T00:00:00+00:00",
-   "event": "Brisbane International, Qualification: Aliaksandra Sasnovich vs Maddison Inglis",
-   "a": "Aliaksandra Sasnovich",
-   "b": "Maddison Inglis",
-   "liquidity": 8625.82893919,
-   "volume": 21.708861,
-   "slug": "wta-sasnovi-inglis-2026-12-31",
-   "spread": 0.01,
-   "rated": {
-    "Aliaksandra Sasnovich": 49,
-    "Maddison Inglis": 27
-   },
-   "elo": 0.767,
-   "sides": [
-    {
-     "player": "Aliaksandra Sasnovich",
-     "price": 0.79,
-     "fair": 0.797,
-     "fee": 0.0083,
-     "edge": -0.0013,
-     "roi": -0.0016,
-     "pick": false
-    },
-    {
-     "player": "Maddison Inglis",
-     "price": 0.22,
-     "fair": 0.203,
-     "fee": 0.0086,
-     "edge": -0.0256,
-     "roi": -0.112,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8161039",
-   "t": "2027-01-01T00:00:00+00:00",
-   "event": "Brisbane International, Qualification: Jodie Burrage vs Kayla Day",
-   "a": "Jodie Burrage",
-   "b": "Kayla Day",
-   "liquidity": 9547.0896,
-   "volume": 3.947369,
-   "slug": "wta-burrage-day-2026-12-31",
-   "spread": 0.01,
-   "rated": {
-    "Jodie Burrage": 9,
-    "Kayla Day": 40
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8161040",
-   "t": "2027-01-01T00:00:00+00:00",
-   "event": "Brisbane International, Qualification: Lizette Cabrera vs Kristina Liutova",
-   "a": "Lizette Cabrera",
-   "b": "Kristina Liutova",
-   "liquidity": 6065.24858901,
-   "volume": 10.989011,
-   "slug": "wta-cabrera-liutova-2026-12-31",
-   "spread": 0.01,
-   "rated": {
-    "Lizette Cabrera": 27,
-    "Kristina Liutova": 26
-   },
-   "elo": 0.136,
-   "sides": [
-    {
-     "player": "Lizette Cabrera",
-     "price": 0.1,
-     "fair": 0.085,
-     "fee": 0.0045,
-     "edge": -0.0194,
-     "roi": -0.1854,
-     "pick": false
-    },
-    {
-     "player": "Kristina Liutova",
-     "price": 0.91,
-     "fair": 0.915,
-     "fee": 0.0041,
-     "edge": 0.0008,
-     "roi": 0.0009,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8161041",
-   "t": "2027-01-01T00:00:00+00:00",
-   "event": "Brisbane International, Qualification: Anastasia Zakharova vs Irina-Camelia Begu",
-   "a": "Anastasia Zakharova",
-   "b": "Irina-Camelia Begu",
-   "liquidity": 9812.72450816,
-   "volume": 24.932192,
-   "slug": "wta-zakharo-begu-2026-12-31",
-   "spread": 0.01,
-   "rated": {
-    "Anastasia Zakharova": 58,
-    "Irina-Camelia Begu": 8
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8155663",
-   "t": "2027-01-01T00:30:00+00:00",
-   "event": "M25 Bali: Sam Ryan Ziegann vs Aziz Dougaz",
-   "a": "Sam Ryan Ziegann",
-   "b": "Aziz Dougaz",
-   "liquidity": 4115.0139991,
-   "volume": 1308.805311,
-   "slug": "itf-ziegan1-dougaz1-2027-01-01",
-   "spread": 0.03,
-   "rated": {
-    "Sam Ryan Ziegann": 43,
-    "Aziz Dougaz": 53
-   },
-   "elo": 0.35,
-   "sides": [
-    {
-     "player": "Sam Ryan Ziegann",
-     "price": 0.14,
-     "fair": 0.164,
-     "fee": 0.006,
-     "edge": 0.0178,
-     "roi": 0.1216,
-     "pick": false
-    },
-    {
-     "player": "Aziz Dougaz",
-     "price": 0.89,
-     "fair": 0.836,
-     "fee": 0.0049,
-     "edge": -0.0587,
-     "roi": -0.0656,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8155664",
-   "t": "2027-01-01T00:30:00+00:00",
-   "event": "M25 Bali: Ryuki Matsuda vs Manas Dhamne",
-   "a": "Ryuki Matsuda",
-   "b": "Manas Dhamne",
-   "liquidity": 4360.3042,
-   "volume": 880.365056,
-   "slug": "itf-matsud1-dhamne1-2027-01-01",
-   "spread": 0.01,
-   "rated": {
-    "Ryuki Matsuda": 56,
-    "Manas Dhamne": 11
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8155665",
-   "t": "2027-01-01T00:30:00+00:00",
-   "event": "M25 Bali: Robert Strombachs vs Sasikumar Mukund",
-   "a": "Robert Strombachs",
-   "b": "Sasikumar Mukund",
-   "liquidity": 5296.00897818,
-   "volume": 164.463482,
-   "slug": "itf-stromb2-mukund1-2027-01-01",
-   "spread": 0.01,
-   "rated": {
-    "Robert Strombachs": 56,
-    "Sasikumar Mukund": 41
-   },
-   "elo": 0.662,
-   "sides": [
-    {
-     "player": "Robert Strombachs",
-     "price": 0.82,
-     "fair": 0.793,
-     "fee": 0.0074,
-     "edge": -0.034,
-     "roi": -0.0411,
-     "pick": false
-    },
-    {
-     "player": "Sasikumar Mukund",
-     "price": 0.19,
-     "fair": 0.207,
-     "fee": 0.0077,
-     "edge": 0.0089,
-     "roi": 0.045,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8155666",
-   "t": "2027-01-01T00:30:00+00:00",
-   "event": "M25 Bali: M Rifqi Fitriadi vs Moez Echargui",
-   "a": "M Rifqi Fitriadi",
-   "b": "Moez Echargui",
-   "liquidity": 4354.6912,
-   "volume": 199.96145,
-   "slug": "itf-fitria1-echarg1-2027-01-01",
-   "spread": 0.01,
-   "rated": {
-    "M Rifqi Fitriadi": 27,
-    "Moez Echargui": 51
-   },
-   "elo": 0.727,
-   "sides": [
-    {
-     "player": "M Rifqi Fitriadi",
-     "price": 0.3,
-     "fair": 0.286,
-     "fee": 0.0105,
-     "edge": -0.0247,
-     "roi": -0.0795,
-     "pick": false
-    },
-    {
-     "player": "Moez Echargui",
-     "price": 0.71,
-     "fair": 0.714,
-     "fee": 0.0103,
-     "edge": -0.0061,
-     "roi": -0.0085,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8069297",
-   "t": "2027-01-01T01:00:00+00:00",
-   "event": "UTR: Kotaro Mochizuki vs. Yuga Tashiro",
-   "a": "Kotaro Mochizuki",
-   "b": "Yuga Tashiro",
-   "liquidity": 1095.837,
-   "volume": 0.0,
-   "slug": "utr-mochizu-tashiro-2026-12-30",
-   "spread": 0.1,
-   "rated": {
-    "Kotaro Mochizuki": 8,
-    "Yuga Tashiro": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8069309",
-   "t": "2027-01-01T01:00:00+00:00",
-   "event": "UTR: Uta Asakura vs. Azusa Ishii",
-   "a": "Uta Asakura",
-   "b": "Azusa Ishii",
-   "liquidity": 517.5353,
-   "volume": 5.974026,
-   "slug": "utr-asakura-ishii-2026-12-30",
-   "spread": 0.14,
-   "rated": {
-    "Uta Asakura": 0,
-    "Azusa Ishii": 2
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8069311",
-   "t": "2027-01-01T01:00:00+00:00",
-   "event": "UTR: Yui Ohwaki vs. Moka Ito",
-   "a": "Yui Ohwaki",
-   "b": "Moka Ito",
-   "liquidity": 764.6953,
-   "volume": 0.0,
-   "slug": "utr-ohwaki-ito-2026-12-30",
-   "spread": 0.39,
-   "rated": {
-    "Yui Ohwaki": 4,
-    "Moka Ito": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8069314",
-   "t": "2027-01-01T01:00:00+00:00",
-   "event": "UTR: Kurumi Tamura vs. Alice Pesci",
-   "a": "Kurumi Tamura",
-   "b": "Alice Pesci",
-   "liquidity": 523.5473,
-   "volume": 0.0,
-   "slug": "utr-tamura-pesci-2026-12-30",
-   "spread": 0.38,
-   "rated": {
-    "Kurumi Tamura": 8,
-    "Alice Pesci": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8136522",
-   "t": "2027-01-01T01:00:00+00:00",
-   "event": "UTR: Mathieu Perchicot vs. Hugh Winter",
-   "a": "Mathieu Perchicot",
-   "b": "Hugh Winter",
-   "liquidity": 1248.8202,
-   "volume": 30.625,
-   "slug": "utr-perchic-winter-2026-12-30",
-   "spread": 0.05,
-   "rated": {
-    "Mathieu Perchicot": 3,
-    "Hugh Winter": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8136523",
-   "t": "2027-01-01T01:00:00+00:00",
-   "event": "UTR: Chase Ferguson vs. Flynn Caruana",
-   "a": "Chase Ferguson",
-   "b": "Flynn Caruana",
-   "liquidity": 616.1209,
-   "volume": 0.0,
-   "slug": "utr-ferguso-caruana-2026-12-30",
-   "spread": 0.38,
-   "rated": {
-    "Chase Ferguson": 42,
-    "Flynn Caruana": 2
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8136524",
-   "t": "2027-01-01T01:00:00+00:00",
-   "event": "UTR: Dimitri Bagaric vs. Jeremy Beale",
-   "a": "Dimitri Bagaric",
-   "b": "Jeremy Beale",
-   "liquidity": 455.0495,
-   "volume": 0.0,
-   "slug": "utr-bagaric-beale-2026-12-30",
-   "spread": 0.14,
-   "rated": {
-    "Dimitri Bagaric": 7,
-    "Jeremy Beale": 23
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8136525",
-   "t": "2027-01-01T01:00:00+00:00",
-   "event": "UTR: Corey Gaal vs. Stefan Vujic",
-   "a": "Corey Gaal",
-   "b": "Stefan Vujic",
-   "liquidity": 1334.9337,
-   "volume": 12.58,
-   "slug": "utr-gaal-vujic-2026-12-30",
-   "spread": 0.04,
-   "rated": {
-    "Corey Gaal": 4,
-    "Stefan Vujic": 30
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8161042",
-   "t": "2027-01-01T01:30:00+00:00",
-   "event": "Brisbane International, Qualification: Tahlia Kokkinis vs Lucia Bronzetti",
-   "a": "Tahlia Kokkinis",
-   "b": "Lucia Bronzetti",
-   "liquidity": 9080.3623,
-   "volume": 0.0,
-   "slug": "wta-kokkini-bronzet-2026-12-31",
-   "spread": 0.01,
-   "rated": {
-    "Tahlia Kokkinis": 39,
-    "Lucia Bronzetti": 57
-   },
-   "elo": 0.512,
-   "sides": [
-    {
-     "player": "Tahlia Kokkinis",
-     "price": 0.27,
-     "fair": 0.306,
-     "fee": 0.0099,
-     "edge": 0.0259,
-     "roi": 0.0924,
-     "pick": false
-    },
-    {
-     "player": "Lucia Bronzetti",
-     "price": 0.74,
-     "fair": 0.694,
-     "fee": 0.0096,
-     "edge": -0.0553,
-     "roi": -0.0738,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8161043",
-   "t": "2027-01-01T01:30:00+00:00",
-   "event": "Brisbane International, Qualification: Polina Kudermetova vs Rebecca Sramkova",
-   "a": "Polina Kudermetova",
-   "b": "Rebecca Sramkova",
-   "liquidity": 12834.1147851,
-   "volume": 14.814815,
-   "slug": "wta-kuderme-sramkov-2026-12-31",
-   "spread": 0.01,
-   "rated": {
-    "Polina Kudermetova": 52,
-    "Rebecca Sramkova": 37
-   },
-   "elo": 0.494,
-   "sides": [
-    {
-     "player": "Polina Kudermetova",
-     "price": 0.54,
-     "fair": 0.53,
-     "fee": 0.0124,
-     "edge": -0.0221,
-     "roi": -0.04,
-     "pick": false
-    },
-    {
-     "player": "Rebecca Sramkova",
-     "price": 0.47,
-     "fair": 0.47,
-     "fee": 0.0125,
-     "edge": -0.0128,
-     "roi": -0.0264,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8161044",
-   "t": "2027-01-01T01:30:00+00:00",
-   "event": "Brisbane International, Qualification: Anastasiia Sobolieva vs Noma Noha Akugue",
-   "a": "Anastasiia Sobolieva",
-   "b": "Noma Noha Akugue",
-   "liquidity": 9296.7603,
-   "volume": 14.705883,
-   "slug": "wta-sobolie-akugue-2026-12-31",
-   "spread": 0.01,
-   "rated": {
-    "Anastasiia Sobolieva": 23,
-    "Noma Noha Akugue": 40
-   },
-   "elo": 0.467,
-   "sides": [
-    {
-     "player": "Anastasiia Sobolieva",
-     "price": 0.32,
-     "fair": 0.297,
-     "fee": 0.0109,
-     "edge": -0.0344,
-     "roi": -0.1039,
-     "pick": false
-    },
-    {
-     "player": "Noma Noha Akugue",
-     "price": 0.69,
-     "fair": 0.703,
-     "fee": 0.0107,
-     "edge": 0.0028,
-     "roi": 0.004,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8161389",
-   "t": "2027-01-01T01:30:00+00:00",
-   "event": "Brisbane International, Qualification: Oleksandra Oliynykova vs Olivia Gadecki",
-   "a": "Oleksandra Oliynykova",
-   "b": "Olivia Gadecki",
-   "liquidity": 9573.57148728,
-   "volume": 19.423911,
-   "slug": "wta-oliynyk-gadecki-2026-12-31",
-   "spread": 0.02,
-   "rated": {
-    "Oleksandra Oliynykova": 44,
-    "Olivia Gadecki": 12
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8069325",
-   "t": "2027-01-01T02:10:00+00:00",
-   "event": "UTR: Mua Shigeta vs. Mana Kawamura",
-   "a": "Mua Shigeta",
-   "b": "Mana Kawamura",
-   "liquidity": 33.2491,
-   "volume": 0.0,
-   "slug": "utr-shigeta-kawamur-2026-12-30",
-   "spread": 0.55,
-   "rated": {
-    "Mua Shigeta": 4,
-    "Mana Kawamura": 15
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8069329",
-   "t": "2027-01-01T02:10:00+00:00",
-   "event": "UTR: Michiru Furuya vs. Ayane Tosaka",
-   "a": "Michiru Furuya",
-   "b": "Ayane Tosaka",
-   "liquidity": 22.8991,
-   "volume": 0.0,
-   "slug": "utr-furuya-tosaka-2026-12-30",
-   "spread": 0.84,
-   "rated": {
-    "Michiru Furuya": 1,
-    "Ayane Tosaka": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8131448",
-   "t": "2027-01-01T02:10:00+00:00",
-   "event": "UTR: Nanayo Wada vs. Junri Namigata",
-   "a": "Nanayo Wada",
-   "b": "Junri Namigata",
-   "liquidity": 6.55,
-   "volume": 0.0,
-   "slug": "utr-wada-namigat-2026-12-30",
-   "spread": 0.83,
-   "rated": {
-    "Nanayo Wada": 2,
-    "Junri Namigata": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8155378",
-   "t": "2027-01-01T02:30:00+00:00",
-   "event": "UTR: Dominik Macej vs. Jack Bruce-Smith",
-   "a": "Dominik Macej",
-   "b": "Jack Bruce-Smith",
-   "liquidity": 70.6495,
-   "volume": 0.0,
-   "slug": "utr-macej-brucesm-2026-12-31",
-   "spread": 0.74,
-   "rated": {
-    "Dominik Macej": 4,
-    "Jack Bruce-Smith": 16
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8155379",
-   "t": "2027-01-01T02:30:00+00:00",
-   "event": "UTR: Tom Evans vs. Zachary Adam-Gedge",
-   "a": "Tom Evans",
-   "b": "Zachary Adam-Gedge",
-   "liquidity": 694.0181,
-   "volume": 5.0,
-   "slug": "utr-evans-adamged-2026-12-31",
-   "spread": 0.08,
-   "rated": {
-    "Tom Evans": 1,
-    "Zachary Adam-Gedge": 3
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8155380",
-   "t": "2027-01-01T02:30:00+00:00",
-   "event": "UTR: Kynan Enwright vs. Daniel Howard",
-   "a": "Kynan Enwright",
-   "b": "Daniel Howard",
-   "liquidity": 70.6997,
-   "volume": 0.0,
-   "slug": "utr-enwrigh-howard-2026-12-31",
-   "spread": 0.73,
-   "rated": {
-    "Kynan Enwright": 1,
-    "Daniel Howard": 1
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8155381",
-   "t": "2027-01-01T02:30:00+00:00",
-   "event": "UTR: Jera Staley vs. Oscar Andrews",
-   "a": "Jera Staley",
-   "b": "Oscar Andrews",
-   "liquidity": 280.5199,
-   "volume": 0.0,
-   "slug": "utr-staley-andrews-2026-12-31",
-   "spread": 0.16,
-   "rated": {
-    "Jera Staley": 8,
-    "Oscar Andrews": 3
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8161045",
-   "t": "2027-01-01T03:00:00+00:00",
-   "event": "Brisbane International, Qualification: Shuai Zhang vs Storm Hunter",
-   "a": "Shuai Zhang",
-   "b": "Storm Hunter",
-   "liquidity": 9758.1123668,
-   "volume": 59.268731,
-   "slug": "wta-zhang-hunter-2026-12-31",
-   "spread": 0.01,
-   "rated": {
-    "Shuai Zhang": 47,
-    "Storm Hunter": 26
-   },
-   "elo": 0.521,
-   "sides": [
-    {
-     "player": "Shuai Zhang",
-     "price": 0.62,
-     "fair": 0.624,
-     "fee": 0.0118,
-     "edge": -0.0078,
-     "roi": -0.0123,
-     "pick": false
-    },
-    {
-     "player": "Storm Hunter",
-     "price": 0.39,
-     "fair": 0.376,
-     "fee": 0.0119,
-     "edge": -0.0259,
-     "roi": -0.0644,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8161046",
-   "t": "2027-01-01T03:00:00+00:00",
-   "event": "Brisbane International, Qualification: Maria Timofeeva vs Teodora Kostovic",
-   "a": "Maria Timofeeva",
-   "b": "Teodora Kostovic",
-   "liquidity": 8243.0457,
-   "volume": 0.0,
-   "slug": "wta-timofee-kostovi-2026-12-31",
-   "spread": 0.01,
-   "rated": {
-    "Maria Timofeeva": 45,
-    "Teodora Kostovic": 52
-   },
-   "elo": 0.603,
-   "sides": [
-    {
-     "player": "Maria Timofeeva",
-     "price": 0.7,
-     "fair": 0.675,
-     "fee": 0.0105,
-     "edge": -0.0356,
-     "roi": -0.0501,
-     "pick": false
-    },
-    {
-     "player": "Teodora Kostovic",
-     "price": 0.31,
-     "fair": 0.325,
-     "fee": 0.0107,
-     "edge": 0.0044,
-     "roi": 0.0137,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8161047",
-   "t": "2027-01-01T03:00:00+00:00",
-   "event": "Brisbane International, Qualification: Jil Teichmann vs Katarzyna Kawa",
-   "a": "Jil Teichmann",
-   "b": "Katarzyna Kawa",
-   "liquidity": 9211.031,
-   "volume": 4.054055,
-   "slug": "wta-teichma-kawa-2026-12-31",
-   "spread": 0.01,
-   "rated": {
-    "Jil Teichmann": 25,
-    "Katarzyna Kawa": 48
-   },
-   "elo": 0.493,
-   "sides": [
-    {
-     "player": "Jil Teichmann",
-     "price": 0.64,
-     "fair": 0.648,
-     "fee": 0.0115,
-     "edge": -0.0031,
-     "roi": -0.0048,
-     "pick": false
-    },
-    {
-     "player": "Katarzyna Kawa",
-     "price": 0.37,
-     "fair": 0.352,
-     "fee": 0.0117,
-     "edge": -0.03,
-     "roi": -0.0787,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8161390",
-   "t": "2027-01-01T03:00:00+00:00",
-   "event": "Brisbane International, Qualification: Mia Wan vs Elizara Yaneva",
-   "a": "Mia Wan",
-   "b": "Elizara Yaneva",
-   "liquidity": 5887.2482,
-   "volume": 23.897435,
-   "slug": "wta-miawan-yaneva-2026-12-31",
-   "spread": 0.02,
-   "rated": {
-    "Mia Wan": 2,
-    "Elizara Yaneva": 49
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8069298",
-   "t": "2027-01-01T04:00:00+00:00",
-   "event": "UTR: Shion Yamada vs. Hisano,Yuto",
-   "a": "Shion Yamada",
-   "b": "Hisano,Yuto",
-   "liquidity": 6.75,
-   "volume": 0.0,
-   "slug": "utr-yamada-hisanoy-2026-12-30",
-   "spread": 0.8,
-   "rated": {
-    "Shion Yamada": 4,
-    "Hisano,Yuto": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8069333",
-   "t": "2027-01-01T04:00:00+00:00",
-   "event": "UTR: Natsuki Irokawa vs. Rei Miyamoto",
-   "a": "Natsuki Irokawa",
-   "b": "Rei Miyamoto",
-   "liquidity": 6.55,
-   "volume": 0.0,
-   "slug": "utr-irokawa-miyamot-2026-12-30",
-   "spread": 0.83,
-   "rated": {
-    "Natsuki Irokawa": 0,
-    "Rei Miyamoto": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8069335",
-   "t": "2027-01-01T04:00:00+00:00",
-   "event": "UTR: Aoi Yoshida vs. Yuna Sugiyama",
-   "a": "Aoi Yoshida",
-   "b": "Yuna Sugiyama",
-   "liquidity": 5.8499,
-   "volume": 0.0,
-   "slug": "utr-yoshida-sugiyam-2026-12-30",
-   "spread": 0.89,
-   "rated": {
-    "Aoi Yoshida": 0,
-    "Yuna Sugiyama": 10
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8156896",
-   "t": "2027-01-01T05:00:00+00:00",
-   "event": "W35 Pune: Elina Nepliy vs Ekaterina Yashina",
-   "a": "Elina Nepliy",
-   "b": "Ekaterina Yashina",
-   "liquidity": 1979.4215,
-   "volume": 5.0,
-   "slug": "itf-nepliy1-yashin1-2027-01-01",
-   "spread": 0.03,
-   "rated": {
-    "Elina Nepliy": 32,
-    "Ekaterina Yashina": 30
-   },
-   "elo": 0.683,
-   "sides": [
-    {
-     "player": "Elina Nepliy",
-     "price": 0.76,
-     "fair": 0.753,
-     "fee": 0.0091,
-     "edge": -0.0159,
-     "roi": -0.0206,
-     "pick": false
-    },
-    {
-     "player": "Ekaterina Yashina",
-     "price": 0.27,
-     "fair": 0.247,
-     "fee": 0.0099,
-     "edge": -0.0331,
-     "roi": -0.1183,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8156897",
-   "t": "2027-01-01T05:00:00+00:00",
-   "event": "W35 Pune: Sahaja Yamalapalli vs Zuzanna Pawlikowska",
-   "a": "Sahaja Yamalapalli",
-   "b": "Zuzanna Pawlikowska",
-   "liquidity": 5515.1918,
-   "volume": 117.58333,
-   "slug": "itf-yamala1-pawlik1-2027-01-01",
-   "spread": 0.01,
-   "rated": {
-    "Sahaja Yamalapalli": 38,
-    "Zuzanna Pawlikowska": 43
-   },
-   "elo": 0.53,
-   "sides": [
-    {
-     "player": "Sahaja Yamalapalli",
-     "price": 0.65,
-     "fair": 0.63,
-     "fee": 0.0114,
-     "edge": -0.0314,
-     "roi": -0.0475,
-     "pick": false
-    },
-    {
-     "player": "Zuzanna Pawlikowska",
-     "price": 0.36,
-     "fair": 0.37,
-     "fee": 0.0115,
-     "edge": -0.0015,
-     "roi": -0.004,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8069299",
-   "t": "2027-01-01T05:10:00+00:00",
-   "event": "UTR: Aryan Jit Singh vs. Natsuki Yamamoto",
-   "a": "Aryan Jit Singh",
-   "b": "Natsuki Yamamoto",
-   "liquidity": 1396.5829,
-   "volume": 13.73678,
-   "slug": "utr-singh-yamamot-2026-12-30",
-   "spread": 0.05,
-   "rated": {
-    "Aryan Jit Singh": 12,
-    "Natsuki Yamamoto": 21
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8069304",
-   "t": "2027-01-01T05:10:00+00:00",
-   "event": "UTR: Shohei Chikami vs. Kazuki Aihara",
-   "a": "Shohei Chikami",
-   "b": "Kazuki Aihara",
-   "liquidity": 1206.92306208,
-   "volume": 15.509259,
-   "slug": "utr-chikami-aihara-2026-12-30",
-   "spread": 0.07,
-   "rated": {
-    "Shohei Chikami": 0,
-    "Kazuki Aihara": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8156899",
-   "t": "2027-01-01T06:00:00+00:00",
-   "event": "W35 Pune: Ella Seidel vs Shrivalli Rashmikaa Bhamidipaty",
-   "a": "Ella Seidel",
-   "b": "Shrivalli Rashmikaa Bhamidipaty",
-   "liquidity": 3316.7351,
-   "volume": 718.90497,
-   "slug": "itf-seidel1-bhamid1-2027-01-01",
-   "spread": 0.01,
-   "rated": {
-    "Ella Seidel": 33,
-    "Shrivalli Rashmikaa Bhamidipaty": 7
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8156898",
-   "t": "2027-01-01T06:00:00+00:00",
-   "event": "W35 Pune: Maria Golovina vs Victoria Milovanova",
-   "a": "Maria Golovina",
-   "b": "Victoria Milovanova",
-   "liquidity": 3619.0891,
-   "volume": 80.0,
-   "slug": "itf-golovi1-milova2-2027-01-01",
-   "spread": 0.01,
-   "rated": {
-    "Maria Golovina": 33,
-    "Victoria Milovanova": 40
-   },
-   "elo": 0.503,
-   "sides": [
-    {
-     "player": "Maria Golovina",
-     "price": 0.52,
-     "fair": 0.516,
-     "fee": 0.0125,
-     "edge": -0.0168,
-     "roi": -0.0315,
-     "pick": false
-    },
-    {
-     "player": "Victoria Milovanova",
-     "price": 0.49,
-     "fair": 0.484,
-     "fee": 0.0125,
-     "edge": -0.0182,
-     "roi": -0.0363,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8160606",
-   "t": "2027-01-01T10:00:00+00:00",
-   "event": "M15 Monastir: Gabriele Bosio vs Giovanni Ciocca",
-   "a": "Gabriele Bosio",
-   "b": "Giovanni Ciocca",
-   "liquidity": 4848.3626,
-   "volume": 20.571429,
-   "slug": "itf-bosio1-ciocca1-2027-01-01",
-   "spread": 0.03,
-   "rated": {
-    "Gabriele Bosio": 43,
-    "Giovanni Ciocca": 18
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8160605",
-   "t": "2027-01-01T10:00:00+00:00",
-   "event": "M15 Monastir: Kasra Rahmani vs Kris van Wyk",
-   "a": "Kasra Rahmani",
-   "b": "Kris van Wyk",
-   "liquidity": 4472.8463,
-   "volume": 91.265822,
-   "slug": "itf-rahman1-wyk1-2027-01-01",
-   "spread": 0.01,
-   "rated": {
-    "Kasra Rahmani": 43,
-    "Kris van Wyk": 46
-   },
-   "elo": 0.611,
-   "sides": [
-    {
-     "player": "Kasra Rahmani",
-     "price": 0.77,
-     "fair": 0.735,
-     "fee": 0.0089,
-     "edge": -0.0437,
-     "roi": -0.0561,
-     "pick": false
-    },
-    {
-     "player": "Kris van Wyk",
-     "price": 0.24,
-     "fair": 0.265,
-     "fee": 0.0091,
-     "edge": 0.0157,
-     "roi": 0.0632,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8160607",
-   "t": "2027-01-01T10:00:00+00:00",
-   "event": "M15 Monastir: Hazem Naw vs Sydney Zick",
-   "a": "Hazem Naw",
-   "b": "Sydney Zick",
-   "liquidity": 4749.9487,
-   "volume": 695.976746,
-   "slug": "itf-naw1-zick1-2027-01-01",
-   "spread": 0.02,
-   "rated": {
-    "Hazem Naw": 28,
-    "Sydney Zick": 16
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8160738",
-   "t": "2027-01-01T10:00:00+00:00",
-   "event": "W15 Monastir: Ada Kumru vs Ma RuoXi",
-   "a": "Ada Kumru",
-   "b": "Ma RuoXi",
-   "liquidity": 2054.993001,
-   "volume": 74.849995,
-   "slug": "itf-kumru1-ruoxi1-2027-01-01",
-   "spread": 0.02,
-   "rated": {
-    "Ada Kumru": 38,
-    "Ma RuoXi": 7
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8160739",
-   "t": "2027-01-01T10:00:00+00:00",
-   "event": "W15 Monastir: Astrid Cirotte vs Ke Ren",
-   "a": "Astrid Cirotte",
-   "b": "Ke Ren",
-   "liquidity": 4628.3183,
-   "volume": 0.0,
-   "slug": "itf-cirott1-ren2-2027-01-01",
-   "spread": 0.01,
-   "rated": {
-    "Astrid Cirotte": 39,
-    "Ke Ren": 26
-   },
-   "elo": 0.789,
-   "sides": [
-    {
-     "player": "Astrid Cirotte",
-     "price": 0.77,
-     "fair": 0.776,
-     "fee": 0.0089,
-     "edge": -0.0026,
-     "roi": -0.0034,
-     "pick": false
-    },
-    {
-     "player": "Ke Ren",
-     "price": 0.24,
-     "fair": 0.224,
-     "fee": 0.0091,
-     "edge": -0.0253,
-     "roi": -0.1017,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8160741",
-   "t": "2027-01-01T10:00:00+00:00",
-   "event": "W15 Monastir: Aya El Sayed vs Maria Sholokhova",
-   "a": "Aya El Sayed",
-   "b": "Maria Sholokhova",
-   "liquidity": 4922.4992661,
-   "volume": 140.193327,
-   "slug": "itf-sayed1-sholok1-2027-01-01",
-   "spread": 0.03,
-   "rated": {
-    "Aya El Sayed": 33,
-    "Maria Sholokhova": 30
-   },
-   "elo": 0.516,
-   "sides": [
-    {
-     "player": "Aya El Sayed",
-     "price": 0.14,
-     "fair": 0.127,
-     "fee": 0.006,
-     "edge": -0.0192,
-     "roi": -0.1312,
-     "pick": false
-    },
-    {
-     "player": "Maria Sholokhova",
-     "price": 0.89,
-     "fair": 0.873,
-     "fee": 0.0049,
-     "edge": -0.0218,
-     "roi": -0.0243,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
-   "id": "8160608",
-   "t": "2027-01-01T11:00:00+00:00",
-   "event": "M15 Monastir: Amir Omarkhanov vs Toufik Sahtali",
-   "a": "Amir Omarkhanov",
-   "b": "Toufik Sahtali",
-   "liquidity": 7748.0341,
-   "volume": 83.488373,
-   "slug": "itf-omarkh1-sahtal1-2027-01-01",
-   "spread": 0.02,
-   "rated": {
-    "Amir Omarkhanov": 30,
-    "Toufik Sahtali": 45
-   },
-   "elo": 0.432,
-   "sides": [
-    {
-     "player": "Amir Omarkhanov",
-     "price": 0.62,
-     "fair": 0.607,
-     "fee": 0.0118,
-     "edge": -0.0246,
-     "roi": -0.039,
-     "pick": false
-    },
-    {
-     "player": "Toufik Sahtali",
-     "price": 0.4,
-     "fair": 0.393,
-     "fee": 0.012,
-     "edge": -0.0192,
-     "roi": -0.0465,
-     "pick": false
-    }
-   ],
-   "verdict": "pass"
-  },
-  {
    "id": "8160740",
-   "t": "2027-01-01T11:00:00+00:00",
+   "t": "2027-01-01T12:28:19.368000+00:00",
    "event": "W15 Monastir: Eva Zabolotnaia vs Amarni Banks",
    "a": "Eva Zabolotnaia",
    "b": "Amarni Banks",
-   "liquidity": 1129.3972,
-   "volume": 16.089999,
+   "liquidity": 40695.31094,
+   "volume": 5371.720521,
    "slug": "itf-zabolo1-banks1-2027-01-01",
-   "spread": 0.035,
+   "spread": 0.003,
    "rated": {
     "Eva Zabolotnaia": 13,
     "Amarni Banks": 16
@@ -1652,15 +58,143 @@
    "verdict": "unrated"
   },
   {
-   "id": "8098224",
+   "id": "8163807",
    "t": "2027-01-01T15:00:00+00:00",
+   "event": "UTR: Oleksandr Vysochenko vs. Sebastian Bielen",
+   "a": "Oleksandr Vysochenko",
+   "b": "Sebastian Bielen",
+   "liquidity": 213.8393,
+   "volume": 0.0,
+   "slug": "utr-vysoche-bielen-2027-01-01",
+   "spread": 0.43,
+   "rated": {
+    "Oleksandr Vysochenko": 0,
+    "Sebastian Bielen": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8165579",
+   "t": "2027-01-01T15:00:00+00:00",
+   "event": "UTR: Jack Di Menna vs. Santiago Valle",
+   "a": "Jack Di Menna",
+   "b": "Santiago Valle",
+   "liquidity": 601.8126,
+   "volume": 14.294118,
+   "slug": "utr-dimenna-valle-2027-01-01",
+   "spread": 0.16,
+   "rated": {
+    "Jack Di Menna": 5,
+    "Santiago Valle": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8165672",
+   "t": "2027-01-01T15:00:00+00:00",
+   "event": "UTR: Aaron Beduhn vs. Chase Gerloff",
+   "a": "Aaron Beduhn",
+   "b": "Chase Gerloff",
+   "liquidity": 463.7732,
+   "volume": 0.0,
+   "slug": "utr-beduhn-gerloff-2027-01-01",
+   "spread": 0.05,
+   "rated": {
+    "Aaron Beduhn": 4,
+    "Chase Gerloff": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8162339",
+   "t": "2027-01-01T15:30:00+00:00",
+   "event": "UTR: Zuzanna Kubacha vs. Kenna Erickson",
+   "a": "Zuzanna Kubacha",
+   "b": "Kenna Erickson",
+   "liquidity": 1059.2151,
+   "volume": 471.825135,
+   "slug": "utr-kubacha-erickso-2027-01-01",
+   "spread": 0.07,
+   "rated": {
+    "Zuzanna Kubacha": 0,
+    "Kenna Erickson": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8164927",
+   "t": "2027-01-01T15:30:00+00:00",
+   "event": "UTR: Alaina Lisanti vs. Gabrielle Villegas",
+   "a": "Alaina Lisanti",
+   "b": "Gabrielle Villegas",
+   "liquidity": 121.6488,
+   "volume": 0.0,
+   "slug": "utr-lisanti-villega-2027-01-01",
+   "spread": 0.34,
+   "rated": {
+    "Alaina Lisanti": 2,
+    "Gabrielle Villegas": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8165013",
+   "t": "2027-01-01T15:30:00+00:00",
+   "event": "UTR: Devin Badenhorst vs. Saahil Gupte",
+   "a": "Devin Badenhorst",
+   "b": "Saahil Gupte",
+   "liquidity": 461.5093,
+   "volume": 0.0,
+   "slug": "utr-badenho-gupte-2027-01-01",
+   "spread": 0.07,
+   "rated": {
+    "Devin Badenhorst": 14,
+    "Saahil Gupte": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8165014",
+   "t": "2027-01-01T15:30:00+00:00",
+   "event": "UTR: Nadia Elle Valdez vs. Alian Zack",
+   "a": "Nadia Elle Valdez",
+   "b": "Alian Zack",
+   "liquidity": 116.9488,
+   "volume": 0.0,
+   "slug": "utr-valdez-zack-2027-01-01",
+   "spread": 0.42,
+   "rated": {
+    "Nadia Elle Valdez": 2,
+    "Alian Zack": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8165835",
+   "t": "2027-01-01T15:30:00+00:00",
+   "event": "UTR: Kanan Gasimov vs. Drew Hedgecoe",
+   "a": "Kanan Gasimov",
+   "b": "Drew Hedgecoe",
+   "liquidity": 1807.8884,
+   "volume": 7.46,
+   "slug": "utr-gasimov-hedgeco-2027-01-01",
+   "spread": 0.04,
+   "rated": {
+    "Kanan Gasimov": 5,
+    "Drew Hedgecoe": 2
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8098224",
+   "t": "2027-01-01T16:30:00+00:00",
    "event": "UTR: Colson Wells vs. Luka Butera",
    "a": "Colson Wells",
    "b": "Luka Butera",
-   "liquidity": 6.45,
+   "liquidity": 135.9332,
    "volume": 0.0,
    "slug": "utr-wells-butera-2026-12-30",
-   "spread": 0.84,
+   "spread": 0.1,
    "rated": {
     "Colson Wells": 12,
     "Luka Butera": 2
@@ -1669,14 +203,14 @@
   },
   {
    "id": "8098226",
-   "t": "2027-01-01T15:00:00+00:00",
+   "t": "2027-01-01T16:30:00+00:00",
    "event": "UTR: Leo Pade vs. Karl Poling",
    "a": "Leo Pade",
    "b": "Karl Poling",
-   "liquidity": 397.0598,
+   "liquidity": 263.9134,
    "volume": 0.0,
    "slug": "utr-pade-poling-2026-12-30",
-   "spread": 0.74,
+   "spread": 0.08,
    "rated": {
     "Leo Pade": 5,
     "Karl Poling": 31
@@ -1684,31 +218,15 @@
    "verdict": "unrated"
   },
   {
-   "id": "8098233",
-   "t": "2027-01-01T15:00:00+00:00",
-   "event": "UTR: Callum Markowitz vs. Mikkel Zinder",
-   "a": "Callum Markowitz",
-   "b": "Mikkel Zinder",
-   "liquidity": 5.5732,
-   "volume": 0.0,
-   "slug": "utr-markowi-zinder-2026-12-30",
-   "spread": 0.84,
-   "rated": {
-    "Callum Markowitz": 1,
-    "Mikkel Zinder": 3
-   },
-   "verdict": "unrated"
-  },
-  {
    "id": "8098234",
-   "t": "2027-01-01T15:00:00+00:00",
+   "t": "2027-01-01T16:30:00+00:00",
    "event": "UTR: Cyrus Mahjoob vs. Aaron Sandler",
    "a": "Cyrus Mahjoob",
    "b": "Aaron Sandler",
-   "liquidity": 7.1498,
-   "volume": 0.0,
+   "liquidity": 397.4646,
+   "volume": 2.857143,
    "slug": "utr-mahjoob-sandler-2026-12-30",
-   "spread": 0.77,
+   "spread": 0.1,
    "rated": {
     "Cyrus Mahjoob": 6,
     "Aaron Sandler": 0
@@ -1717,14 +235,14 @@
   },
   {
    "id": "8098236",
-   "t": "2027-01-01T15:00:00+00:00",
+   "t": "2027-01-01T16:30:00+00:00",
    "event": "UTR: Alexander Aney vs. Sean Grosman",
    "a": "Alexander Aney",
    "b": "Sean Grosman",
-   "liquidity": 34.92754622,
-   "volume": 8.654053,
+   "liquidity": 920.2637,
+   "volume": 50.465344,
    "slug": "utr-aney-grosman-2026-12-30",
-   "spread": 0.56,
+   "spread": 0.06,
    "rated": {
     "Alexander Aney": 1,
     "Sean Grosman": 6
@@ -1732,15 +250,79 @@
    "verdict": "unrated"
   },
   {
+   "id": "8162198",
+   "t": "2027-01-01T16:40:00+00:00",
+   "event": "UTR: Tej Bhagra vs. Michael Bassem Sobhy",
+   "a": "Tej Bhagra",
+   "b": "Michael Bassem Sobhy",
+   "liquidity": 1292.3043,
+   "volume": 179.02695,
+   "slug": "utr-bhagra-bassems-2027-01-01",
+   "spread": 0.07,
+   "rated": {
+    "Tej Bhagra": 0,
+    "Michael Bassem Sobhy": 8
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8164928",
+   "t": "2027-01-01T16:40:00+00:00",
+   "event": "UTR: Tomas Jirousek vs. Nour Fathalla",
+   "a": "Tomas Jirousek",
+   "b": "Nour Fathalla",
+   "liquidity": 1675.9066,
+   "volume": 20.38,
+   "slug": "utr-jirouse-fathall-2027-01-01",
+   "spread": 0.07,
+   "rated": {
+    "Tomas Jirousek": 6,
+    "Nour Fathalla": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8165015",
+   "t": "2027-01-01T16:40:00+00:00",
+   "event": "UTR: Kaya Moe vs. Anna Putilina",
+   "a": "Kaya Moe",
+   "b": "Anna Putilina",
+   "liquidity": 568.6203,
+   "volume": 0.0,
+   "slug": "utr-moe-putilin-2027-01-01",
+   "spread": 0.05,
+   "rated": {
+    "Kaya Moe": 6,
+    "Anna Putilina": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8098233",
+   "t": "2027-01-01T17:40:00+00:00",
+   "event": "UTR: Callum Markowitz vs. Mikkel Zinder",
+   "a": "Callum Markowitz",
+   "b": "Mikkel Zinder",
+   "liquidity": 382.2112,
+   "volume": 0.0,
+   "slug": "utr-markowi-zinder-2026-12-30",
+   "spread": 0.1,
+   "rated": {
+    "Callum Markowitz": 1,
+    "Mikkel Zinder": 3
+   },
+   "verdict": "unrated"
+  },
+  {
    "id": "8098240",
-   "t": "2027-01-01T15:00:00+00:00",
+   "t": "2027-01-01T17:40:00+00:00",
    "event": "UTR: Tristan Stratton vs. Vitaliy Horovoy",
    "a": "Tristan Stratton",
    "b": "Vitaliy Horovoy",
-   "liquidity": 6.45,
+   "liquidity": 127.7101,
    "volume": 0.0,
    "slug": "utr-stratto-horovoy-2026-12-30",
-   "spread": 0.84,
+   "spread": 0.07,
    "rated": {
     "Tristan Stratton": 1,
     "Vitaliy Horovoy": 0
@@ -1748,66 +330,34 @@
    "verdict": "unrated"
   },
   {
-   "id": "8142532",
-   "t": "2027-01-01T15:00:00+00:00",
-   "event": "UTR: Emily Morgan vs. Monika Wojcik",
-   "a": "Emily Morgan",
-   "b": "Monika Wojcik",
-   "liquidity": 6.0732,
+   "id": "8165012",
+   "t": "2027-01-01T18:10:00+00:00",
+   "event": "UTR: Aarjun Pandit vs. Theo Hegarty",
+   "a": "Aarjun Pandit",
+   "b": "Theo Hegarty",
+   "liquidity": 979.1514,
    "volume": 0.0,
-   "slug": "utr-morgan-wojcik-2026-12-31",
-   "spread": 0.78,
+   "slug": "utr-pandit-hegarty-2027-01-01",
+   "spread": 0.12,
    "rated": {
-    "Emily Morgan": 6,
-    "Monika Wojcik": 3
+    "Aarjun Pandit": 1,
+    "Theo Hegarty": 9
    },
    "verdict": "unrated"
   },
   {
-   "id": "8144559",
-   "t": "2027-01-01T15:00:00+00:00",
-   "event": "UTR: Noelle Dai vs. Allie Bittner",
-   "a": "Noelle Dai",
-   "b": "Allie Bittner",
-   "liquidity": 6.25,
+   "id": "8165836",
+   "t": "2027-01-01T18:30:00+00:00",
+   "event": "UTR: Ryan Corcoran vs. Anirudh Nallaparaju",
+   "a": "Ryan Corcoran",
+   "b": "Anirudh Nallaparaju",
+   "liquidity": 122.0603,
    "volume": 0.0,
-   "slug": "utr-dai-bittner-2026-12-31",
-   "spread": 0.85,
+   "slug": "utr-corcora-nallapa-2027-01-01",
+   "spread": 0.13,
    "rated": {
-    "Noelle Dai": 3,
-    "Allie Bittner": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8161828",
-   "t": "2027-01-01T15:00:00+00:00",
-   "event": "UTR: Sophia Biolay vs. Ameia Sorey",
-   "a": "Sophia Biolay",
-   "b": "Ameia Sorey",
-   "liquidity": 67.8998,
-   "volume": 0.0,
-   "slug": "utr-biolay-sorey-2027-01-01",
-   "spread": 0.86,
-   "rated": {
-    "Sophia Biolay": 31,
-    "Ameia Sorey": 0
-   },
-   "verdict": "unrated"
-  },
-  {
-   "id": "8144313",
-   "t": "2027-01-01T17:00:00+00:00",
-   "event": "UTR: Gabrielle Villegas vs. Luna Ivkovic",
-   "a": "Gabrielle Villegas",
-   "b": "Luna Ivkovic",
-   "liquidity": 459.7603,
-   "volume": 0.0,
-   "slug": "utr-villega-ivkovic-2026-12-31",
-   "spread": 0.73,
-   "rated": {
-    "Gabrielle Villegas": 0,
-    "Luna Ivkovic": 1
+    "Ryan Corcoran": 4,
+    "Anirudh Nallaparaju": 1
    },
    "verdict": "unrated"
   },
@@ -1817,10 +367,10 @@
    "event": "UTR: Rocco Mendez vs. Yashwin Krishnakumar",
    "a": "Rocco Mendez",
    "b": "Yashwin Krishnakumar",
-   "liquidity": 387.72,
+   "liquidity": 1142.5645,
    "volume": 0.0,
    "slug": "utr-mendez-krishna-2026-12-29",
-   "spread": 0.26,
+   "spread": 0.25,
    "rated": {
     "Rocco Mendez": 0,
     "Yashwin Krishnakumar": 2
@@ -1833,10 +383,10 @@
    "event": "UTR: Alessandro-Damiano Ventre vs. Nathaniel Suh",
    "a": "Alessandro-Damiano Ventre",
    "b": "Nathaniel Suh",
-   "liquidity": 26.7997,
+   "liquidity": 21.4994,
    "volume": 0.0,
    "slug": "utr-ventre-suh-2026-12-29",
-   "spread": 0.77,
+   "spread": 0.83,
    "rated": {
     "Alessandro-Damiano Ventre": 4,
     "Nathaniel Suh": 3
@@ -1849,10 +399,10 @@
    "event": "UTR: Max Fardanesh vs. Santiago Ledesma",
    "a": "Max Fardanesh",
    "b": "Santiago Ledesma",
-   "liquidity": 23.8986,
+   "liquidity": 650.4297,
    "volume": 5.0,
    "slug": "utr-fardane-ledesma-2026-12-29",
-   "spread": 0.8,
+   "spread": 0.29,
    "rated": {
     "Max Fardanesh": 0,
     "Santiago Ledesma": 0
@@ -1865,27 +415,944 @@
    "event": "UTR: Kelly Giese vs. Christopher Rodi",
    "a": "Kelly Giese",
    "b": "Christopher Rodi",
-   "liquidity": 268.9989,
+   "liquidity": 1199.0311,
    "volume": 19.588838,
    "slug": "utr-giese-rodi-2026-12-29",
-   "spread": 0.28,
+   "spread": 0.34,
    "rated": {
     "Kelly Giese": 3,
     "Christopher Rodi": 0
    },
    "verdict": "unrated"
+  },
+  {
+   "id": "8154230",
+   "t": "2027-01-01T23:00:00+00:00",
+   "event": "UTR: Dorian Kos vs. Evan Vasiliadis",
+   "a": "Dorian Kos",
+   "b": "Evan Vasiliadis",
+   "liquidity": 1332.0759,
+   "volume": 5.53,
+   "slug": "utr-kos-vasilia-2026-12-31",
+   "spread": 0.2,
+   "rated": {
+    "Dorian Kos": 25,
+    "Evan Vasiliadis": 3
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8167121",
+   "t": "2027-01-01T23:00:00+00:00",
+   "event": "UTR: Mathieu Perchicot vs. Corey Gaal",
+   "a": "Mathieu Perchicot",
+   "b": "Corey Gaal",
+   "liquidity": 1395.9051,
+   "volume": 6.09,
+   "slug": "utr-perchic-gaal-2027-01-01",
+   "spread": 0.1,
+   "rated": {
+    "Mathieu Perchicot": 3,
+    "Corey Gaal": 4
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8167778",
+   "t": "2027-01-01T23:00:00+00:00",
+   "event": "UTR: Chase Ferguson vs. Jeremy Beale",
+   "a": "Chase Ferguson",
+   "b": "Jeremy Beale",
+   "liquidity": 1540.2425,
+   "volume": 16.749999,
+   "slug": "utr-ferguso-beale-2027-01-01",
+   "spread": 0.1,
+   "rated": {
+    "Chase Ferguson": 42,
+    "Jeremy Beale": 23
+   },
+   "elo": 0.362,
+   "sides": [
+    {
+     "player": "Chase Ferguson",
+     "price": 0.52,
+     "fair": 0.479,
+     "fee": 0.0125,
+     "edge": -0.0537,
+     "roi": -0.1009,
+     "pick": false
+    },
+    {
+     "player": "Jeremy Beale",
+     "price": 0.58,
+     "fair": 0.521,
+     "fee": 0.0122,
+     "edge": -0.0709,
+     "roi": -0.1197,
+     "pick": false
+    }
+   ],
+   "verdict": "thin market"
+  },
+  {
+   "id": "8155382",
+   "t": "2027-01-02T00:00:00+00:00",
+   "event": "UTR: Mineth Nawarathna vs. Wihan van der Merwe",
+   "a": "Mineth Nawarathna",
+   "b": "Wihan van der Merwe",
+   "liquidity": 903.7537,
+   "volume": 0.0,
+   "slug": "utr-nawarat-vanderm-2027-01-01",
+   "spread": 0.19,
+   "rated": {
+    "Mineth Nawarathna": 6,
+    "Wihan van der Merwe": 7
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8168458",
+   "t": "2027-01-02T00:30:00+00:00",
+   "event": "UTR: Oscar Andrews vs. Daniel Howard",
+   "a": "Oscar Andrews",
+   "b": "Daniel Howard",
+   "liquidity": 180.7238,
+   "volume": 0.0,
+   "slug": "utr-andrews-howard-2027-01-01",
+   "spread": 0.42,
+   "rated": {
+    "Oscar Andrews": 4,
+    "Daniel Howard": 2
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8168459",
+   "t": "2027-01-02T00:30:00+00:00",
+   "event": "UTR: Jera Staley vs. Kynan Enwright",
+   "a": "Jera Staley",
+   "b": "Kynan Enwright",
+   "liquidity": 108.6865,
+   "volume": 0.0,
+   "slug": "utr-staley-enwrigh-2027-01-01",
+   "spread": 0.14,
+   "rated": {
+    "Jera Staley": 9,
+    "Kynan Enwright": 2
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8170075",
+   "t": "2027-01-02T01:00:00+00:00",
+   "event": "M25 Bali: Aziz Dougaz vs Moez Echargui",
+   "a": "Aziz Dougaz",
+   "b": "Moez Echargui",
+   "liquidity": 3305.8576,
+   "volume": 20.381356,
+   "slug": "itf-dougaz1-echarg1-2027-01-02",
+   "spread": 0.02,
+   "rated": {
+    "Aziz Dougaz": 54,
+    "Moez Echargui": 52
+   },
+   "elo": 0.675,
+   "sides": [
+    {
+     "player": "Aziz Dougaz",
+     "price": 0.56,
+     "fair": 0.616,
+     "fee": 0.0123,
+     "edge": 0.0439,
+     "roi": 0.0767,
+     "pick": true
+    },
+    {
+     "player": "Moez Echargui",
+     "price": 0.46,
+     "fair": 0.384,
+     "fee": 0.0124,
+     "edge": -0.0886,
+     "roi": -0.1876,
+     "pick": false
+    }
+   ],
+   "verdict": "pick",
+   "pick": "Aziz Dougaz"
+  },
+  {
+   "id": "8170074",
+   "t": "2027-01-02T01:00:00+00:00",
+   "event": "M25 Bali: Manas Dhamne vs Robert Strombachs",
+   "a": "Manas Dhamne",
+   "b": "Robert Strombachs",
+   "liquidity": 1867.3895,
+   "volume": 0.0,
+   "slug": "itf-dhamne1-stromb2-2027-01-02",
+   "spread": 0.01,
+   "rated": {
+    "Manas Dhamne": 12,
+    "Robert Strombachs": 57
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8167779",
+   "t": "2027-01-02T02:00:00+00:00",
+   "event": "UTR: Flynn Caruana vs. Dimitri Bagaric",
+   "a": "Flynn Caruana",
+   "b": "Dimitri Bagaric",
+   "liquidity": 1069.2578,
+   "volume": 0.0,
+   "slug": "utr-caruana-bagaric-2027-01-01",
+   "spread": 0.13,
+   "rated": {
+    "Flynn Caruana": 2,
+    "Dimitri Bagaric": 7
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8167780",
+   "t": "2027-01-02T02:00:00+00:00",
+   "event": "UTR: Hugh Winter vs. Stefan Vujic",
+   "a": "Hugh Winter",
+   "b": "Stefan Vujic",
+   "liquidity": 1026.4668,
+   "volume": 0.0,
+   "slug": "utr-winter-vujic-2027-01-01",
+   "spread": 0.08,
+   "rated": {
+    "Hugh Winter": 1,
+    "Stefan Vujic": 30
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8171424",
+   "t": "2027-01-02T04:05:00+00:00",
+   "event": "UTR: Ayane Tosaka vs. Sae Noguchi",
+   "a": "Ayane Tosaka",
+   "b": "Sae Noguchi",
+   "liquidity": 71.9492,
+   "volume": 0.0,
+   "slug": "utr-tosaka-noguchi-2027-01-01",
+   "spread": 0.76,
+   "rated": {
+    "Ayane Tosaka": 0,
+    "Sae Noguchi": 40
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8171425",
+   "t": "2027-01-02T04:05:00+00:00",
+   "event": "UTR: Natsuki Irokawa vs. Shiho Tsujioka",
+   "a": "Natsuki Irokawa",
+   "b": "Shiho Tsujioka",
+   "liquidity": 70.598,
+   "volume": 0.0,
+   "slug": "utr-irokawa-tsujiok-2027-01-01",
+   "spread": 0.79,
+   "rated": {
+    "Natsuki Irokawa": 0,
+    "Shiho Tsujioka": 28
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8171426",
+   "t": "2027-01-02T04:05:00+00:00",
+   "event": "UTR: Yui Ohwaki vs. Azusa Ishii",
+   "a": "Yui Ohwaki",
+   "b": "Azusa Ishii",
+   "liquidity": 70.9985,
+   "volume": 0.0,
+   "slug": "utr-ohwaki-ishii-2027-01-01",
+   "spread": 0.77,
+   "rated": {
+    "Yui Ohwaki": 4,
+    "Azusa Ishii": 2
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8171427",
+   "t": "2027-01-02T04:05:00+00:00",
+   "event": "UTR: Junri Namigata vs. Rei Miyamoto",
+   "a": "Junri Namigata",
+   "b": "Rei Miyamoto",
+   "liquidity": 70.499,
+   "volume": 0.0,
+   "slug": "utr-namigat-miyamot-2027-01-01",
+   "spread": 0.79,
+   "rated": {
+    "Junri Namigata": 1,
+    "Rei Miyamoto": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8171428",
+   "t": "2027-01-02T04:05:00+00:00",
+   "event": "UTR: Alice Pesci vs. Yuna Sugiyama",
+   "a": "Alice Pesci",
+   "b": "Yuna Sugiyama",
+   "liquidity": 71.3487,
+   "volume": 0.0,
+   "slug": "utr-pesci-sugiyam-2027-01-01",
+   "spread": 0.78,
+   "rated": {
+    "Alice Pesci": 0,
+    "Yuna Sugiyama": 10
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8171429",
+   "t": "2027-01-02T04:05:00+00:00",
+   "event": "UTR: Uta Asakura vs. Moka Ito",
+   "a": "Uta Asakura",
+   "b": "Moka Ito",
+   "liquidity": 71.5979,
+   "volume": 0.0,
+   "slug": "utr-asakura-ito-2027-01-01",
+   "spread": 0.77,
+   "rated": {
+    "Uta Asakura": 0,
+    "Moka Ito": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8171430",
+   "t": "2027-01-02T04:05:00+00:00",
+   "event": "UTR: Mua Shigeta vs. Aoi Yoshida",
+   "a": "Mua Shigeta",
+   "b": "Aoi Yoshida",
+   "liquidity": 71.948,
+   "volume": 0.0,
+   "slug": "utr-shigeta-yoshida-2027-01-01",
+   "spread": 0.76,
+   "rated": {
+    "Mua Shigeta": 4,
+    "Aoi Yoshida": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8171431",
+   "t": "2027-01-02T04:05:00+00:00",
+   "event": "UTR: Michiru Furuya vs. Nanayo Wada",
+   "a": "Michiru Furuya",
+   "b": "Nanayo Wada",
+   "liquidity": 70.598,
+   "volume": 0.0,
+   "slug": "utr-furuya-wada-2027-01-01",
+   "spread": 0.79,
+   "rated": {
+    "Michiru Furuya": 1,
+    "Nanayo Wada": 2
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8171579",
+   "t": "2027-01-02T04:30:00+00:00",
+   "event": "UTR: Noritaka Koizumi vs. Kanata Ozaki",
+   "a": "Noritaka Koizumi",
+   "b": "Kanata Ozaki",
+   "liquidity": 69.8998,
+   "volume": 0.0,
+   "slug": "utr-koizumi-ozaki-2027-01-01",
+   "spread": 0.8,
+   "rated": {
+    "Noritaka Koizumi": 37,
+    "Kanata Ozaki": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8171580",
+   "t": "2027-01-02T04:30:00+00:00",
+   "event": "UTR: Taketo Takamisawa vs. Kotaro Mochizuki",
+   "a": "Taketo Takamisawa",
+   "b": "Kotaro Mochizuki",
+   "liquidity": 69.7607,
+   "volume": 0.0,
+   "slug": "utr-takamis-mochizu-2027-01-01",
+   "spread": 0.8,
+   "rated": {
+    "Taketo Takamisawa": 2,
+    "Kotaro Mochizuki": 8
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8171581",
+   "t": "2027-01-02T04:30:00+00:00",
+   "event": "UTR: Hisano,Yuto vs. Ryota Tanuma",
+   "a": "Hisano,Yuto",
+   "b": "Ryota Tanuma",
+   "liquidity": 69.8998,
+   "volume": 0.0,
+   "slug": "utr-hisanoy-tanuma-2027-01-01",
+   "spread": 0.8,
+   "rated": {
+    "Hisano,Yuto": 0,
+    "Ryota Tanuma": 19
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8171582",
+   "t": "2027-01-02T04:30:00+00:00",
+   "event": "UTR: Shion Yamada vs. Aryan Jit Singh",
+   "a": "Shion Yamada",
+   "b": "Aryan Jit Singh",
+   "liquidity": 69.8998,
+   "volume": 0.0,
+   "slug": "utr-yamada-singh-2027-01-01",
+   "spread": 0.8,
+   "rated": {
+    "Shion Yamada": 4,
+    "Aryan Jit Singh": 12
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8172042",
+   "t": "2027-01-02T05:00:00+00:00",
+   "event": "W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli",
+   "a": "Ekaterina Yashina",
+   "b": "Sahaja Yamalapalli",
+   "liquidity": 70.27,
+   "volume": 0.0,
+   "slug": "itf-yashin1-yamala1-2027-01-02",
+   "spread": 0.9,
+   "rated": {
+    "Ekaterina Yashina": 31,
+    "Sahaja Yamalapalli": 39
+   },
+   "elo": 0.391,
+   "sides": [
+    {
+     "player": "Ekaterina Yashina",
+     "price": 0.95,
+     "fair": 0.493,
+     "fee": 0.0024,
+     "edge": -0.4594,
+     "roi": -0.4824,
+     "pick": false
+    },
+    {
+     "player": "Sahaja Yamalapalli",
+     "price": 0.95,
+     "fair": 0.507,
+     "fee": 0.0024,
+     "edge": -0.4453,
+     "roi": -0.4676,
+     "pick": false
+    }
+   ],
+   "verdict": "thin market"
+  },
+  {
+   "id": "8172041",
+   "t": "2027-01-02T06:00:00+00:00",
+   "event": "W35 Pune: Shrivalli Rashmikaa Bhamidipaty vs Maria Golovina",
+   "a": "Shrivalli Rashmikaa Bhamidipaty",
+   "b": "Maria Golovina",
+   "liquidity": 98.32,
+   "volume": 0.0,
+   "slug": "itf-bhamid1-golovi1-2027-01-02",
+   "spread": 0.68,
+   "rated": {
+    "Shrivalli Rashmikaa Bhamidipaty": 8,
+    "Maria Golovina": 34
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8157500",
+   "t": "2027-01-02T08:00:00+00:00",
+   "event": "UTR: Gabriel Jacquemin vs. Rein Koenders",
+   "a": "Gabriel Jacquemin",
+   "b": "Rein Koenders",
+   "liquidity": 25.05,
+   "volume": 0.0,
+   "slug": "utr-jacquem-koender-2027-01-01",
+   "spread": 0.4,
+   "rated": {
+    "Gabriel Jacquemin": 1,
+    "Rein Koenders": 5
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8159376",
+   "t": "2027-01-02T08:00:00+00:00",
+   "event": "UTR: Ida Wobker vs. Rikke de Koning",
+   "a": "Ida Wobker",
+   "b": "Rikke de Koning",
+   "liquidity": 6.35,
+   "volume": 0.0,
+   "slug": "utr-wobker-dekonin-2027-01-01",
+   "spread": 0.89,
+   "rated": {
+    "Ida Wobker": 29,
+    "Rikke de Koning": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8159492",
+   "t": "2027-01-02T08:00:00+00:00",
+   "event": "UTR: Stephanie Judith Visscher vs. Diana Marcinkevica",
+   "a": "Stephanie Judith Visscher",
+   "b": "Diana Marcinkevica",
+   "liquidity": 351.9758,
+   "volume": 0.0,
+   "slug": "utr-vissche-marcink-2027-01-01",
+   "spread": 0.28,
+   "rated": {
+    "Stephanie Judith Visscher": 30,
+    "Diana Marcinkevica": 25
+   },
+   "elo": 0.543,
+   "sides": [
+    {
+     "player": "Stephanie Judith Visscher",
+     "price": 0.9,
+     "fair": 0.779,
+     "fee": 0.0045,
+     "edge": -0.1257,
+     "roi": -0.139,
+     "pick": false
+    },
+    {
+     "player": "Diana Marcinkevica",
+     "price": 0.38,
+     "fair": 0.221,
+     "fee": 0.0118,
+     "edge": -0.1706,
+     "roi": -0.4353,
+     "pick": false
+    }
+   ],
+   "verdict": "thin market"
+  },
+  {
+   "id": "8160923",
+   "t": "2027-01-02T08:00:00+00:00",
+   "event": "UTR: Nelly Knezkova vs. Lea Fojcik",
+   "a": "Nelly Knezkova",
+   "b": "Lea Fojcik",
+   "liquidity": 308.7864,
+   "volume": 0.0,
+   "slug": "utr-knezkov-fojcik-2027-01-01",
+   "spread": 0.65,
+   "rated": {
+    "Nelly Knezkova": 1,
+    "Lea Fojcik": 15
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8161248",
+   "t": "2027-01-02T08:00:00+00:00",
+   "event": "UTR: Jurriaan Bol vs. Raul Clarijs",
+   "a": "Jurriaan Bol",
+   "b": "Raul Clarijs",
+   "liquidity": 1153.0099,
+   "volume": 5.85,
+   "slug": "utr-bol-clarijs-2027-01-01",
+   "spread": 0.27,
+   "rated": {
+    "Jurriaan Bol": 1,
+    "Raul Clarijs": 14
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8156843",
+   "t": "2027-01-02T09:10:00+00:00",
+   "event": "UTR: Sophie Ray vs. Safien Boulonois",
+   "a": "Sophie Ray",
+   "b": "Safien Boulonois",
+   "liquidity": 6.85,
+   "volume": 0.0,
+   "slug": "utr-ray-boulono-2027-01-01",
+   "spread": 0.86,
+   "rated": {
+    "Sophie Ray": 7,
+    "Safien Boulonois": 4
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8160029",
+   "t": "2027-01-02T09:10:00+00:00",
+   "event": "UTR: Karla Bartel vs. Sarah van Emst",
+   "a": "Karla Bartel",
+   "b": "Sarah van Emst",
+   "liquidity": 330.3677,
+   "volume": 0.0,
+   "slug": "utr-bartel-vanemst-2027-01-01",
+   "spread": 0.21,
+   "rated": {
+    "Karla Bartel": 29,
+    "Sarah van Emst": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8160030",
+   "t": "2027-01-02T09:10:00+00:00",
+   "event": "UTR: Leonie Moeller vs. Jasmijn Gimbrere",
+   "a": "Leonie Moeller",
+   "b": "Jasmijn Gimbrere",
+   "liquidity": 1072.6657,
+   "volume": 0.0,
+   "slug": "utr-moeller-gimbrer-2027-01-01",
+   "spread": 0.4,
+   "rated": {
+    "Leonie Moeller": 0,
+    "Jasmijn Gimbrere": 23
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8161245",
+   "t": "2027-01-02T09:10:00+00:00",
+   "event": "UTR: Tim Hammes vs. David Eichenseher",
+   "a": "Tim Hammes",
+   "b": "David Eichenseher",
+   "liquidity": 1438.7088,
+   "volume": 0.0,
+   "slug": "utr-hammes-eichens-2027-01-01",
+   "spread": 0.14,
+   "rated": {
+    "Tim Hammes": 22,
+    "David Eichenseher": 37
+   },
+   "elo": 0.469,
+   "sides": [
+    {
+     "player": "Tim Hammes",
+     "price": 0.58,
+     "fair": 0.516,
+     "fee": 0.0122,
+     "edge": -0.0762,
+     "roi": -0.1287,
+     "pick": false
+    },
+    {
+     "player": "David Eichenseher",
+     "price": 0.56,
+     "fair": 0.484,
+     "fee": 0.0123,
+     "edge": -0.0883,
+     "roi": -0.1542,
+     "pick": false
+    }
+   ],
+   "verdict": "thin market"
+  },
+  {
+   "id": "8161247",
+   "t": "2027-01-02T09:10:00+00:00",
+   "event": "UTR: Noah Zeiger vs. Cedric Stanke",
+   "a": "Noah Zeiger",
+   "b": "Cedric Stanke",
+   "liquidity": 1280.4835,
+   "volume": 0.0,
+   "slug": "utr-zeiger-stanke-2027-01-01",
+   "spread": 0.21,
+   "rated": {
+    "Noah Zeiger": 1,
+    "Cedric Stanke": 22
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8159822",
+   "t": "2027-01-02T10:30:00+00:00",
+   "event": "UTR: Danique Havermans vs. Zejda Veljacic",
+   "a": "Danique Havermans",
+   "b": "Zejda Veljacic",
+   "liquidity": 716.4786,
+   "volume": 0.0,
+   "slug": "utr-haverma-veljaci-2027-01-01",
+   "spread": 0.24,
+   "rated": {
+    "Danique Havermans": 7,
+    "Zejda Veljacic": 5
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8159823",
+   "t": "2027-01-02T10:30:00+00:00",
+   "event": "UTR: Lars Wagenaar vs. Timo de Visser",
+   "a": "Lars Wagenaar",
+   "b": "Timo de Visser",
+   "liquidity": 1503.0807,
+   "volume": 5.67,
+   "slug": "utr-wagenaa-devisse-2027-01-01",
+   "spread": 0.3,
+   "rated": {
+    "Lars Wagenaar": 17,
+    "Timo de Visser": 2
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8160578",
+   "t": "2027-01-02T10:30:00+00:00",
+   "event": "UTR: Fleur Sprengers vs. Charlotte van Zonneveld",
+   "a": "Fleur Sprengers",
+   "b": "Charlotte van Zonneveld",
+   "liquidity": 23.6493,
+   "volume": 0.0,
+   "slug": "utr-sprenge-vanzonn-2027-01-01",
+   "spread": 0.78,
+   "rated": {
+    "Fleur Sprengers": 0,
+    "Charlotte van Zonneveld": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8160982",
+   "t": "2027-01-02T10:30:00+00:00",
+   "event": "UTR: Jip van Assendelft vs. Marcel Zielinski",
+   "a": "Jip van Assendelft",
+   "b": "Marcel Zielinski",
+   "liquidity": 1302.3761,
+   "volume": 0.0,
+   "slug": "utr-vanasse-zielins-2027-01-01",
+   "spread": 0.2,
+   "rated": {
+    "Jip van Assendelft": 3,
+    "Marcel Zielinski": 48
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8161246",
+   "t": "2027-01-02T10:30:00+00:00",
+   "event": "UTR: Stijn Paardekooper vs. Peter Alam",
+   "a": "Stijn Paardekooper",
+   "b": "Peter Alam",
+   "liquidity": 1843.4942,
+   "volume": 10.5,
+   "slug": "utr-paardek-alam-2027-01-01",
+   "spread": 0.02,
+   "rated": {
+    "Stijn Paardekooper": 33,
+    "Peter Alam": 7
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8156844",
+   "t": "2027-01-02T12:00:00+00:00",
+   "event": "UTR: Laurie Barendse vs. Ida Clement",
+   "a": "Laurie Barendse",
+   "b": "Ida Clement",
+   "liquidity": 862.921,
+   "volume": 0.0,
+   "slug": "utr-barends-clement-2027-01-01",
+   "spread": 0.42,
+   "rated": {
+    "Laurie Barendse": 5,
+    "Ida Clement": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8157501",
+   "t": "2027-01-02T12:00:00+00:00",
+   "event": "UTR: Amadatus Admiraal vs. Cas De Ruiter",
+   "a": "Amadatus Admiraal",
+   "b": "Cas De Ruiter",
+   "liquidity": 1853.02824704,
+   "volume": 5.382353,
+   "slug": "utr-admiraa-deruite-2027-01-01",
+   "spread": 0.14,
+   "rated": {
+    "Amadatus Admiraal": 7,
+    "Cas De Ruiter": 4
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8161029",
+   "t": "2027-01-02T13:10:00+00:00",
+   "event": "UTR: Maas Schotanus vs. Philipp Bosse",
+   "a": "Maas Schotanus",
+   "b": "Philipp Bosse",
+   "liquidity": 687.5848,
+   "volume": 0.0,
+   "slug": "utr-schotan-bosse-2027-01-01",
+   "spread": 0.37,
+   "rated": {
+    "Maas Schotanus": 1,
+    "Philipp Bosse": 5
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8161828",
+   "t": "2027-01-02T15:00:00+00:00",
+   "event": "UTR: Sophia Biolay vs. Ameia Sorey",
+   "a": "Sophia Biolay",
+   "b": "Ameia Sorey",
+   "liquidity": 1287.9295,
+   "volume": 55.693544,
+   "slug": "utr-biolay-sorey-2027-01-01",
+   "spread": 0.29,
+   "rated": {
+    "Sophia Biolay": 31,
+    "Ameia Sorey": 0
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8163615",
+   "t": "2027-01-02T15:00:00+00:00",
+   "event": "UTR: Lucia Donnelly vs. Taly Licht",
+   "a": "Lucia Donnelly",
+   "b": "Taly Licht",
+   "liquidity": 914.2383,
+   "volume": 0.0,
+   "slug": "utr-donnell-licht-2027-01-01",
+   "spread": 0.32,
+   "rated": {
+    "Lucia Donnelly": 1,
+    "Taly Licht": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8144313",
+   "t": "2027-01-02T15:30:00+00:00",
+   "event": "UTR: Gabrielle Villegas vs. Luna Ivkovic",
+   "a": "Gabrielle Villegas",
+   "b": "Luna Ivkovic",
+   "liquidity": 292.568,
+   "volume": 0.0,
+   "slug": "utr-villega-ivkovic-2026-12-31",
+   "spread": 0.67,
+   "rated": {
+    "Gabrielle Villegas": 0,
+    "Luna Ivkovic": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8162340",
+   "t": "2027-01-02T15:30:00+00:00",
+   "event": "UTR: Sofia Maria Barbulescu vs. Isabella Basson",
+   "a": "Sofia Maria Barbulescu",
+   "b": "Isabella Basson",
+   "liquidity": 67.1993,
+   "volume": 0.0,
+   "slug": "utr-barbule-basson-2027-01-01",
+   "spread": 0.88,
+   "rated": {
+    "Sofia Maria Barbulescu": 2,
+    "Isabella Basson": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8164926",
+   "t": "2027-01-02T15:30:00+00:00",
+   "event": "UTR: Elena Mireles vs. Luna Ivkovic",
+   "a": "Elena Mireles",
+   "b": "Luna Ivkovic",
+   "liquidity": 68.1988,
+   "volume": 0.0,
+   "slug": "utr-mireles-ivkovic-2027-01-01",
+   "spread": 0.83,
+   "rated": {
+    "Elena Mireles": 6,
+    "Luna Ivkovic": 1
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8163616",
+   "t": "2027-01-02T16:10:00+00:00",
+   "event": "UTR: Scarlett Nicholson vs. Claire Hill",
+   "a": "Scarlett Nicholson",
+   "b": "Claire Hill",
+   "liquidity": 85.85,
+   "volume": 0.0,
+   "slug": "utr-nichols-hill-2027-01-01",
+   "spread": 0.62,
+   "rated": {
+    "Scarlett Nicholson": 3,
+    "Claire Hill": 7
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8142532",
+   "t": "2027-01-02T18:00:00+00:00",
+   "event": "UTR: Emily Morgan vs. Monika Wojcik",
+   "a": "Emily Morgan",
+   "b": "Monika Wojcik",
+   "liquidity": 1577.7967,
+   "volume": 112.972041,
+   "slug": "utr-morgan-wojcik-2026-12-31",
+   "spread": 0.23,
+   "rated": {
+    "Emily Morgan": 6,
+    "Monika Wojcik": 3
+   },
+   "verdict": "unrated"
+  },
+  {
+   "id": "8144559",
+   "t": "2027-01-02T18:00:00+00:00",
+   "event": "UTR: Noelle Dai vs. Allie Bittner",
+   "a": "Noelle Dai",
+   "b": "Allie Bittner",
+   "liquidity": 5.8493,
+   "volume": 0.0,
+   "slug": "utr-dai-bittner-2026-12-31",
+   "spread": 0.88,
+   "rated": {
+    "Noelle Dai": 3,
+    "Allie Bittner": 0
+   },
+   "verdict": "unrated"
   }
  ],
  "record": {
-  "picks": 38,
+  "picks": 39,
   "settled": 25,
   "wins": 9,
   "losses": 16,
-  "pending": 13,
+  "pending": 14,
   "profit_per_share": 1.284,
   "roi": 0.1665
  },
  "recent_picks": [
+  {
+   "id": "8170075",
+   "date": "2027-01-01",
+   "t": "2027-01-02T01:00:00+00:00",
+   "event": "M25 Bali: Aziz Dougaz vs Moez Echargui",
+   "player": "Aziz Dougaz",
+   "price": 0.56,
+   "fair": 0.616,
+   "fee": 0.0123,
+   "edge": 0.0439
+  },
   {
    "id": "8143969",
    "date": "2026-12-30",
@@ -2242,59 +1709,46 @@
    "edge": 0.1721,
    "result": "loss",
    "profit": -0.2594
-  },
-  {
-   "id": "7756919",
-   "date": "2026-12-12",
-   "t": "2026-12-12T18:00:00+00:00",
-   "event": "Next Gen ATP Finals, Final Stage: Martin Landaluce vs Rei Sakamoto",
-   "player": "Rei Sakamoto",
-   "price": 0.31,
-   "fair": 0.441,
-   "fee": 0.0107,
-   "edge": 0.1202,
-   "result": "loss",
-   "profit": -0.3207
   }
  ],
  "model_check": {
-  "n": 6447,
-  "accuracy": 0.6243,
-  "log_loss": 0.6182,
-  "brier": 0.2192,
+  "n": 6423,
+  "accuracy": 0.6242,
+  "log_loss": 0.6187,
+  "brier": 0.2194,
   "log_loss_coin_flip": 0.6931,
   "calibration": [
    {
     "bin": "50-60%",
-    "n": 2574,
+    "n": 2563,
     "predicted": 0.548,
-    "actual": 0.53
+    "actual": 0.531
    },
    {
     "bin": "60-70%",
-    "n": 1930,
+    "n": 1924,
     "predicted": 0.646,
     "actual": 0.594
    },
    {
     "bin": "70-80%",
-    "n": 987,
+    "n": 984,
     "predicted": 0.742,
-    "actual": 0.651
+    "actual": 0.65
    },
    {
     "bin": "80-90%",
-    "n": 252,
+    "n": 249,
     "predicted": 0.834,
-    "actual": 0.718
+    "actual": 0.711
    },
    {
     "bin": "90-100%",
-    "n": 704,
+    "n": 703,
     "predicted": 0.976,
     "actual": 0.98
    }
   ]
  },
- "history_matches": 59060
+ "history_matches": 59096
 }
