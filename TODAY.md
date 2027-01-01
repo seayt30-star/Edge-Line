@@ -1,70 +1,52 @@
 # Edgeline board: 2027-01-01
 
-Updated 2027-01-01 12:25 UTC. Open the page: `docs/index.html` (or your GitHub Pages link).
+Updated 2027-01-01 18:16 UTC. Open the page: `docs/index.html` (or your GitHub Pages link).
 
 ## Picks
 
 | Match | Pick | Price | Fair | Edge | Return | Starts (UTC) |
 |---|---|--:|--:|--:|--:|---|
-| M25 Bali: Aziz Dougaz vs Moez Echargui | **Aziz Dougaz** | 56¢ | 62¢ | +4.4 | +7.7% | 01:00 |
+| M25 Bali: Aziz Dougaz vs Moez Echargui | **Aziz Dougaz** | 51¢ | 59¢ | +6.9 | +13.3% | 01:00 |
 
 ## Full board
 
 | Starts (UTC) | Match | Verdict | Best side | Price | Fair | Edge |
 |---|---|---|---|--:|--:|--:|
-| 12:28 | W15 Monastir: Eva Zabolotnaia vs Amarni Banks | unrated | | | | |
-| 15:00 | UTR: Oleksandr Vysochenko vs. Sebastian Bielen | unrated | | | | |
-| 15:00 | UTR: Jack Di Menna vs. Santiago Valle | unrated | | | | |
-| 15:00 | UTR: Aaron Beduhn vs. Chase Gerloff | unrated | | | | |
-| 15:30 | UTR: Zuzanna Kubacha vs. Kenna Erickson | unrated | | | | |
-| 15:30 | UTR: Alaina Lisanti vs. Gabrielle Villegas | unrated | | | | |
-| 15:30 | UTR: Devin Badenhorst vs. Saahil Gupte | unrated | | | | |
-| 15:30 | UTR: Nadia Elle Valdez vs. Alian Zack | unrated | | | | |
-| 15:30 | UTR: Kanan Gasimov vs. Drew Hedgecoe | unrated | | | | |
-| 16:30 | UTR: Colson Wells vs. Luka Butera | unrated | | | | |
-| 16:30 | UTR: Leo Pade vs. Karl Poling | unrated | | | | |
-| 16:30 | UTR: Cyrus Mahjoob vs. Aaron Sandler | unrated | | | | |
-| 16:30 | UTR: Alexander Aney vs. Sean Grosman | unrated | | | | |
-| 16:40 | UTR: Tej Bhagra vs. Michael Bassem Sobhy | unrated | | | | |
-| 16:40 | UTR: Tomas Jirousek vs. Nour Fathalla | unrated | | | | |
-| 16:40 | UTR: Kaya Moe vs. Anna Putilina | unrated | | | | |
-| 17:40 | UTR: Callum Markowitz vs. Mikkel Zinder | unrated | | | | |
-| 17:40 | UTR: Tristan Stratton vs. Vitaliy Horovoy | unrated | | | | |
-| 18:10 | UTR: Aarjun Pandit vs. Theo Hegarty | unrated | | | | |
-| 18:30 | UTR: Ryan Corcoran vs. Anirudh Nallaparaju | unrated | | | | |
-| 19:00 | UTR: Rocco Mendez vs. Yashwin Krishnakumar | unrated | | | | |
-| 19:00 | UTR: Alessandro-Damiano Ventre vs. Nathaniel Suh | unrated | | | | |
-| 20:10 | UTR: Max Fardanesh vs. Santiago Ledesma | unrated | | | | |
-| 20:10 | UTR: Kelly Giese vs. Christopher Rodi | unrated | | | | |
+| 18:20 | UTR: Callum Markowitz vs. Mikkel Zinder | unrated | | | | |
+| 18:20 | UTR: Tristan Stratton vs. Vitaliy Horovoy | unrated | | | | |
+| 18:20 | UTR: Tomas Jirousek vs. Nour Fathalla | unrated | | | | |
+| 18:20 | UTR: Aarjun Pandit vs. Theo Hegarty | unrated | | | | |
+| 20:00 | UTR: Ryan Corcoran vs. Anirudh Nallaparaju | unrated | | | | |
 | 23:00 | UTR: Dorian Kos vs. Evan Vasiliadis | unrated | | | | |
 | 23:00 | UTR: Mathieu Perchicot vs. Corey Gaal | unrated | | | | |
-| 23:00 | UTR: Chase Ferguson vs. Jeremy Beale | thin market | Chase Ferguson | 52¢ | 48¢ | -5.4 |
+| 23:00 | UTR: Chase Ferguson vs. Jeremy Beale | thin market | Chase Ferguson | 53¢ | 49¢ | -5.2 |
 | 00:00 | UTR: Mineth Nawarathna vs. Wihan van der Merwe | unrated | | | | |
 | 00:30 | UTR: Oscar Andrews vs. Daniel Howard | unrated | | | | |
 | 00:30 | UTR: Jera Staley vs. Kynan Enwright | unrated | | | | |
-| 01:00 | M25 Bali: Aziz Dougaz vs Moez Echargui | pick | Aziz Dougaz | 56¢ | 62¢ | +4.4 |
+| 01:00 | M25 Bali: Aziz Dougaz vs Moez Echargui | pick | Aziz Dougaz | 51¢ | 59¢ | +6.9 |
 | 01:00 | M25 Bali: Manas Dhamne vs Robert Strombachs | unrated | | | | |
+| 01:00 | UTR: Alice Pesci vs. Yuna Sugiyama | unrated | | | | |
+| 01:00 | UTR: Uta Asakura vs. Moka Ito | unrated | | | | |
+| 01:00 | UTR: Mua Shigeta vs. Aoi Yoshida | unrated | | | | |
 | 02:00 | UTR: Flynn Caruana vs. Dimitri Bagaric | unrated | | | | |
 | 02:00 | UTR: Hugh Winter vs. Stefan Vujic | unrated | | | | |
-| 04:05 | UTR: Ayane Tosaka vs. Sae Noguchi | unrated | | | | |
-| 04:05 | UTR: Natsuki Irokawa vs. Shiho Tsujioka | unrated | | | | |
-| 04:05 | UTR: Yui Ohwaki vs. Azusa Ishii | unrated | | | | |
-| 04:05 | UTR: Junri Namigata vs. Rei Miyamoto | unrated | | | | |
-| 04:05 | UTR: Alice Pesci vs. Yuna Sugiyama | unrated | | | | |
-| 04:05 | UTR: Uta Asakura vs. Moka Ito | unrated | | | | |
-| 04:05 | UTR: Mua Shigeta vs. Aoi Yoshida | unrated | | | | |
-| 04:05 | UTR: Michiru Furuya vs. Nanayo Wada | unrated | | | | |
-| 04:30 | UTR: Noritaka Koizumi vs. Kanata Ozaki | unrated | | | | |
-| 04:30 | UTR: Taketo Takamisawa vs. Kotaro Mochizuki | unrated | | | | |
-| 04:30 | UTR: Hisano,Yuto vs. Ryota Tanuma | unrated | | | | |
-| 04:30 | UTR: Shion Yamada vs. Aryan Jit Singh | unrated | | | | |
-| 05:00 | W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli | thin market | Sahaja Yamalapalli | 95¢ | 51¢ | -44.5 |
+| 02:10 | UTR: Yui Ohwaki vs. Azusa Ishii | unrated | | | | |
+| 02:10 | UTR: Junri Namigata vs. Rei Miyamoto | unrated | | | | |
+| 02:10 | UTR: Michiru Furuya vs. Nanayo Wada | unrated | | | | |
+| 02:10 | UTR: Eita Suzuki vs. Kango Endoh | unrated | | | | |
+| 04:00 | UTR: Shion Yamada vs. Aryan Jit Singh | unrated | | | | |
+| 05:00 | W35 Pune: Ekaterina Yashina vs Sahaja Yamalapalli | pass | Ekaterina Yashina | 12¢ | 12¢ | -0.8 |
 | 06:00 | W35 Pune: Shrivalli Rashmikaa Bhamidipaty vs Maria Golovina | unrated | | | | |
 | 08:00 | UTR: Gabriel Jacquemin vs. Rein Koenders | unrated | | | | |
 | 08:00 | UTR: Ida Wobker vs. Rikke de Koning | unrated | | | | |
-| 08:00 | UTR: Stephanie Judith Visscher vs. Diana Marcinkevica | thin market | Stephanie Judith Visscher | 90¢ | 78¢ | -12.6 |
+| 08:00 | UTR: Stephanie Judith Visscher vs. Diana Marcinkevica | thin market | Stephanie Judith Visscher | 79¢ | 73¢ | -7.2 |
 | 08:00 | UTR: Nelly Knezkova vs. Lea Fojcik | unrated | | | | |
 | 08:00 | UTR: Jurriaan Bol vs. Raul Clarijs | unrated | | | | |
+| 08:00 | UTR: Jurriaan Bol vs. Jari Schot | unrated | | | | |
+| 09:00 | M15 Monastir: Kasra Rahmani vs Gabriele Bosio | pass | Gabriele Bosio | 20¢ | 21¢ | +0.3 |
+| 09:00 | M15 Monastir: Hazem Naw vs Toufik Sahtali | pass | Hazem Naw | 66¢ | 66¢ | -1.6 |
+| 09:00 | W15 Monastir: Astrid Cirotte vs Amarni Banks | unrated | | | | |
+| 09:00 | W15 Monastir: Maria Sholokhova vs Ada Kumru | pass | Ada Kumru | 35¢ | 35¢ | -1.5 |
 | 09:10 | UTR: Sophie Ray vs. Safien Boulonois | unrated | | | | |
 | 09:10 | UTR: Karla Bartel vs. Sarah van Emst | unrated | | | | |
 | 09:10 | UTR: Leonie Moeller vs. Jasmijn Gimbrere | unrated | | | | |
@@ -86,6 +68,10 @@ Updated 2027-01-01 12:25 UTC. Open the page: `docs/index.html` (or your GitHub P
 | 16:10 | UTR: Scarlett Nicholson vs. Claire Hill | unrated | | | | |
 | 18:00 | UTR: Emily Morgan vs. Monika Wojcik | unrated | | | | |
 | 18:00 | UTR: Noelle Dai vs. Allie Bittner | unrated | | | | |
+| 22:30 | UTR: Max Fardanesh vs. Santiago Ledesma | unrated | | | | |
+| 22:30 | UTR: Rocco Mendez vs. Yashwin Krishnakumar | unrated | | | | |
+| 22:30 | UTR: Kelly Giese vs. Christopher Rodi | unrated | | | | |
+| 22:30 | UTR: Alessandro-Damiano Ventre vs. Nathaniel Suh | unrated | | | | |
 
 ## Record
 
@@ -93,6 +79,6 @@ Updated 2027-01-01 12:25 UTC. Open the page: `docs/index.html` (or your GitHub P
 
 ## Model check (last 90 days, out of sample)
 
-6423 matches. Picked the winner 62.4% of the time. Log loss 0.6187 (a coin flip scores 0.6931; lower is better).
+6422 matches. Picked the winner 62.4% of the time. Log loss 0.6186 (a coin flip scores 0.6931; lower is better).
 
 _Model estimates, not betting advice. No result is guaranteed. 21+ where required. 1-800-GAMBLER._
