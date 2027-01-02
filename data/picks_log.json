@@ -476,6 +476,19 @@
   "price": 0.56,
   "fair": 0.616,
   "fee": 0.0123,
-  "edge": 0.0439
+  "edge": 0.0439,
+  "result": "loss",
+  "profit": -0.5723
+ },
+ {
+  "id": "8180177",
+  "date": "2027-01-02",
+  "t": "2027-01-03T04:00:00+00:00",
+  "event": "Brisbane International: Diego Dedura-Palomero vs Jaime Faria",
+  "player": "Diego Dedura-Palomero",
+  "price": 0.28,
+  "fair": 0.368,
+  "fee": 0.0101,
+  "edge": 0.0779
  }
 ]
