@@ -490,5 +490,115 @@
   "fair": 0.368,
   "fee": 0.0101,
   "edge": 0.0779
+ },
+ {
+  "id": "8195103",
+  "date": "2027-01-02",
+  "t": "2027-01-03T04:00:00+00:00",
+  "event": "Brisbane International, Qualification: Titouan Droguet vs Nishesh Basavareddy",
+  "player": "Titouan Droguet",
+  "price": 0.37,
+  "fair": 0.417,
+  "fee": 0.0117,
+  "edge": 0.035
+ },
+ {
+  "id": "8196290",
+  "date": "2027-01-02",
+  "t": "2027-01-03T04:00:00+00:00",
+  "event": "Hong Kong Tennis Open, Qualification: Roman Andres Burruchaga vs Dylan Dietrich",
+  "player": "Dylan Dietrich",
+  "price": 0.74,
+  "fair": 0.781,
+  "fee": 0.0096,
+  "edge": 0.0316
+ },
+ {
+  "id": "8196292",
+  "date": "2027-01-02",
+  "t": "2027-01-03T05:30:00+00:00",
+  "event": "Hong Kong Tennis Open, Qualification: Aleksandar Kovacevic vs Stefanos Sakellaridis",
+  "player": "Stefanos Sakellaridis",
+  "price": 0.36,
+  "fair": 0.44,
+  "fee": 0.0115,
+  "edge": 0.0689
+ },
+ {
+  "id": "8196293",
+  "date": "2027-01-02",
+  "t": "2027-01-03T05:30:00+00:00",
+  "event": "Hong Kong Tennis Open, Qualification: Kyrian Jacquet vs Francesco Passaro",
+  "player": "Francesco Passaro",
+  "price": 0.43,
+  "fair": 0.493,
+  "fee": 0.0123,
+  "edge": 0.0509
+ },
+ {
+  "id": "8196302",
+  "date": "2027-01-02",
+  "t": "2027-01-03T05:30:00+00:00",
+  "event": "Hong Kong Tennis Open, Qualification: Thijs Boogaard vs Marcos Giron",
+  "player": "Thijs Boogaard",
+  "price": 0.27,
+  "fair": 0.319,
+  "fee": 0.0099,
+  "edge": 0.0386
+ },
+ {
+  "id": "8188059",
+  "date": "2027-01-02",
+  "t": "2027-01-03T23:00:00+00:00",
+  "event": "ASB Classic: Elina Svitolina vs Bianca Andreescu",
+  "player": "Bianca Andreescu",
+  "price": 0.33,
+  "fair": 0.393,
+  "fee": 0.0111,
+  "edge": 0.052
+ },
+ {
+  "id": "8194944",
+  "date": "2027-01-02",
+  "t": "2027-01-03T23:00:00+00:00",
+  "event": "Canberra: Nicolas Mejia vs Matthew Dellavedova",
+  "player": "Matthew Dellavedova",
+  "price": 0.53,
+  "fair": 0.665,
+  "fee": 0.0125,
+  "edge": 0.1227
+ },
+ {
+  "id": "8195542",
+  "date": "2027-01-02",
+  "t": "2027-01-03T23:00:00+00:00",
+  "event": "Noumea: Andre Ilagan vs Moerani Bouzige",
+  "player": "Moerani Bouzige",
+  "price": 0.27,
+  "fair": 0.322,
+  "fee": 0.0099,
+  "edge": 0.042
+ },
+ {
+  "id": "8179657",
+  "date": "2027-01-02",
+  "t": "2027-01-04T00:00:00+00:00",
+  "event": "Brisbane International: Tatjana Maria vs Katie Boulter",
+  "player": "Tatjana Maria",
+  "price": 0.33,
+  "fair": 0.385,
+  "fee": 0.0111,
+  "edge": 0.0444
+ },
+ {
+  "id": "8180180",
+  "date": "2027-01-02",
+  "t": "2027-01-04T00:00:00+00:00",
+  "event": "Brisbane International: Facundo Acosta vs Adrian Mannarino",
+  "player": "Facundo Acosta",
+  "price": 0.46,
+  "fair": 0.575,
+  "fee": 0.0124,
+  "edge": 0.1023
  }
 ]
